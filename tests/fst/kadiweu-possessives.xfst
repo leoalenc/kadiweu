@@ -1,0 +1,144 @@
+! Kadiweu bound-noun possessive prefixes.
+!
+! Orthography follows the project convention: G represents the voiced
+! velar/uvular consonant written with a special character in some sources.
+!
+! Underlying prefix forms supplied for this paradigm:
+!   1SG       i
+!   2SG/2PL   Gad
+!   3SG/3PL   l
+!   1PL       God
+!
+! Morphophonology:
+!   - Change 1SG i to y before a vowel-initial stem.
+!   - Insert i between 3rd-person l and a consonant-initial stem.
+!   - Delete final d of Gad/God before a consonant-initial stem.
+!   - Delete the morpheme boundary from the surface.
+!
+! Number is neutralized in 2nd and 3rd person: the singular and plural
+! analyses are distinct, but each pair has the same surface realization.
+! Add nouns in the NounRoots block below. The roots are written without
+! the dictionary's leading hyphen. Wife and Husband have homophonous roots
+! but distinct analysis tags.
+
+
+! ------------------------------------------------------------------
+! MORPHOTACTICS
+! ------------------------------------------------------------------
+
+! Person/number tags map to the underlying prefix. The longer prefixes are
+! aligned character by character so rewrite rules can inspect their final d.
+define PossessivePrefixes [
+    [%+POSS:0 %+1SG:i]
+  | [%+POSS:0 %+2SG:G 0:a 0:d]
+  | [%+POSS:0 %+2PL:G 0:a 0:d]
+  | [%+POSS:0 %+3SG:l]
+  | [%+POSS:0 %+3PL:l]
+  | [%+POSS:0 %+1PL:G 0:o 0:d]
+];
+
+! Lexical root list. Add one root here to give it the full possessive
+! paradigm. Sense tags match the English lexeme names in GraKbc.gf, and
+! +M/+F records lexical gender for gender-sensitive agreement.
+! The identical odawa surface root has two analyses, distinguished by both.
+! Gender is taken from the UD treebank where attested; acilo and weenigi
+! are marked from Griffiths (2002), s.v. -acilo and niweenigi.
+define NounRoots [
+    [{Geladi} %+HOUSE:0 %+M:0]       ! house; masc. (UD)
+  | [{acilo} %+HEAD:0 %+M:0]         ! head; masc. (Griffiths 2002)
+  | [{watece} %+CANOE:0 %+F:0]       ! canoe; fem. (UD)
+  | [{weenigi} %+FOOD:0 %+M:0]       ! food; masc. (Griffiths 2002)
+  | [{odaajo} %+KNIFE:0 %+M:0]       ! knife; masc. (UD)
+  | [{odawa} %+WIFE:0 %+F:0]         ! wife; fem. (UD)
+  | [{odawa} %+HUSBAND:0 %+M:0]     ! husband; masc. (UD)
+  | [{otaGa} %+WORD:0 %+M:0]         ! word; masc. (UD)
+  | [{iwigo} %+PICTURE:0 %+M:0]      ! picture ; masc. (UD)
+   | [{oiigi} %+PEOPLE:0 %+M:0]      ! people ; masc. (Griffiths 2002)
+  | [{ionigi} %+SON:0 %+M:0]         ! son ; masc. (Griffiths 2002)
+  | [{iona} %+DAUGHTER:0 %+F:0]         ! daughter ; fem. (Griffiths 2002)
+  | [{omiigo} %+HOOK:0 %+F:0]        ! hook; fem. (UD)
+];
+
+! Each prefix combines with each noun root; noun entries do not duplicate
+! the person/number paradigm.
+define PossessiveMorphotactics [PossessivePrefixes %^:%^ NounRoots];
+
+
+! ------------------------------------------------------------------
+! MORPHOPHONOLOGY
+! ------------------------------------------------------------------
+
+! Single-character consonants in the ASCII-friendly project orthography.
+define C [b | c | d | G | g | h | j | k | l | m | n | p | r | s | t | w | x | y | z];
+define V [a | e | i | o | u];
+
+! The 1SG prefix i surfaces as y before a vowel-initial stem:
+!   i^acilo -> y^acilo
+define ChangeIToYBeforeVowel [
+  i -> y || _ %^ V
+];
+
+! Insert i after l when the stem begins with a consonant:
+!   l^Geladi -> li^Geladi
+define InsertIAfterThirdPerson [
+  [..] -> i || l _ %^ C
+];
+
+! The final d of Gad/God deletes before a consonant:
+!   Gad^Geladi -> Ga^Geladi
+!   God^Geladi -> Go^Geladi
+define DeleteFinalDBeforeConsonant [
+  d -> 0 || _ %^ C
+];
+
+! Boundaries are not pronounced.
+define DeleteBoundary [
+  %^ -> 0
+];
+
+
+! ------------------------------------------------------------------
+! COMPLETE ANALYZER/GENERATOR
+! ------------------------------------------------------------------
+
+define KadiweuPossessives [PossessiveMorphotactics
+  .o. ChangeIToYBeforeVowel
+  .o. InsertIAfterThirdPerson
+  .o. DeleteFinalDBeforeConsonant
+  .o. DeleteBoundary];
+
+push defined KadiweuPossessives
+
+
+! ------------------------------------------------------------------
+! SUGGESTED TESTS AFTER SOURCING THIS FILE
+! ------------------------------------------------------------------
+!
+! apply down +POSS+1SG^Geladi  => iGeladi
+! apply down +POSS+2SG^Geladi  => GaGeladi
+! apply down +POSS+2PL^Geladi  => GaGeladi
+! apply down +POSS+3SG^Geladi  => liGeladi
+! apply down +POSS+3PL^Geladi  => liGeladi
+! apply down +POSS+1PL^Geladi  => GoGeladi
+!
+! Vowel-initial stem:
+! apply down +POSS+1SG^acilo => yacilo
+! apply down +POSS+2SG^acilo => Gadacilo
+! apply down +POSS+3SG^acilo => lacilo
+! apply down +POSS+1PL^acilo => Godacilo
+!
+! Additional roots are available with the same tags:
+! apply down +POSS+1SG^watece => iwatece
+! apply down +POSS+1SG^weenigi => iweenigi
+! apply down +POSS+1SG^odaajo => yodaajo
+! apply down +POSS+1SG^odawa+WIFE+F => yodawa
+! apply down +POSS+1SG^odawa+HUSBAND+M => yodawa
+! apply down +POSS+1SG^otaGa => yotaGa
+! apply down +POSS+1SG^omiigo => yomiigo
+!
+! Reverse analyses (apply up):
+! apply up iGeladi   => +POSS+1SG^Geladi
+! apply up GaGeladi  => +POSS+2SG^Geladi, +POSS+2PL^Geladi
+! apply up liGeladi  => +POSS+3SG^Geladi, +POSS+3PL^Geladi
+! apply up GoGeladi  => +POSS+1PL^Geladi
+! apply up yacilo    => +POSS+1SG^acilo
