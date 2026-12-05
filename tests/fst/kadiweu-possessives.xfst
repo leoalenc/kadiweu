@@ -52,7 +52,7 @@ define NounRoots [
   | [{odawa} %+WIFE:0 %+F:0]         ! wife; fem. (UD)
   | [{odawa} %+HUSBAND:0 %+M:0]     ! husband; masc. (UD)
   | [{otaGa} %+WORD:0 %+M:0]         ! word; masc. (UD)
-  | [{iwigo} %+PICTURE:0 %+M:0]      ! picture ; masc. (UD)
+  | [{iwigo} %+PICTURE:0 %+M:0]      ! spirit/image/model/picture; masc. (Griffiths 2002:85)
    | [{oiigi} %+PEOPLE:0 %+M:0]      ! people ; masc. (Griffiths 2002)
   | [{ionigi} %+SON:0 %+M:0]         ! son ; masc. (Griffiths 2002)
   | [{iona} %+DAUGHTER:0 %+F:0]         ! daughter ; fem. (Griffiths 2002)
@@ -76,6 +76,13 @@ define V [a | e | i | o | u];
 !   i^acilo -> y^acilo
 define ChangeIToYBeforeVowel [
   i -> y || _ %^ V
+];
+
+! With an i-initial root, 1SG i- coalesces with the root-initial i:
+!   i^iwigo -> iwigo (not yiwigo)
+! This rule must precede ChangeIToYBeforeVowel.
+define Delete1SGIWithRootI [
+  i -> 0 || _ %^ i
 ];
 
 ! Insert i after l when the stem begins with a consonant:
@@ -102,6 +109,7 @@ define DeleteBoundary [
 ! ------------------------------------------------------------------
 
 define KadiweuPossessives [PossessiveMorphotactics
+  .o. Delete1SGIWithRootI
   .o. ChangeIToYBeforeVowel
   .o. InsertIAfterThirdPerson
   .o. DeleteFinalDBeforeConsonant
@@ -135,6 +143,13 @@ push defined KadiweuPossessives
 ! apply down +POSS+1SG^odawa+HUSBAND+M => yodawa
 ! apply down +POSS+1SG^otaGa => yotaGa
 ! apply down +POSS+1SG^omiigo => yomiigo
+!
+! Griffiths (2002:85) records iwigo 'my spirit', liwigo 'his/her spirit',
+! and Godiwigo 'our spirit'. The root is vowel-initial iwigo; 1SG i- merges
+! with the root-initial i, while 3SG l- and 1PL God- precede the root:
+! apply down +POSS+1SG^iwigo => iwigo
+! apply down +POSS+3SG^iwigo => liwigo
+! apply down +POSS+1PL^iwigo => Godiwigo
 !
 ! Reverse analyses (apply up):
 ! apply up iGeladi   => +POSS+1SG^Geladi
