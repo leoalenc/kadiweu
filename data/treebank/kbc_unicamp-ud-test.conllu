@@ -81,7 +81,7 @@
 # text_orig = liGeladi Maria aGipegetege
 # text_por = A casa de Maria não é perto dela
 # text_por_orig = A casa de Maria não é perto dela
-1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=0:8
+1	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=0:8
 2	Maria	maria	PROPN	NPR	_	1	nmod:poss	_	TokenRange=9:14
 3-4	aGipegetege	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=15:26
 3	aG	aG	PART	NEG	Polarity=Neg	4	advmod	_	_
@@ -95,7 +95,7 @@
 # text_por = A casa está perto dela.
 # text_por_orig = A casa está perto dela
 1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
-2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=4:12
+2	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=4:12
 3	ipegetege	pegi	VERB	VBAPL	Gender[obj]=Fem|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|StandardForm=ipegitege|TokenRange=13:22
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=22:23
 
@@ -108,7 +108,7 @@
 # text_eng_orig = jidei, ideoni, idei, ideijonaGa, ideiticwaci
 # text_eng = TODO
 # comment_kbc_orig = jidei, ideoni, idei, ideijonaGa, ideiticwaci
-1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
+1	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=9:13
 3	nigotaGa	nigotaGa	NOUN	N	Gender=Fem|Number=Sing	2	obj	_	Gloss=city|MSeg=ni-gotaGa|MGloss=ANT-city|SpaceAfter=No|TokenRange=14:22
 4	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=22:23
@@ -124,7 +124,7 @@
 # text_por_orig = a casa dela/dele fica perto dele/dela
 # comment_por_orig = perguntar mais sobre a variação i/e
 1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
-2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=4:12
+2	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=4:12
 3	ipegitegi	pegi	VERB	VBAPL	Gender[obj]=Masc|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=13:22
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=22:23
 
@@ -229,7 +229,7 @@
 2	lideGegi	idi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:11
 3	loligi	oligi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nmod:poss	_	TokenRange=12:18
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=19:23
-5	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	obj	_	SpaceAfter=No|TokenRange=24:32
+5	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	obj	_	SpaceAfter=No|TokenRange=24:32
 6	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=32:33
 
 # sent_id = ped-gramm-19
@@ -295,7 +295,7 @@
 # text_orig = iGeladi idei naigi anenapioi
 # text_por_orig = a minha casa está naquela suja rua (=minha casa fica no caminho que é sujo)
 # text_por = a minha casa está naquela suja rua (=minha casa fica no caminho que é sujo).
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=8:12
 3	naigi	naigi	NOUN	N	Gender=Masc|Number=Sing	2	obj	_	TokenRange=13:18
 4-5	anenapioi	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=19:28
@@ -309,7 +309,7 @@
 # text_orig = iGeladi idei naigi me napioi
 # text_por_orig = minha casa suja fica naquela rua
 # text_por = minha casa suja fica naquela rua.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=8:12
 3	naigi	naigi	NOUN	N	Gender=Masc|Number=Sing	2	obj	_	TokenRange=13:18
 4	me	me	SCONJ	C	_	5	mark	_	TokenRange=19:21
@@ -323,7 +323,7 @@
 # text_por_orig = a casa do João, que é suja
 # text_por = A casa do João, que é suja.
 1	João	joão	PROPN	NPR	Gender=Masc	2	nmod:poss	_	TokenRange=0:4
-2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	TokenRange=5:13
+2	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	TokenRange=5:13
 3	ane	ane	PRON	WPRO	PronType=Rel	4	nsubj	_	TokenRange=14:17
 4	napioi	napioi	NOUN	N	_	2	acl:relcl	_	SpaceAfter=No|TokenRange=18:24
 5	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=24:25
@@ -333,7 +333,7 @@
 # text = iGeladi idei mijo naigi naGajo.
 # text_orig = iGeladi idei mijo naigi naGajo
 # text_por = A minha casa fica naquela rua dela.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=8:12
 3-4	mijo	_	_	_	_	_	_	_	TokenRange=13:17
 3	me	me	SCONJ	C	_	5	mark	_	_
@@ -396,7 +396,7 @@
 # text_orig = iGeladi idei digoida
 # text_por_orig = minha casa está lá
 # text_por = Minha casa está lá.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=8:12
 3	digoida	digoida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	obj	_	SpaceAfter=No|TokenRange=13:20
 4	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=20:21
@@ -407,7 +407,7 @@
 # text_orig = iGeladi ipegitaGagi
 # text_por_orig = Minha casa está perto de você
 # text_por = Minha casa está perto de você.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	ipegitaGagi	pegi	VERB	VBAPL	Mood=Ind|Number[obj]=Sing|Person[erg]=3|Person[obj]=2|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=8:19
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=19:20
 
@@ -417,9 +417,9 @@
 # text_orig = iGeladi ipegitegi liGeladi
 # text_por_orig = Minha casa está perto de sua casa
 # text_por = Minha casa está perto de sua casa.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	ipegitegi	pegi	VERB	VBAPL	Gender[obj]=Masc|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=8:17
-3	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	obj:appl	_	SpaceAfter=No|TokenRange=18:26
+3	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	obj:appl	_	SpaceAfter=No|TokenRange=18:26
 4	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=26:27
 
 # sent_id = ped-gramm-35
@@ -429,7 +429,7 @@
 # text_por_orig = Minha casa está perto desta rua suja (que está suja)
 # text_por_alt1 = Minha casa está perto desta rua suja.
 # text_por_alt2 = Minha casa está perto desta rua, que está suja.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	ipegitegi	pegi	VERB	VBAPL	Gender[obj]=Masc|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=8:17
 3	naigi	naigi	NOUN	N	Gender=Masc|Number=Sing	2	obj:appl	_	TokenRange=18:23
 4	ane	ane	PRON	WPRO	PronType=Rel	5	nsubj	_	TokenRange=24:27
@@ -442,7 +442,7 @@
 # text_orig = iGeladi ipegitegi naigi me napioi
 # text_por_orig = minha casa está perto da rua suja
 # text_por = minha casa está perto da rua suja.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	ipegitegi	pegi	VERB	VBAPL	Gender[obj]=Masc|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=8:17
 3	naigi	naigi	NOUN	N	Gender=Masc|Number=Sing	2	obj:appl	_	TokenRange=18:23
 4	me	me	SCONJ	C	_	5	mark	_	TokenRange=24:26
@@ -455,7 +455,7 @@
 # text_orig = iGeladi aGipegitegi weiigi
 # text_por_orig = Minha casa não fica perto do rio
 # text_por = Minha casa não fica perto do rio.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	3	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	3	nsubj	_	TokenRange=0:7
 2-3	aGipegitegi	_	_	_	_	_	_	_	TokenRange=8:19
 2	aG	aG	PART	NEG	Polarity=Neg	3	advmod	_	_
 3	ipegitegi	pegi	VERB	VBAPL	Gender[obj]=Masc|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	_
@@ -491,7 +491,7 @@
 # text_orig = iGeladi digoida weiigi .
 # text_por_orig = Minha casa é no rio.
 # text_por = Minha casa é no rio.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	3	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	3	nsubj	_	TokenRange=0:7
 2	digoida	digoida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	TokenRange=8:15
 3	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|TokenRange=16:22
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=22:23
@@ -502,7 +502,7 @@
 # text_orig = iGeladi idei weiigi .
 # text_por_orig = Minha casa é no rio.
 # text_por = Minha casa é no rio.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=8:12
 3	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No|TokenRange=13:19
 4	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=19:20
@@ -514,7 +514,7 @@
 # text_por_orig = A cidade da casa dela é perto do rio.
 # text_por = A cidade da casa dela é perto do rio.
 1	nigotaGa	nigotaGa	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=0:8
-2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	1	nmod:poss	_	TokenRange=9:17
+2	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	1	nmod:poss	_	TokenRange=9:17
 3	ipegitegi	pegi	VERB	VBAPL	Gender[obj]=Masc|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=18:27
 4	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	3	obj:appl	_	SpaceAfter=No|TokenRange=28:34
 5	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=34:35
@@ -551,7 +551,7 @@
 # text_por_orig = A casa do João é suja.
 # text_por = A casa do João é suja.
 1	João	joão	PROPN	NPR	Gender=Masc	2	nmod:poss	_	TokenRange=0:4
-2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=5:13
+2	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=5:13
 3	napioi	napioi	NOUN	N	_	0	root	_	SpaceAfter=No|TokenRange=14:20
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=20:21
 
@@ -561,7 +561,7 @@
 # text_orig = liGeladi João napioi .
 # text_por_orig = A casa do João é suja.
 # text_por = A casa do João é suja.
-1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=0:8
+1	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=0:8
 2	João	joão	PROPN	NPR	Gender=Masc	1	nmod:poss	_	TokenRange=9:13
 3	napioi	napioi	NOUN	N$	_	0	root	_	SpaceAfter=No|TokenRange=14:20
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=20:21
@@ -572,7 +572,7 @@
 # text_orig = liGeladi ipegitege niweiigi nigotaGa .
 # text_por_orig = A casa dele/dela é perto da cidade da lagoa.
 # text_por = A casa dele/dela é perto da cidade da lagoa.
-1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
+1	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	ipegitege	pegi	VERB	VBAPL	Gender[obj]=Fem|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
 3	niweiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	4	nmod:poss	_	Gloss=lake|MSeg=n-weiigi|MGloss=Ant-lake|TokenRange=19:27
 4	nigotaGa	nigotaGa	NOUN	N$	Gender=Fem|Number=Sing	2	obj:appl	_	SpaceAfter=No|TokenRange=28:36
@@ -584,7 +584,7 @@
 # text_orig = liGeladi ipegitegi niweiigi nigotaGa .
 # text_por_orig = A casa dele/dela é perto da lagoa da cidade.
 # text_por = A casa dele/dela é perto da lagoa da cidade.
-1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
+1	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	ipegitegi	pegi	VERB	VBAPL	Gender[obj]=Masc|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
 3	niweiigi	weiigi	NOUN	N$	Gender=Masc|Number=Sing	2	obj:appl	_	TokenRange=19:27
 4	nigotaGa	nigotaGa	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	SpaceAfter=No|TokenRange=28:36
@@ -1043,7 +1043,7 @@
 # text_orig = iGeladi digoida weiigi
 # text_por_orig = Minha casa é no rio
 # text_por = Minha casa é no rio.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	3	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	3	nsubj	_	TokenRange=0:7
 2	digoida	digoida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	TokenRange=8:15
 3	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|TokenRange=16:22
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=22:23
@@ -1054,7 +1054,7 @@
 # text_orig = iGeladi idei weiigi
 # text_por_orig = Minha casa é no rio
 # text_por = Minha casa é no rio.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=8:12
 3	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No|TokenRange=13:19
 4	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=19:20
@@ -1065,7 +1065,7 @@
 # text_orig = iGeladi ideaGi weiigi
 # text_por_orig = Minha casa é no rio
 # text_por = Minha casa é no rio.
-1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
+1	iGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	ideaGi	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin|Voice=Inv	0	root	_	Directional=Toward|TokenRange=8:14
 3	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No|TokenRange=15:21
 4	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=21:22
@@ -1313,7 +1313,7 @@
 5	aG	aG	PART	NEG	Polarity=Neg	8	advmod	_	_
 6	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	8	det	_	_
 7	digoida	digoida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	8	det	_	TokenRange=30:37
-8	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=38:46
+8	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=38:46
 9	.	.	PUNCT	PUNCT	_	8	punct	_	SpaceAfter=No|TokenRange=46:47
 
 # sent_id = van-data-34
@@ -1518,7 +1518,7 @@
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
 1	nigotaGa	nigotaGa	NOUN	N$	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=0:8
-2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	1	nmod:poss	_	TokenRange=9:17
+2	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	1	nmod:poss	_	TokenRange=9:17
 3	ipegitege	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=18:27
 4	akiidi	akiidi	NOUN	N	_	3	obj:appl	_	SpaceAfter=No|TokenRange=28:34
 5	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=34:35
@@ -1566,7 +1566,7 @@
 # project_git_commit = bb116f1cd6838c21ee591dcb404dcd52d9026382
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
-1	ligeladi	Geladi	NOUN	N$	Person[psor]=3|Typo=Yes	2	nsubj	_	CorrectForm=liGeladi|TokenRange=0:8
+1	ligeladi	iGeladi	NOUN	N$	Person[psor]=3|Typo=Yes	2	nsubj	_	CorrectForm=liGeladi|TokenRange=0:8
 2	ipegitege	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
 3	niweiigi	weiigi	NOUN	N	_	4	nmod:poss	_	TokenRange=19:27
 4	nigotaGa	nigotaGa	NOUN	N$	Gender=Fem|Number=Sing	2	obj:appl	_	SpaceAfter=No|TokenRange=28:36
@@ -1582,7 +1582,7 @@
 # project_git_commit = bb116f1cd6838c21ee591dcb404dcd52d9026382
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
-1	ligeladi	Geladi	NOUN	N$	Person[psor]=3	2	nsubj	_	CorrectForm=liGeladi|TokenRange=0:8
+1	ligeladi	iGeladi	NOUN	N$	Person[psor]=3	2	nsubj	_	CorrectForm=liGeladi|TokenRange=0:8
 2	ipegitegi	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
 3	niweiigi	weiigi	NOUN	N$	_	2	obj:appl	_	TokenRange=19:27
 4	nigotaGa	nigotaGa	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	SpaceAfter=No|TokenRange=28:36
@@ -1659,7 +1659,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	LiGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=0:8
+1	LiGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=0:8
 2-3	midi	_	_	_	_	_	_	_	TokenRange=9:13
 2	me	me	SCONJ	C	_	4	mark	_	_
 3	idi	idi	DET	D	Gender=Masc|PronType=Dem	4	det	_	_
@@ -2088,7 +2088,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
+1	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	ipegitege	pegi	VERB	VBAPL	Mood=Ind|Number[erg]=Sing|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
 3	nakidi	akiidi	NOUN	N$	Gender=Masc|Number=Sing	2	obj:appl	_	StandardForm=nakiidi|TokenRange=19:25
 4	nigotaGa	nigotaGa	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	SpaceAfter=No|TokenRange=26:34
@@ -2104,7 +2104,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
+1	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	ipegitege	pegi	VERB	VBAPL	Mood=Ind|Number[erg]=Sing|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
 3	nakidi	akiidi	NOUN	N$	Gender=Masc|Number=Sing	2	obj:appl	_	StandardForm=nakiidi|TokenRange=19:25
 4	nigotaGa	nigotaGa	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	SpaceAfter=No|TokenRange=26:34
@@ -2694,7 +2694,7 @@
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
 1	nigotaGa	nigotaGa	NOUN	N$	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=0:8
-2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	1	nmod:poss	_	TokenRange=9:17
+2	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	1	nmod:poss	_	TokenRange=9:17
 3	ipegitegi	pegi	VERB	VBAPL	Gender[obj]=Masc|Mood=Ind|Number[erg]=Sing|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=18:27
 4	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	3	obj:appl	_	SpaceAfter=No|TokenRange=28:34
 5	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=34:35
