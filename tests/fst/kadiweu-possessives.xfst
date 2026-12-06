@@ -44,7 +44,7 @@ define PossessivePrefixes [
 ! Gender is taken from the UD treebank where attested; acilo and weenigi
 ! are marked from Griffiths (2002), s.v. -acilo and niweenigi.
 define NounRoots [
-    [{Geladi} %+HOUSE:0 %+M:0]       ! house; masc. (UD)
+    [{iGeladi} %+HOUSE:0 %+M:0]       ! house; masc. (UD)
   | [{acilo} %+HEAD:0 %+M:0]         ! head; masc. (Griffiths 2002)
   | [{watece} %+CANOE:0 %+F:0]       ! canoe; fem. (UD)
   | [{weenigi} %+FOOD:0 %+M:0]       ! food; masc. (Griffiths 2002)

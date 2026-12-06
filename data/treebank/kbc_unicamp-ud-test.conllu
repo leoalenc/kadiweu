@@ -250,7 +250,7 @@
 # text_por_orig = a fotografia é/está bonita
 # text_por = a fotografia é/está bonita.
 1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
-2	niwigo	wigo	NOUN	N$	Gender=Masc|Number=Sing	3	nsubj	_	TokenRange=4:10
+2	niwigo	iwigo	NOUN	N$	Gender=Masc|Number=Sing	3	nsubj	_	TokenRange=4:10
 3	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=11:22
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=22:23
 
@@ -945,7 +945,7 @@
 # text_orig = liwigo niganigawanigi libinienigi
 # text_por_orig = Esta fotografia da criança é bonita .
 # text_por = Esta fotografia da criança é bonita.
-1	liwigo	wigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=0:6
+1	liwigo	iwigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=0:6
 2	niganigawanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	1	nmod:poss	_	StandardForm=nigaanigawaanigi|TokenRange=7:21
 3	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=22:33
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=33:34
@@ -1358,7 +1358,7 @@
 # text_por = este leite está quente.
 1	idowa	ida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=idoa|TokenRange=0:5
 2	waca	waca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=6:10
-3	lotiidi	otiidi	NOUN	N$	_	4	nsubj	_	TokenRange=11:18
+3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=11:18
 4	dapicoGo	apicoGo	VERB	VB	Mood=Ind|Number=Sing|Person=3|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=19:27
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=27:28
 
@@ -1370,7 +1370,7 @@
 # text_por = estes ovos da fotografia dela estão bonitos.
 1	ijoa	ijo	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	StandardForm=ijoa|TokenRange=0:5
 2	nigetedi	getegi	NOUN	N	Gender=Masc|Number=Plur	4	nsubj	_	TokenRange=6:14
-3	liwigo	wigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nmod:poss	_	TokenRange=15:21
+3	liwigo	iwigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nmod:poss	_	TokenRange=15:21
 4	libinienaGa	binie	NOUN	N$	Degree=Dim|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=22:33
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=33:34
 
@@ -1435,7 +1435,7 @@
 # ud_review_status = DONE
 1	niGidowa	niGida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
 2	waca	waca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=9:13
-3	lotiidi	otiidi	NOUN	N$	_	4	nsubj	_	TokenRange=14:21
+3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=14:21
 4	dapikoGo	apiko	VERB	VB	Mood=Ind|Number=Plur|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=22:30
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=30:31
 
@@ -1451,7 +1451,7 @@
 # ud_review_status = DONE
 1	NiGidoa	niGida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:7
 2	waca	waca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=8:12
-3	lotiidi	otiidi	NOUN	N$	Person[psor]=3	4	nsubj	_	TokenRange=13:20
+3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=13:20
 4	dapicoGo	apicoGo	VERB	VB	Mood=Ind|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=21:29
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=29:30
 
@@ -1534,7 +1534,7 @@
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
 1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
-2	liwigo	wigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:10
+2	liwigo	iwigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:10
 3	niganigawanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	2	nmod:poss	_	StandardForm=nigaanigawaanigi|TokenRange=11:25
 4	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=26:37
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=37:38
@@ -1837,7 +1837,7 @@
 1	niGidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	TokenRange=0:8
 2	okokodi	okokodi	NOUN	N	_	3	nmod:poss	_	TokenRange=9:16
 3	ligetedi	getegi	NOUN	N$	Number=Plur|Person[psor]=3	5	nsubj	_	TokenRange=17:25
-4	liwigo	wigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nmod:poss	_	TokenRange=26:32
+4	liwigo	iwigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nmod:poss	_	TokenRange=26:32
 5	libinienaGa	binie	NOUN	N$	Degree=Dim|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=33:44
 6	.	.	PUNCT	PUNCT	_	5	punct	_	SpaceAfter=No|TokenRange=44:45
 
@@ -2323,7 +2323,7 @@
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
 1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	TokenRange=0:3
-2	niwigo	wigo	NOUN	N	Gender=Masc|Number=Sing	3	nmod:poss	_	TokenRange=4:10
+2	niwigo	iwigo	NOUN	N	Gender=Masc|Number=Sing	3	nmod:poss	_	TokenRange=4:10
 3	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	5	nsubj	_	TokenRange=11:22
 4	ijowa	ijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	TokenRange=23:28
 5	nigetedi	getegi	NOUN	N$	Number=Plur	0	root	_	SpaceAfter=No|TokenRange=29:37
@@ -2341,7 +2341,7 @@
 # ud_review_status = DONE
 1	ijoa	ijo	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	TokenRange=0:4
 2	nigetedi	getegi	NOUN	N	Gender=Masc|Number=Plur	4	nsubj	_	TokenRange=5:13
-3	niwigo	wigo	NOUN	N	_	2	nmod:poss	_	TokenRange=14:20
+3	niwigo	iwigo	NOUN	N	Gender=Masc|Number=Sing	2	nmod:poss	_	TokenRange=14:20
 4	libinienigipi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=21:34
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=34:35
 
@@ -2715,7 +2715,7 @@
 4-5	midi	_	_	_	_	_	_	_	TokenRange=26:30
 4	me	me	SCONJ	C	_	6	mark	_	_
 5	idi	idi	DET	D	PronType=Dem	6	det	_	_
-6	niwigo	wigo	NOUN	N	_	3	acl:relcl	_	TokenRange=31:37
+6	niwigo	iwigo	NOUN	N	Gender=Masc|Number=Sing	3	acl:relcl	_	TokenRange=31:37
 7	libinienaGa	binie	NOUN	N$	Degree=Dim|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=38:49
 8	.	.	PUNCT	PUNCT	_	7	punct	_	SpaceAfter=No|TokenRange=49:50
 
