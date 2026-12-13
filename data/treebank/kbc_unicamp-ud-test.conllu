@@ -261,7 +261,7 @@
 # text_por_orig = A língua do teu irmão 
 # text_por = A língua do teu irmão.
 1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
-2	nioladi	nioladi	NOUN	N	Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	TokenRange=4:11
+2	nioladi	ioladi	NOUN	N	Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	TokenRange=4:11
 3	Ganixoa	nixoa	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=2	2	nmod:poss	_	SpaceAfter=No|TokenRange=12:19
 4	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=19:20
 
@@ -272,7 +272,7 @@
 # text_por_orig = A língua do irmão dele/dela é bonita
 # text_por = A língua do irmão dele/dela é bonita.
 1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
-2	nioladi	nioladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:11
+2	nioladi	ioladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:11
 3	nioxoa	nioxoa	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nmod:poss	_	TokenRange=12:18
 4	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=19:30
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=30:31
@@ -284,7 +284,7 @@
 # text_por_orig = A língua do marido/esposa dele/dela é bonita
 # text_por = A língua do marido/esposa dele/dela é bonita.
 1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
-2	nioladi	nioladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:11
+2	nioladi	ioladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:11
 3	lodawa	odawa	NOUN	N$	Gender=Fem,Masc|Number=Sing|Person[psor]=3	2	nmod:poss	_	TokenRange=12:18
 4	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=19:30
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=30:31
@@ -363,7 +363,7 @@
 # text_orig = Eyodi me niganaGacanajo
 # text_por_orig = Meu pai que era cantor
 # text_por = Meu pai que era cantor.
-1	eyodi	eyodi	NOUN	N$	_	0	root	_	TokenRange=0:5
+1	eyodi	eyodi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	0	root	_	TokenRange=0:5
 2	me	me	SCONJ	C	_	1	mark	_	TokenRange=6:8
 3	niganaGacanajo	niganagacanajo	NOUN	N	Gender=Masc|Number=Sing	1	acl:relcl	_	SpaceAfter=No|TokenRange=9:23
 4	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=23:24
@@ -385,7 +385,7 @@
 # text_orig = Eyodi daGa niganaGacanajo
 # text_por_orig = Meu pai se fosse cantor
 # text_por = Meu pai se fosse cantor.
-1	Eyodi	eyodi	NOUN	N$	_	0	root	_	TokenRange=0:5
+1	Eyodi	eyodi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	0	root	_	TokenRange=0:5
 2	daGa	daga	SCONJ	C	_	3	mark	_	TokenRange=6:10
 3	niganaGacanajo	niganaGacanajo	NOUN	N	Gender=Masc|Number=Sing	1	advcl	_	SpaceAfter=No|TokenRange=11:25
 4	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=25:26
@@ -1263,7 +1263,7 @@
 # text_orig = iwalepodi ja libinienigipi
 # text_por_orig = as mulheres estão bonitas
 # text_por = as mulheres estão bonitas.
-1	iwalepodi	iwaalo	NOUN	N	_	3	nsubj	_	StandardForm=iwaalepodi|TokenRange=0:9
+1	iwalepodi	iwaalo	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	StandardForm=iwaalepodi|TokenRange=0:9
 2	ja	jaG	AUX	T	Aspect=Perf	3	aux	_	TokenRange=10:12
 3	libinienigipi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=13:26
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=26:27
@@ -1466,13 +1466,13 @@
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
 1	niGijo	niGijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:6
-2	nelokodi	nelokodi	NOUN	N$	_	4	nsubj	_	TokenRange=7:15
+2	nelokodi	nelokodi	NOUN	N$	Gender=Masc|Number=Sing	4	nsubj	_	TokenRange=7:15
 3	Maria	maria	PROPN	NPR	_	2	nmod:poss	_	TokenRange=16:21
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=22:26
 5-6	midi	_	_	_	_	_	_	_	TokenRange=27:31
 5	me	me	SCONJ	C	_	7	mark	_	_
 6	idi	idi	DET	D	PronType=Dem	7	det	_	_
-7	akiidi	akiidi	NOUN	N	_	4	obj	_	SpaceAfter=No|TokenRange=32:38
+7	akiidi	akiidi	NOUN	N	Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No|TokenRange=32:38
 8	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=38:39
 
 # sent_id = hil-data-62
@@ -1487,7 +1487,7 @@
 # ud_review_status = DONE
 1	NaGada	niGida	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	StandardForm=naGada|TokenRange=0:6
 2	libiwe	ibiwe	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=7:13
-3	niale	niale	NOUN	N	_	2	nmod:poss	_	TokenRange=14:19
+3	niale	niale	NOUN	N	Gender=Fem|Number=Sing	2	nmod:poss	_	TokenRange=14:19
 4	ixagodi	ixagodi	VERB	VB	_	0	root	_	SpaceAfter=No|TokenRange=20:27
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=27:28
 
@@ -1502,7 +1502,7 @@
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
 1	Nigijoa	niGijo	DET	D	Gender=Masc|Number=Plur|PronType=Dem|Typo=Yes	2	det	_	CorrectForm=NiGijoa|TokenRange=0:7
-2	lianaGa	lianaGa	NOUN	N$	_	4	nsubj	_	TokenRange=8:15
+2	lianaGa	lianaGa	NOUN	N$	Gender=Fem|Number=Plur	4	nsubj	_	StandardForm=lionaGa|StandardLemma=iona|TokenRange=8:15
 3	Maria	maria	PROPN	NPR	_	2	nmod:poss	_	TokenRange=16:21
 4	libinienigipi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=22:35
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=35:36
@@ -1520,7 +1520,7 @@
 1	nigotaGa	nigotaGa	NOUN	N$	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=0:8
 2	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	1	nmod:poss	_	TokenRange=9:17
 3	ipegitege	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=18:27
-4	akiidi	akiidi	NOUN	N	_	3	obj:appl	_	SpaceAfter=No|TokenRange=28:34
+4	akiidi	akiidi	NOUN	N	Gender=Masc|Number=Sing	3	obj:appl	_	SpaceAfter=No|TokenRange=28:34
 5	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=34:35
 
 # sent_id = van-data-31
@@ -1550,7 +1550,7 @@
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
 1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
-2	lemé	emé	NOUN	N$	_	4	nsubj	_	TokenRange=4:8
+2	lemé	emé	NOUN	N$	Gender=Masc|Number=Sing	4	nsubj	_	TokenRange=4:8
 3	Maria	maria	PROPN	NPR	_	2	nmod:poss	_	TokenRange=9:14
 4	ipegitegi	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=15:24
 5	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	4	obj:appl	_	SpaceAfter=No|TokenRange=25:31
@@ -1568,7 +1568,7 @@
 # ud_review_status = DONE
 1	ligeladi	iGeladi	NOUN	N$	Person[psor]=3|Typo=Yes	2	nsubj	_	CorrectForm=liGeladi|TokenRange=0:8
 2	ipegitege	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
-3	niweiigi	weiigi	NOUN	N	_	4	nmod:poss	_	TokenRange=19:27
+3	niweiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	4	nmod:poss	_	TokenRange=19:27
 4	nigotaGa	nigotaGa	NOUN	N$	Gender=Fem|Number=Sing	2	obj:appl	_	SpaceAfter=No|TokenRange=28:36
 5	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=36:37
 
@@ -1584,7 +1584,7 @@
 # ud_review_status = DONE
 1	ligeladi	iGeladi	NOUN	N$	Person[psor]=3	2	nsubj	_	CorrectForm=liGeladi|TokenRange=0:8
 2	ipegitegi	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
-3	niweiigi	weiigi	NOUN	N$	_	2	obj:appl	_	TokenRange=19:27
+3	niweiigi	weiigi	NOUN	N$	Gender=Masc|Number=Plur	2	obj:appl	_	TokenRange=19:27
 4	nigotaGa	nigotaGa	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	SpaceAfter=No|TokenRange=28:36
 5	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=36:37
 
@@ -1778,7 +1778,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	dibixodi	dibixodi	NOUN	N	_	2	nsubj	_	TokenRange=0:8
+1	dibixodi	dibixodi	NOUN	N	Gender=Masc|Number=Sing	2	nsubj	_	TokenRange=0:8
 2	ideiticoaci	dei	VERB	VB	Mood=Ind|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=9:20
 3-4	maditaGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=21:29
 3	me	me	SCONJ	C	_	4	mark	_	_
@@ -1835,7 +1835,7 @@
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
 1	niGidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	TokenRange=0:8
-2	okokodi	okokodi	NOUN	N	_	3	nmod:poss	_	TokenRange=9:16
+2	okokodi	okokodi	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	StandardForm=okoGokoodi|StandardLemma=okoGokoodi|TokenRange=9:16
 3	ligetedi	getegi	NOUN	N$	Number=Plur|Person[psor]=3	5	nsubj	_	TokenRange=17:25
 4	liwigo	iwigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nmod:poss	_	TokenRange=26:32
 5	libinienaGa	binie	NOUN	N$	Degree=Dim|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=33:44
@@ -1987,7 +1987,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	oko	oko	NOUN	N	_	3	nsubj	_	TokenRange=0:3
+1	oko	oko	PRON	N	Number=Plur|Person=1|PronType=Prs	3	nsubj	_	TokenRange=0:3
 2-3	aidejonaGa	_	_	_	_	_	_	_	TokenRange=4:14
 2	aG	aG	PART	NEG	Polarity=Neg	3	advmod	_	_
 3	idejonaGa	dei	VERB	VB	Mood=Ind|Number[erg]=Plur|Person[erg]=1|VerbForm=Fin|Voice=Inv	0	root	_	_
@@ -2140,7 +2140,7 @@
 2	nigaanigawaanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	3	nsubj	_	TokenRange=7:23
 3	etini	et	VERB	VB	Gender=Masc|Mood=Ind|VerbForm=Fin	0	root	_	TokenRange=24:29
 4	liwatece	watece	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	3	obj	_	TokenRange=30:38
-5	ideloGole	ideloGole	NOUN	N	_	4	nmod:poss	_	SpaceAfter=No|TokenRange=39:48
+5	ideloGole	ideloGole	NOUN	N	Gender=Fem|Number=Sing	4	nmod:poss	_	SpaceAfter=No|TokenRange=39:48
 6	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=48:49
 
 # sent_id = van-data-25
@@ -2631,7 +2631,7 @@
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
 1	libiwe	ibiwe	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=0:6
-2	niale	niale	NOUN	N	_	1	nmod:poss	_	TokenRange=7:12
+2	niale	niale	NOUN	N	Gender=Fem|Number=Sing	1	nmod:poss	_	TokenRange=7:12
 3	ixagodi	xagodi	VERB	VB	Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|TokenRange=13:20
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=20:21
 
@@ -2710,7 +2710,7 @@
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
 1	niGidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	TokenRange=0:8
-2	okokodi	okokodi	NOUN	N	_	3	nmod:poss	_	TokenRange=9:16
+2	okokodi	okokodi	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=9:16
 3	ligetedi	getegi	NOUN	N$	Number=Plur|Person[psor]=3	7	nsubj	_	TokenRange=17:25
 4-5	midi	_	_	_	_	_	_	_	TokenRange=26:30
 4	me	me	SCONJ	C	_	6	mark	_	_
