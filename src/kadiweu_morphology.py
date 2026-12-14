@@ -11,6 +11,7 @@ Current scope
 -------------
 - Deictic/numeral-classifier roots used in nG- demonstrative/pronominal forms.
 - Generation of standard and reduced/non-standard nG- forms.
+- Generation of bare gender + deictic-root classifier forms.
 - Diagnostic inspection of generated mappings.
 
 Linguistic note
@@ -75,9 +76,9 @@ GENDER_VOWELS: Dict[str, str] = {
 
 
 
-def pluralize_ng_form(singular_form: str) -> str:
+def pluralize_classifier_form(singular_form: str) -> str:
     """
-    Build the plural form of an nG- demonstrative.
+    Build the dictionary-based plural form of a classifier.
 
     Griffiths (2002):
         niGidi -> niGidiwa
@@ -96,6 +97,55 @@ def pluralize_ng_form(singular_form: str) -> str:
         return singular_form + "a"
 
     return singular_form + "wa"
+
+
+# Preserve the existing public name for converter code that imports it.
+pluralize_ng_form = pluralize_classifier_form
+
+
+def build_bare_deictic_form_map(
+    roots: Optional[Mapping[str, Mapping[str, str]]] = None,
+    gender_vowels: Optional[Mapping[str, str]] = None,
+) -> Dict[str, Dict[str, str]]:
+    """Build forms with the pattern GENDER + DEICTIC_ROOT, without nG-.
+
+    Both gendered singulars are listed. Plural forms are generated from the
+    masculine (i-) form, and are shared by the two genders, reflecting the
+    masculine-shaped plural series. This follows the current Griffiths-based
+    inventory; spelling variants are intentionally handled separately.
+    """
+    roots = roots or DEICTIC_ROOT_GLOSSES
+    gender_vowels = gender_vowels or GENDER_VOWELS
+    out: Dict[str, Dict[str, str]] = {}
+
+    for root, gloss_info in roots.items():
+        for vowel, gender in gender_vowels.items():
+            singular = f"{vowel}{root}"
+            out[singular] = {
+                "standard_form": singular,
+                "upos": "DET",
+                "xpos": "D",
+                "feats": f"Gender={gender}|Number=Sing|PronType=Dem",
+                "gender": gender,
+                "number": "Sing",
+                "deictic_root": root,
+                **dict(gloss_info),
+            }
+
+        masculine_singular = f"i{root}"
+        plural = pluralize_classifier_form(masculine_singular)
+        out[plural] = {
+            "standard_form": plural,
+            "upos": "DET",
+            "xpos": "D",
+            "feats": "Gender=Masc|Number=Plur|PronType=Dem",
+            "gender": "Masc",
+            "number": "Plur",
+            "deictic_root": root,
+            **dict(gloss_info),
+        }
+
+    return out
 
 def build_ng_deictic_form_map(
     roots: Optional[Mapping[str, Mapping[str, str]]] = None,
@@ -131,49 +181,12 @@ def build_ng_deictic_form_map(
     out: Dict[str, Dict[str, str]] = {}
 
     for root, gloss_info in roots.items():
+        # Singulars contrast in gender and have both standard and reduced
+        # spellings.
         for vowel, gender in gender_vowels.items():
             standard_form = f"n{vowel}G{vowel}{root}"
             reduced_form = f"nG{vowel}{root}"
-            plural_form = pluralize_ng_form(standard_form)
-            reduced_plural_form = pluralize_ng_form(reduced_form)
-
-            out[reduced_form] = {
-                "standard_form": standard_form,
-                "standard_lemma": standard_form,
-                "upos": "DET",
-                "xpos": "D",
-                "feats": f"Gender={gender}|Number=Sing",
-                "gender": gender,
-                "number": "Sing",
-                "deictic_root": root,
-                **dict(gloss_info),
-            }
-
-            out[reduced_plural_form] = {
-                "standard_form": plural_form,
-                "standard_lemma": standard_form,
-                "upos": "DET",
-                "xpos": "D",
-                "feats": "Gender=Masc|Number=Plur",
-                "gender": "Masc",
-                "number": "Plur",
-                "deictic_root": root,
-                **dict(gloss_info),
-            }
-
-            out[plural_form] = {
-                "standard_form": plural_form,
-                "standard_lemma": standard_form,
-                "upos": "DET",
-                "xpos": "D",
-                "feats": "Gender=Masc|Number=Plur",
-                "gender": "Masc",
-                "number": "Plur",
-                "deictic_root": root,
-                **dict(gloss_info),
-            }
-            
-            out[standard_form] = {
+            singular_info = {
                 "standard_form": standard_form,
                 "standard_lemma": standard_form,
                 "upos": "DET",
@@ -183,7 +196,28 @@ def build_ng_deictic_form_map(
                 "number": "Sing",
                 "deictic_root": root,
                 **dict(gloss_info),
+            }
+            out[reduced_form] = dict(singular_info)
+            out[standard_form] = dict(singular_info)
+
+        # Plural number neutralizes singular gender. Generate just the
+        # masculine-shaped plural and its reduced spelling for both genders.
+        masculine_singular = f"niGi{root}"
+        plural_form = pluralize_classifier_form(masculine_singular)
+        reduced_plural_form = "n" + plural_form[2:]
+        plural_info = {
+            "standard_form": plural_form,
+            "standard_lemma": plural_form,
+            "upos": "DET",
+            "xpos": "D",
+            "feats": "Gender=Masc|Number=Plur",
+            "gender": "Masc",
+            "number": "Plur",
+            "deictic_root": root,
+            **dict(gloss_info),
         }
+        out[plural_form] = dict(plural_info)
+        out[reduced_plural_form] = dict(plural_info)
 
     return out
 
@@ -270,6 +304,14 @@ def test_ng_deictic_forms() -> None:
     print()
     print("Simple form_corrections table:")
     pprint(build_form_corrections_from_ng_deictics(ng_map), sort_dicts=True)
+
+    print()
+    print("Bare gender + deictic-root forms (Griffiths-based):")
+    for form, info in sorted(build_bare_deictic_form_map().items()):
+        print(
+            f"{form:8s} {info['feats']:43s} "
+            f"root={info['deictic_root']:2s} gloss={format_gloss(info)}"
+        )
 
 
 def format_gloss(info: Mapping[str, str]) -> str:
