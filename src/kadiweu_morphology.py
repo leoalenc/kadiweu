@@ -191,7 +191,7 @@ def build_ng_deictic_form_map(
                 "standard_lemma": standard_form,
                 "upos": "DET",
                 "xpos": "D",
-                "feats": f"Gender={gender}|Number=Sing|PronType=Dem",
+                "feats": f"Deixis=Prox|Gender={gender}|Number=Sing|PronType=Dem",
                 "gender": gender,
                 "number": "Sing",
                 "deictic_root": root,
@@ -210,7 +210,7 @@ def build_ng_deictic_form_map(
             "standard_lemma": plural_form,
             "upos": "DET",
             "xpos": "D",
-            "feats": "Gender=Masc|Number=Plur",
+            "feats": "Deixis=Prox|Gender=Masc|Number=Plur|PronType=Dem",
             "gender": "Masc",
             "number": "Plur",
             "deictic_root": root,
@@ -289,17 +289,12 @@ def test_ng_deictic_forms() -> None:
     """
     ng_map = build_ng_deictic_form_map()
 
-    print("Generated reduced/non-standard nG- forms:")
-    print()
-
-    for reduced_form in sorted(ng_map):
-        info = ng_map[reduced_form]
-        print(
-            f"{reduced_form:8s} -> {info['standard_form']:8s} "
-            f"gender={info['gender']:4s} "
-            f"root={info['deictic_root']:2s} "
-            f"gloss={format_gloss(info)}"
-        )
+    print("Reduced/non-standard nG- forms:")
+    print_classifier_rows(
+        (form, info)
+        for form, info in sorted(ng_map.items())
+        if form != info["standard_form"]
+    )
 
     print()
     print("Simple form_corrections table:")
@@ -307,10 +302,16 @@ def test_ng_deictic_forms() -> None:
 
     print()
     print("Bare gender + deictic-root forms (Griffiths-based):")
-    for form, info in sorted(build_bare_deictic_form_map().items()):
+    print_classifier_rows(sorted(build_bare_deictic_form_map().items()))
+
+
+def print_classifier_rows(rows: Iterable[tuple[str, Mapping[str, str]]]) -> None:
+    """Print classifier entries with a shared column layout."""
+    print(f"{'form':10s} {'standard_form':14s} {'features':50s} root  gloss")
+    for form, info in rows:
         print(
-            f"{form:8s} {info['feats']:43s} "
-            f"root={info['deictic_root']:2s} gloss={format_gloss(info)}"
+            f"{form:10s} {info['standard_form']:14s} {info['feats']:50s} "
+            f"{info['deictic_root']:4s}  {format_gloss(info)}"
         )
 
 
