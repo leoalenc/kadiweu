@@ -198,7 +198,7 @@
 # text_por_orig = A comunidade dele/dela é bonita
 # text_por_alt1 = A comunidade dele é bonita.
 # text_por_alt2 = A comunidade dela é bonita.
-1	loigipodi	oigi	NOUN	N$	Gender=Masc|Number=Plur|Person[psor]=3	2	nsubj	_	TokenRange=0:9
+1	loigipodi	oiigi	NOUN	N$	Gender=Masc|Number=Plur|Person[psor]=3	2	nsubj	_	StandardForm=loiigiwepodi|TokenRange=0:9
 2	libinienigipi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=10:23
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=23:24
 
@@ -210,7 +210,7 @@
 # text_por_orig = A comunidade do menino é perto da cidade de vocês
 # text_eng = TODO
 1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
-2	loigi	oigi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	5	nsubj	_	TokenRange=4:9
+2	loigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	5	nsubj	_	StandardForm=loiigi|TokenRange=4:9
 3	ijo	ijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	TokenRange=10:13
 4	niganigi	niganigi	NOUN	N	Gender=Masc|Number=Sing	2	nmod:poss	_	TokenRange=14:22
 5	ipegitegi	pegi	VERB	VBAPL	Gender[obj]=Masc|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=23:32
@@ -1345,7 +1345,7 @@
 # text_por_orig = este leite está quente
 # text_por = este leite está quente.
 1	niGidowa	niGida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
-2	waca	waca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=9:13
+2	waca	waaca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	StandardForm=waaca|TokenRange=9:13
 3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=14:21
 4	dapicoGo	apicoGo	VERB	VB	Mood=Ind|Number=Sing|Person=3|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=22:30
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=30:31
@@ -1357,7 +1357,7 @@
 # text_por_orig = este leite está quente
 # text_por = este leite está quente.
 1	idowa	ida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=idoa|TokenRange=0:5
-2	waca	waca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=6:10
+2	waca	waaca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	StandardForm=waaca|TokenRange=6:10
 3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=11:18
 4	dapicoGo	apicoGo	VERB	VB	Mood=Ind|Number=Sing|Person=3|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=19:27
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=27:28
@@ -1434,7 +1434,7 @@
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
 1	niGidowa	niGida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
-2	waca	waca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=9:13
+2	waca	waaca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	StandardForm=waaca|TokenRange=9:13
 3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=14:21
 4	dapikoGo	apiko	VERB	VB	Mood=Ind|Number=Plur|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=22:30
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=30:31
@@ -1450,7 +1450,7 @@
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
 1	NiGidoa	niGida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:7
-2	waca	waca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=8:12
+2	waca	waaca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	StandardForm=waaca|TokenRange=8:12
 3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=13:20
 4	dapicoGo	apicoGo	VERB	VB	Mood=Ind|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=21:29
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=29:30
@@ -1994,7 +1994,7 @@
 4-5	midi	_	_	_	_	_	_	_	TokenRange=15:19
 4	me	me	SCONJ	C	_	6	mark	_	_
 5	idi	idi	DET	D	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	NumClass=Lying
-6	Godoigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	3	obj	_	StandardForm=Godoiigi|SpaceAfter=No|TokenRange=20:27
+6	Godoigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	3	obj	_	SpaceAfter=No|StandardForm=Godoiigi|TokenRange=20:27
 7	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=27:28
 
 # sent_id = hil-data-58
@@ -2026,7 +2026,7 @@
 3-4	midi	_	_	_	_	_	_	_	TokenRange=11:15
 3	me	me	SCONJ	C	_	5	mark	_	_
 4	idi	idi	DET	D	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
-5	Godoigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	2	obj	_	SpaceAfter=No|TokenRange=16:23
+5	Godoigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	2	obj	_	SpaceAfter=No|StandardForm=Godoiigi|TokenRange=16:23
 6	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=23:24
 
 # sent_id = hil-data-61
@@ -2571,7 +2571,7 @@
 3-4	midi	_	_	_	_	_	_	_	TokenRange=12:16
 3	me	me	SCONJ	C	_	5	mark	_	_
 4	idi	idi	DET	D	PronType=Dem	5	det	_	_
-5	Godoigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	2	obj	_	StandardForm=Godoiigi|SpaceAfter=No|TokenRange=17:24
+5	Godoigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	2	obj	_	SpaceAfter=No|StandardForm=Godoiigi|TokenRange=17:24
 6	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=24:25
 
 # sent_id = van-data-65
@@ -2603,7 +2603,7 @@
 3-4	midi	_	_	_	_	_	_	_	TokenRange=12:16
 3	me	me	SCONJ	C	_	5	mark	_	_
 4	idi	idi	DET	D	Gender=Masc|PronType=Dem	5	det	_	_
-5	Godoigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	2	obj	_	StandardForm=Godoiigi|SpaceAfter=No|TokenRange=17:24
+5	Godoigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	2	obj	_	SpaceAfter=No|StandardForm=Godoiigi|TokenRange=17:24
 6	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=24:25
 
 # sent_id = van-data-68
