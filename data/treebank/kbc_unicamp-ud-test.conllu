@@ -212,9 +212,9 @@
 1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
 2	loigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	5	nsubj	_	StandardForm=loiigi|TokenRange=4:9
 3	ijo	ijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	TokenRange=10:13
-4	niganigi	niganigi	NOUN	N	Gender=Masc|Number=Sing	2	nmod:poss	_	TokenRange=14:22
+4	niganigi	nigaanigi	NOUN	N	Gender=Masc|Number=Sing	2	nmod:poss	_	StandardForm=nigaanigi|TokenRange=14:22
 5	ipegitegi	pegi	VERB	VBAPL	Gender[obj]=Masc|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=23:32
-6	GanigotGa	nigotaGa	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=2	5	obj:appl	_	SpaceAfter=No|TokenRange=33:42
+6	GanigotGa	nigotaGa	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=2	5	obj:appl	_	SpaceAfter=No|StandardForm=GanigotaGa|TokenRange=33:42
 7	.	.	PUNCT	PUNCT	_	5	punct	_	SpaceAfter=No|TokenRange=42:43
 
 # sent_id = ped-gramm-18
@@ -227,7 +227,7 @@
 # text_por_lit = A gostosura da comida dele/dela está na casa dela/dele.
 1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
 2	lideGegi	idi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:11
-3	loligi	oligi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nmod:poss	_	TokenRange=12:18
+3	loligi	ooligi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nmod:poss	_	StandardForm=looligi|TokenRange=12:18
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=19:23
 5	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	obj	_	SpaceAfter=No|TokenRange=24:32
 6	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=32:33
@@ -262,7 +262,7 @@
 # text_por = A língua do teu irmão.
 1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
 2	nioladi	ioladi	NOUN	N	Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	TokenRange=4:11
-3	Ganixoa	nixoa	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=2	2	nmod:poss	_	SpaceAfter=No|TokenRange=12:19
+3	Ganixoa	nioxoa	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=2	2	nmod:poss	_	SpaceAfter=No|StandardForm=Ganioxoa|TokenRange=12:19
 4	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=19:20
 
 # sent_id = ped-gramm-22

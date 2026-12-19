@@ -210,7 +210,10 @@ def analyze_token(
                 roots.append(root)
     if roots and upos_upper in D_UPOS | ET_UPOS:
         features["NumClass"] = ROOT_TO_FEATURE[roots[-1]]
-    gender = _gender_from_split(splits)
+    # This module enriches D-elements and *et* verbs. A Gnr split elsewhere
+    # (e.g. a source parse of the complementizer me) must not leak Gender onto
+    # an unrelated UPOS such as SCONJ.
+    gender = _gender_from_split(splits) if upos_upper in D_UPOS | ET_UPOS else None
     if gender:
         features["Gender"] = gender
 
@@ -292,7 +295,10 @@ def add_features(
     analysis = analyze_token(form, lemma, upos, xpos, source_token, feature_source_token, inventory)
     for key, value in analysis["features"].items():
         parsed.setdefault(key, value)
-    return "|".join("%s=%s" % item for item in sorted(parsed.items())) if parsed else "_"
+    return "|".join(
+        "%s=%s" % item
+        for item in sorted(parsed.items(), key=lambda item: item[0].casefold())
+    ) if parsed else "_"
 
 
 def _parse_kv_field(value: str) -> dict[str, str]:
