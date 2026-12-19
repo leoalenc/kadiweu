@@ -11,7 +11,8 @@
 !
 ! Morphophonology:
 !   - Change 1SG i to y before a vowel-initial stem.
-!   - Insert i between 3rd-person l and a consonant-initial stem.
+!   - Delete 3rd-person l before n-initial stems (e.g. l^nioxoa -> nioxoa).
+!   - Otherwise insert i between 3rd-person l and a consonant-initial stem.
 !   - Delete final d of Gad/God before a consonant-initial stem.
 !   - Delete the morpheme boundary from the surface.
 !
@@ -44,19 +45,29 @@ define PossessivePrefixes [
 ! Gender is taken from the UD treebank where attested; acilo and weenigi
 ! are marked from Griffiths (2002), s.v. -acilo and niweenigi.
 define NounRoots [
-    [{iGeladi} %+HOUSE:0 %+M:0]       ! house; masc. (UD)
+    [{iGeladi} %+HOUSE:0 %+M:0]      ! house; masc. (UD)
   | [{acilo} %+HEAD:0 %+M:0]         ! head; masc. (Griffiths 2002)
+  ! Griffiths (2002) only provides the form "ligetegi", transalting it as "ôvo" and "ovo" (egg) in Portuguese. 
+  ! The initial "l" seems to be the 3rd-person prefix, so the underlying root apparently is "getegi".
+  | [{getegi} %+EGG:0 %+M:0]         ! egg; masc.; 
   | [{watece} %+CANOE:0 %+F:0]       ! canoe; fem. (UD)
+  | [{biwe} %+BRANCH:0 %+F:0]        ! branch; fem. (Griffiths 2002)
   | [{weenigi} %+FOOD:0 %+M:0]       ! food; masc. (Griffiths 2002)
   | [{odaajo} %+KNIFE:0 %+M:0]       ! knife; masc. (UD)
   | [{odawa} %+WIFE:0 %+F:0]         ! wife; fem. (UD)
-  | [{odawa} %+HUSBAND:0 %+M:0]     ! husband; masc. (UD)
+  | [{odawa} %+HUSBAND:0 %+M:0]      ! husband; masc. (UD)
   | [{otaGa} %+WORD:0 %+M:0]         ! word; masc. (UD)
   | [{iwigo} %+PICTURE:0 %+M:0]      ! spirit/image/model/picture; masc. (Griffiths 2002:85)
-   | [{oiigi} %+PEOPLE:0 %+M:0]      ! people ; masc. (Griffiths 2002)
+  | [{oiigi} %+PEOPLE:0 %+M:0]       ! people ; masc. (Griffiths 2002)
   | [{ionigi} %+SON:0 %+M:0]         ! son ; masc. (Griffiths 2002)
-  | [{iona} %+DAUGHTER:0 %+F:0]         ! daughter ; fem. (Griffiths 2002)
+  | [{iona} %+DAUGHTER:0 %+F:0]      ! daughter ; fem. (Griffiths 2002)
   | [{omiigo} %+HOOK:0 %+F:0]        ! hook; fem. (UD)
+  | [{niwaalo} %+SISTER:0 %+F:0]     ! sister; fem. (Griffiths 2002)
+  | [{nioxoa} %+BROTHER:0 %+M:0]     ! brother; masc. (Griffiths 2002)
+  | [{naigi} %+PATH:0 %+M:0]         ! path; masc. (Griffiths 2002)
+  ! Griffiths (2002): inelokodi 'my grandfather' and ǥonelokodi 'our grandfather'; the root is -elokodi.
+  | [{nelokodi} %+GRANDFATHER:0 %+M:0]         ! grandfather; masc. (Griffiths 2010)
+  | [{otiidi} %+MILK:0 %+PL:0]       ! milk; pl. (Griffiths 2002)
 ];
 
 ! Each prefix combines with each noun root; noun entries do not duplicate
@@ -85,7 +96,15 @@ define Delete1SGIWithRootI [
   i -> 0 || _ %^ i
 ];
 
-! Insert i after l when the stem begins with a consonant:
+! Before the general l+consonant epenthesis, delete 3SG/3PL l before n:
+!   l^nioxoa -> ^nioxoa -> nioxoa
+! This rule must precede InsertIAfterThirdPerson so that the l is no longer
+! present when the epenthesis rule applies.
+define DeleteThirdPersonLBeforeN [
+  l -> 0 || _ %^ n
+];
+
+! Insert i after l when the stem begins with another consonant:
 !   l^Geladi -> li^Geladi
 define InsertIAfterThirdPerson [
   [..] -> i || l _ %^ C
@@ -111,6 +130,7 @@ define DeleteBoundary [
 define KadiweuPossessives [PossessiveMorphotactics
   .o. Delete1SGIWithRootI
   .o. ChangeIToYBeforeVowel
+  .o. DeleteThirdPersonLBeforeN
   .o. InsertIAfterThirdPerson
   .o. DeleteFinalDBeforeConsonant
   .o. DeleteBoundary];
@@ -122,38 +142,47 @@ push defined KadiweuPossessives
 ! SUGGESTED TESTS AFTER SOURCING THIS FILE
 ! ------------------------------------------------------------------
 !
-! apply down +POSS+1SG^Geladi  => iGeladi
-! apply down +POSS+2SG^Geladi  => GaGeladi
-! apply down +POSS+2PL^Geladi  => GaGeladi
-! apply down +POSS+3SG^Geladi  => liGeladi
-! apply down +POSS+3PL^Geladi  => liGeladi
-! apply down +POSS+1PL^Geladi  => GoGeladi
+! The bound root of House begins with i; its 1SG prefix coalesces:
+! apply down +POSS+1SG^iGeladi+HOUSE+M => iGeladi
+! apply down +POSS+2SG^iGeladi+HOUSE+M => GadiGeladi
+! apply down +POSS+2PL^iGeladi+HOUSE+M => GadiGeladi
+! apply down +POSS+3SG^iGeladi+HOUSE+M => liGeladi
+! apply down +POSS+3PL^iGeladi+HOUSE+M => liGeladi
+! apply down +POSS+1PL^iGeladi+HOUSE+M => GodiGeladi
+!
+! N-initial stem: 3SG/3PL l deletes instead of triggering epenthesis:
+! apply down +POSS+3SG^nioxoa+BROTHER+M => nioxoa
+! apply down +POSS+3PL^nioxoa+BROTHER+M => nioxoa
+! apply down +POSS+2SG^nioxoa+BROTHER+M => Ganioxoa
+! apply down +POSS+3SG^niwaalo+SISTER+F => niwaalo
+! apply down +POSS+3SG^naigi+PATH+M => naigi
 !
 ! Vowel-initial stem:
-! apply down +POSS+1SG^acilo => yacilo
-! apply down +POSS+2SG^acilo => Gadacilo
-! apply down +POSS+3SG^acilo => lacilo
-! apply down +POSS+1PL^acilo => Godacilo
+! apply down +POSS+1SG^acilo+HEAD+M => yacilo
+! apply down +POSS+2SG^acilo+HEAD+M => Gadacilo
+! apply down +POSS+3SG^acilo+HEAD+M => lacilo
+! apply down +POSS+1PL^acilo+HEAD+M => Godacilo
 !
 ! Additional roots are available with the same tags:
-! apply down +POSS+1SG^watece => iwatece
-! apply down +POSS+1SG^weenigi => iweenigi
-! apply down +POSS+1SG^odaajo => yodaajo
+! apply down +POSS+1SG^watece+CANOE+F => iwatece
+! apply down +POSS+1SG^weenigi+FOOD+M => iweenigi
+! apply down +POSS+1SG^odaajo+KNIFE+M => yodaajo
 ! apply down +POSS+1SG^odawa+WIFE+F => yodawa
 ! apply down +POSS+1SG^odawa+HUSBAND+M => yodawa
-! apply down +POSS+1SG^otaGa => yotaGa
-! apply down +POSS+1SG^omiigo => yomiigo
+! apply down +POSS+1SG^otaGa+WORD+M => yotaGa
+! apply down +POSS+1SG^omiigo+HOOK+F => yomiigo
 !
 ! Griffiths (2002:85) records iwigo 'my spirit', liwigo 'his/her spirit',
 ! and Godiwigo 'our spirit'. The root is vowel-initial iwigo; 1SG i- merges
 ! with the root-initial i, while 3SG l- and 1PL God- precede the root:
-! apply down +POSS+1SG^iwigo => iwigo
-! apply down +POSS+3SG^iwigo => liwigo
-! apply down +POSS+1PL^iwigo => Godiwigo
+! apply down +POSS+1SG^iwigo+PICTURE+M => iwigo
+! apply down +POSS+3SG^iwigo+PICTURE+M => liwigo
+! apply down +POSS+1PL^iwigo+PICTURE+M => Godiwigo
 !
 ! Reverse analyses (apply up):
-! apply up iGeladi   => +POSS+1SG^Geladi
-! apply up GaGeladi  => +POSS+2SG^Geladi, +POSS+2PL^Geladi
-! apply up liGeladi  => +POSS+3SG^Geladi, +POSS+3PL^Geladi
-! apply up GoGeladi  => +POSS+1PL^Geladi
-! apply up yacilo    => +POSS+1SG^acilo
+! apply up iGeladi   => +POSS+1SG^iGeladi+HOUSE+M
+! apply up GadiGeladi => +POSS+2SG^iGeladi+HOUSE+M, +POSS+2PL^iGeladi+HOUSE+M
+! apply up liGeladi  => +POSS+3SG^iGeladi+HOUSE+M, +POSS+3PL^iGeladi+HOUSE+M
+! apply up GodiGeladi => +POSS+1PL^iGeladi+HOUSE+M
+! apply up nioxoa => +POSS+3SG^nioxoa+BROTHER+M, +POSS+3PL^nioxoa+BROTHER+M
+! apply up yacilo    => +POSS+1SG^acilo+HEAD+M
