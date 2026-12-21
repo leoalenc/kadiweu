@@ -25,14 +25,8 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
-ROOT_INFO: Dict[str, Dict[str, str]] = {
-    "da": {"NumClass": "Standing", "meaning": "standing / vertically extended"},
-    "ni": {"NumClass": "Sitting", "meaning": "sitting / non-extended"},
-    "na": {"NumClass": "Coming", "meaning": "coming / approaching"},
-    "di": {"NumClass": "Lying", "meaning": "lying / horizontally extended"},
-    "jo": {"NumClass": "Going", "meaning": "going away"},
-    "ca": {"NumClass": "Absent", "meaning": "absent / out of sight"},
-}
+from kadiweu_morphology import ROOT_INFO, determiner_features
+
 GENDER = {"i": "Masc", "a": "Fem"}
 ROOT_TO_FEATURE = {root: data["NumClass"] for root, data in ROOT_INFO.items()}
 ET_UPOS = {"VERB", "AUX"}
@@ -195,6 +189,7 @@ def analyze_token(
     source_token: Optional[dict[str, Any]] = None,
     feature_source_token: Optional[dict[str, Any]] = None,
     inventory: Optional[dict[str, Any]] = None,
+    *, correct_form="", standard_form="", context="",
 ) -> dict[str, Any]:
     """Return analysis metadata/features without modifying an input token."""
     resource = inventory if inventory is not None else load_inventory()
@@ -256,8 +251,12 @@ def analyze_token(
                         features.setdefault(key, str(value))
 
     elif upos_upper in D_UPOS or xpos_upper in D_XPOS:
+        inferred = determiner_features(
+            form, xpos_upper, correct_form=correct_form, standard_form=standard_form
+        ) if upos_upper == "DET" else {}
+        _merge_features(features, inferred, form, context)
         # Split evidence is strongest; otherwise use the D-series form shape.
-        if not roots:
+        if not roots and not inferred:
             d_analysis = _parse_d_element(form)
             if d_analysis:
                 features.setdefault("NumClass", d_analysis["NumClass"])
@@ -275,6 +274,15 @@ def analyze_token(
     }
 
 
+def _merge_features(target, incoming, form, context):
+    """Preserve explicit data and make competing analyses visible on stderr."""
+    for key, value in incoming.items():
+        previous = target.setdefault(key, value)
+        if previous != value:
+            print(f"FEATS conflict {context} {form}: kept {key}={previous}, "
+                  f"proposed {key}={value}", file=sys.stderr)
+
+
 def add_features(
     existing_feats: str,
     form: str,
@@ -284,6 +292,7 @@ def add_features(
     source_token: Optional[dict[str, Any]] = None,
     feature_source_token: Optional[dict[str, Any]] = None,
     inventory: Optional[dict[str, Any]] = None,
+    *, correct_form="", standard_form="", context="",
 ) -> str:
     """Add morphology features while preserving every pre-existing feature."""
     parsed: dict[str, str] = {}
@@ -292,9 +301,11 @@ def add_features(
             if "=" in item:
                 key, value = item.split("=", 1)
                 parsed[key] = value
-    analysis = analyze_token(form, lemma, upos, xpos, source_token, feature_source_token, inventory)
-    for key, value in analysis["features"].items():
-        parsed.setdefault(key, value)
+    analysis = analyze_token(
+        form, lemma, upos, xpos, source_token, feature_source_token, inventory,
+        correct_form=correct_form, standard_form=standard_form, context=context,
+    )
+    _merge_features(parsed, analysis["features"], form, context)
     return "|".join(
         "%s=%s" % item
         for item in sorted(parsed.items(), key=lambda item: item[0].casefold())
@@ -320,10 +331,13 @@ def enrich_conllu_text(text: str, inventory: Optional[dict[str, Any]] = None) ->
     it is copied into FEATS only for DET/PRON/VERB/AUX rows.
     """
     counts = {"rows_seen": 0, "numclass_added": 0, "numclass_moved": 0, "numclass_removed_from_misc": 0, "et_rows_enriched": 0}
+    uid = ""
     output_lines: list[str] = []
     for line in text.splitlines(keepends=True):
         bare = line.rstrip("\r\n")
         newline = line[len(bare):]
+        if bare.startswith(("# sent_id = ", "# sent_uid = ")):
+            uid = bare.split(" = ", 1)[1]
         if not bare or bare.startswith("#"):
             output_lines.append(line)
             continue
@@ -344,7 +358,11 @@ def enrich_conllu_text(text: str, inventory: Optional[dict[str, Any]] = None) ->
                 feats["NumClass"] = misc_numclass
                 counts["numclass_moved"] += 1
             original = "|".join("%s=%s" % item for item in sorted(feats.items())) if feats else "_"
-        cols[5] = add_features(original, cols[1], cols[2], cols[3], cols[4], inventory=inventory)
+        cols[5] = add_features(
+            original, cols[1], cols[2], cols[3], cols[4], inventory=inventory,
+            correct_form=misc.get("CorrectForm"), standard_form=misc.get("StandardForm"),
+            context=f"{uid} word {cols[0]}",
+        )
         after_feats = _parse_kv_field(cols[5])
         before_feats = _parse_kv_field(original)
         if "NumClass" not in before_feats and "NumClass" in after_feats:

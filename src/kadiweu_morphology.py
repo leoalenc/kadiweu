@@ -37,9 +37,22 @@ gender-marking vowel after G.
 
 from __future__ import annotations
 
+from functools import lru_cache
 from pprint import pprint
 from typing import Dict, Iterable, Mapping, MutableMapping, Optional
 
+
+from kadiweu_normalization import normalize_form_for_lookup
+
+
+ROOT_INFO: Dict[str, Dict[str, str]] = {
+    "da": {"NumClass": "Standing", "meaning": "standing / vertically extended"},
+    "ni": {"NumClass": "Sitting", "meaning": "sitting / non-extended"},
+    "na": {"NumClass": "Coming", "meaning": "coming / approaching"},
+    "di": {"NumClass": "Lying", "meaning": "lying / horizontally extended"},
+    "jo": {"NumClass": "Going", "meaning": "going away"},
+    "ca": {"NumClass": "Absent", "meaning": "absent / out of sight"},
+}
 
 DEICTIC_ROOT_GLOSSES: Dict[str, Dict[str, str]] = {
     "da": {
@@ -220,6 +233,39 @@ def build_ng_deictic_form_map(
         out[reduced_plural_form] = dict(plural_info)
 
     return out
+
+
+@lru_cache(maxsize=1)
+def _determiner_index() -> Dict[str, Dict[str, str]]:
+    """Index both paradigms, keeping canonical forms and spelling aliases separate."""
+    index = {}
+    for paradigm in (build_bare_deictic_form_map(), build_ng_deictic_form_map()):
+        for form, entry in paradigm.items():
+            bundle = dict(item.split("=", 1) for item in entry["feats"].split("|"))
+            bundle["NumClass"] = ROOT_INFO[entry["deictic_root"]]["NumClass"]
+            index[form] = bundle
+            if bundle["Number"] == "Plur" and form.endswith("oa"):
+                index[form[:-1] + "wa"] = bundle
+    # Attested typos without reliable correction metadata in the source exports.
+    for typo, standard in {"nigijoa": "niGijoa", "nigidiwa": "niGidiwa"}.items():
+        index[typo] = index[standard]
+    return index
+
+
+def determiner_features(form: str, xpos: str = "", *, correct_form: str = "",
+                        standard_form: str = "") -> Dict[str, str]:
+    """Return a fresh FEATS mapping for an exact D paradigm match on a DET."""
+    if form.lower().endswith("tawece"):  # Pending #118 and #188.
+        return {}
+    for candidate in (correct_form, standard_form, form):
+        if not candidate:
+            continue
+        key = normalize_form_for_lookup(candidate.replace("ǥ", "G"))
+        if xpos == "DAPL" and key.endswith("taGa"):
+            key = key[:-4]
+        if key in _determiner_index():
+            return _determiner_index()[key].copy()
+    return {}
 
 
 def build_form_corrections_from_ng_deictics(

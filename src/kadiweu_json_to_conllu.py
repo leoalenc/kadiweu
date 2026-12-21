@@ -850,6 +850,7 @@ def convert_sentence(
                     gtag,
                     source_token=gtok,
                     feature_source_token=group[0],
+                    context=f"{sent_uid} word {len(draft_tokens) + 1}",
                 )
 
                 draft = DraftToken(
@@ -924,15 +925,19 @@ def convert_sentence(
                 lemma_override=lemma,
             )
 
-            if correction is not None and correction.get("feats"):
-                correction_feats = correction["feats"].split("|")
-                current_feats = [] if feats == "_" else feats.split("|")
-
-                for feat in correction_feats:
-                    if feat not in current_feats:
-                        current_feats.append(feat)
-
-                feats = "|".join(sorted(set(current_feats))) if current_feats else "_"
+            # Merge correction metadata by feature name, preserving explicit values.
+            if correction and correction.get("feats"):
+                current = dict(item.split("=", 1) for item in feats.split("|") if "=" in item)
+                for item in correction["feats"].split("|"):
+                    if "=" not in item:
+                        continue
+                    key, value = item.split("=", 1)
+                    previous = current.setdefault(key, value)
+                    if previous != value:
+                        print(f"FEATS conflict {sent_uid} word {len(draft_tokens) + 1} "
+                              f"{surface_form}: kept {key}={previous}, proposed {key}={value}",
+                              file=sys.stderr)
+                feats = "|".join(f"{key}={current[key]}" for key in sorted(current)) or "_"
 
             feats = add_et_morphology_features(
                 feats,
@@ -941,6 +946,8 @@ def convert_sentence(
                 upos,
                 gtag,
                 source_token=tok,
+                standard_form=standard_form,
+                context=f"{sent_uid} word {len(draft_tokens) + 1}",
             )
 
         # Range from proto scaffold, converted to space-aware positions
