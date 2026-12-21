@@ -336,7 +336,7 @@
 3	me	me	SCONJ	C	_	5	mark	_	_
 4	ijo	ijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	5	det	_	_
 5	naigi	naigi	NOUN	N	Gender=Masc|Number=Sing	2	obj	_	TokenRange=18:23
-6	naGajo	niGijo	DET	PRO$	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	5	nmod:poss	_	Poss=Yes|SpaceAfter=No|TokenRange=24:30
+6	naGajo	niGijo	DET	PRO$	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	5	nmod:poss	_	Poss=Yes|SpaceAfter=No|TokenRange=24:30
 7	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=30:31
 
 # sent_id = ped-gramm-28
@@ -533,7 +533,7 @@
 # text_orig = nGida niwenigi daGaxa me dakake loojedi .
 # text_por_orig = Aquela comida é muito cara.
 # text_por = Aquela comida é muito cara.
-1	nGida	niGida	DET	D	Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	StandardForm=niGida|TokenRange=0:5
+1	nGida	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	StandardForm=niGida|TokenRange=0:5
 2	niwenigi	weenigi	NOUN	N	Gender=Masc|Number=Sing	5	dislocated	_	StandardForm=niweenigi|TokenRange=6:14
 3	daGaxa	daGaxa	ADV	Q	_	5	advmod	_	TokenRange=15:21
 4	me	me	SCONJ	C	_	5	mark	_	TokenRange=22:24
@@ -705,7 +705,7 @@
 # text_orig = NiGijo liwenigi libinienigi
 # text_por_orig = Aquela comida dela é bonita .
 # text_por = Aquela comida dela é bonita.
-1	NiGijo	niGijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
+1	NiGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	liwenigi	weenigi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	StandardForm=liweenigi|TokenRange=7:15
 3	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=16:27
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=27:28
@@ -716,7 +716,7 @@
 # text_orig = NiGida niwenigi eliodi me dakake loojedi
 # text_por_orig = Aquela comida é muito cara .
 # text_por = Aquela comida é muito cara.
-1	NiGida	niGida	DET	D	Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	TokenRange=0:6
+1	NiGida	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	TokenRange=0:6
 2	niwenigi	weenigi	NOUN	N$	Gender=Masc|Number=Sing	5	dislocated	_	StandardForm=niweenigi|TokenRange=7:15
 3	eliodi	eliodi	ADV	Q	_	5	advmod	_	TokenRange=16:22
 4	me	me	SCONJ	C	_	5	mark	_	TokenRange=23:25
@@ -730,7 +730,7 @@
 # text_orig = NaGajo lomigo Pedilo idei madi niwatece
 # text_por_orig = Aquele anzol do Pedro está na canoa .
 # text_por = Aquele anzol do Pedro está na canoa.
-1	NaGajo	niGijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
+1	NaGajo	niGijo	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	lomigo	omigo	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	4	nsubj	_	Lemma=lomiigo|TokenRange=7:13
 3	Pedilo	pedilo	PROPN	NPR	_	2	nmod:poss	_	TokenRange=14:20
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=21:25
@@ -747,7 +747,7 @@
 # text_por_orig = Aquele anzol do menino é na canoa .
 # text_por = Aquele anzol do menino é na canoa.
 # text_por_alt = Aquele anzol do menino está na canoa.
-1	NaGajo	niGijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
+1	NaGajo	niGijo	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	lomigo	lomigo	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	6	nsubj	_	Lemma=lomiigo|TokenRange=7:13
 3	niganigawanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	2	nmod:poss	_	StandardForm=nigaanigawaanigi|TokenRange=14:28
 4-5	madi	_	_	_	_	_	_	_	TokenRange=29:33
@@ -793,7 +793,7 @@
 # text_por_orig = Ela está feliz .
 # text_por = Ela está feliz.
 1	Ninitibeci	initibece	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	StandardForm=ninitibece|TokenRange=0:10
-2	naGada	niGida	DET	D	Gender=Fem|Number=Sing|NumClass=Standing|PronType=Dem	1	nsubj	_	SpaceAfter=No|TokenRange=11:17
+2	naGada	niGida	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Standing|PronType=Dem	1	nsubj	_	SpaceAfter=No|TokenRange=11:17
 3	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=17:18
 
 # sent_id = hil-data-18
@@ -803,7 +803,7 @@
 # text_por_orig = Ela está feliz .
 # text_por = Ela está feliz.
 1	Ninitibeci	initibece	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	StandardForm=Ninitibece|TokenRange=0:10
-2	naGadi	niGidi	DET	D	Gender=Fem|Number=Sing|NumClass=Lying|PronType=Dem	1	nsubj	_	SpaceAfter=No|TokenRange=11:17
+2	naGadi	niGidi	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Lying|PronType=Dem	1	nsubj	_	SpaceAfter=No|TokenRange=11:17
 3	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=17:18
 
 # sent_id = hil-data-19
@@ -812,7 +812,7 @@
 # text_orig = naGada iwaGadi
 # text_por_orig = Ela está pesada
 # text_por = Ela está pesada.
-1	naGada	niGida	DET	D	Gender=Fem|Number=Sing|NumClass=Standing|PronType=Dem	2	nsubj	_	TokenRange=0:6
+1	naGada	niGida	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Standing|PronType=Dem	2	nsubj	_	TokenRange=0:6
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=7:14
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=14:15
 
@@ -822,7 +822,7 @@
 # text_orig = naGadi iwaGadi
 # text_por_orig = Ela está pesada.
 # text_por = Ela está pesada.
-1	naGadi	niGidi	DET	D	Gender=Fem|Number=Sing|NumClass=Lying|PronType=Dem	2	nsubj	_	TokenRange=0:6
+1	naGadi	niGidi	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Lying|PronType=Dem	2	nsubj	_	TokenRange=0:6
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=7:14
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=14:15
 
@@ -832,7 +832,7 @@
 # text_orig = NaGana iwaGadi
 # text_por_orig = Ela está pesada.
 # text_por = Ela está pesada.
-1	NaGana	niGina	DET	D	Gender=Fem|Number=Sing|NumClass=Coming|PronType=Dem	2	nsubj	_	TokenRange=0:6
+1	NaGana	niGina	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Coming|PronType=Dem	2	nsubj	_	TokenRange=0:6
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=7:14
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=14:15
 
@@ -872,7 +872,7 @@
 # text_orig = naGana eliodi meninitibeci
 # text_por_orig = Ela é muito feliz .
 # text_por = Ela é muito feliz.
-1	naGana	niGina	DET	D	Gender=Fem|Number=Sing|NumClass=Coming|PronType=Dem	4	nsubj	_	TokenRange=0:6
+1	naGana	niGina	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Coming|PronType=Dem	4	nsubj	_	TokenRange=0:6
 2	eliodi	eliodi	ADV	Q	PronType=Ind	4	advmod	_	TokenRange=7:13
 3-4	meninitibeci	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=14:26
 3	me	me	SCONJ	C	_	4	mark	_	_
@@ -927,7 +927,7 @@
 # text_por_orig = Esta faca da esposa dele não está na casa .
 # text_por = Esta faca da esposa dele não está na casa.
 # text_por_alt = Esta faca do marido dela não está na casa.
-1	NiGida	niGida	DET	D	Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	TokenRange=0:6
+1	NiGida	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	TokenRange=0:6
 2	lodajo	odaajo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	5	nsubj	_	StandardForm=lodaajo|TokenRange=7:13
 3	lodawa	odawa	NOUN	N$	Gender=Fem,Masc|Number=Sing|Person[psor]=3	2	nmod:poss	_	TokenRange=14:20
 4-5	aidei	_	_	_	_	_	_	_	TokenRange=21:26
@@ -953,7 +953,7 @@
 # text_orig = naGani wetiGa eliodi me iwaGadi
 # text_por_orig = Esta pedra está muito pesada .
 # text_por = Esta pedra está muito pesada.
-1	naGani	niGini	DET	D	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
+1	naGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	5	nsubj	_	TokenRange=7:13
 3	eliodi	eliodi	ADV	Q	PronType=Ind	5	advmod	_	TokenRange=14:20
 4	me	me	SCONJ	C	_	5	mark	_	TokenRange=21:23
@@ -966,7 +966,7 @@
 # text_orig = NaGani wetiGa iwaGadi
 # text_por_orig = Esta pedra está pesada .
 # text_por = Esta pedra está pesada.
-1	NaGani	niGini	DET	D	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
+1	NaGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
 2	wetiGa	wetiga	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=7:13
 3	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=14:21
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=21:22
@@ -977,7 +977,7 @@
 # text_orig = Niginoa wetiadi iwaGadi
 # text_por_orig = Estas pedras estão pesadas .
 # text_por = Estas pedras estão pesadas.
-1	NiGinoa	niGina	DET	D	Gender=Masc|Number=Plur|NumClass=Coming|PronType=Dem	2	det	_	TokenRange=0:7
+1	NiGinoa	niGina	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Coming|PronType=Dem	2	det	_	TokenRange=0:7
 2	wetiadi	wetiGa	NOUN	N	Gender=Fem|Number=Plur	3	nsubj	_	TokenRange=8:15
 3	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=16:23
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=23:24
@@ -988,7 +988,7 @@
 # text_orig = NaGani wetiGa iwaGadi
 # text_por_orig = Esta pedra é pesada .
 # text_por = Esta pedra é pesada.
-1	NaGani	niGini	DET	D	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
+1	NaGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=7:13
 3	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=14:21
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=21:22
@@ -999,7 +999,7 @@
 # text_orig = NaGani wetiGa ane iwaGadi eniteloco iGonagi
 # text_por_orig = Esta pedra que é pesada caiu no meu pé .
 # text_por = Esta pedra que é pesada caiu no meu pé.
-1	NaGani	niGini	DET	D	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
+1	NaGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	5	nsubj	_	TokenRange=7:13
 3	ane	ane	PRON	WPRO	PronType=Rel	4	nsubj	_	TokenRange=14:17
 4	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	2	acl:relcl	_	StandardForm=iwaaGadi|TokenRange=18:25
@@ -1013,7 +1013,7 @@
 # text_orig = NiGidiwa noGojedi lixagotaGaGa adakake loojedi
 # text_por_orig = Estes peixes vermelhos estão baratos .
 # text_por = Estes peixes vermelhos estão baratos.
-1	NiGidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	3	det	_	StandardForm=niGidiwa|TokenRange=0:8
+1	NiGidiwa	niGidi	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	3	det	_	StandardForm=niGidiwa|TokenRange=0:8
 2	noGojedi	noGojegi	NOUN	N	Gender=Masc|Number=Plur	3	nmod:poss	_	TokenRange=9:17
 3	lixagotaGaGa	ixagodi	NOUN	N$	Number=Plur	5	dislocated	_	TokenRange=18:30
 4-5	adakake	_	_	_	_	_	_	_	TokenRange=31:38
@@ -1141,7 +1141,7 @@
 # text_orig = niGida liwenigi libinienigi
 # text_por_orig = aquela comida dela é bonita
 # text_por = aquela comida dela é bonita.
-1	niGida	niGida	DET	D	Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	TokenRange=0:6
+1	niGida	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	TokenRange=0:6
 2	liwenigi	weenigi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	StandardForm=liweenigi|TokenRange=7:15
 3	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=16:27
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=27:28
@@ -1152,7 +1152,7 @@
 # text_orig = niGida niwenigi daGaxa me dakake loojedi
 # text_por_orig = aquela comida é muito cara
 # text_por = aquela comida é muito cara.
-1	niGida	niGida	DET	D	Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	TokenRange=0:6
+1	niGida	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	TokenRange=0:6
 2	niwenigi	weenigi	NOUN	N$	Gender=Masc|Number=Sing	5	dislocated	_	StandardForm=niweenigi|TokenRange=7:15
 3	daGaxa	daGaxa	ADV	Q	_	5	advmod	_	TokenRange=16:22
 4	me	me	SCONJ	C	_	5	mark	_	TokenRange=23:25
@@ -1166,7 +1166,7 @@
 # text_orig = naGajo lomiigo Pedro idei niwatece
 # text_por_orig = aquele anzol do Pedro está na canoa
 # text_por = aquele anzol do Pedro está na canoa.
-1	naGajo	niGijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
+1	naGajo	niGijo	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	lomiigo	omiigo	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	4	nsubj	_	StandardForm=lomiigo|TokenRange=7:13
 3	Pedro	pedro	PROPN	NPR	_	2	nmod:poss	_	TokenRange=14:19
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=20:24
@@ -1179,7 +1179,7 @@
 # text_orig = naGajo lomiigo nigaanigawaanigi manitaGa niwatece
 # text_por_orig = aquele anzol do menino é na canoa
 # text_por = aquele anzol do menino é na canoa.
-1	naGajo	niGijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
+1	naGajo	niGijo	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	lomiigo	omiigo	NOUN	N$	Person[psor]=3	6	nsubj	_	TokenRange=7:14
 3	nigaanigawaanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	2	nmod:poss	_	TokenRange=15:31
 4-5	manitaGa	_	_	_	_	_	_	_	TokenRange=32:40
@@ -1194,7 +1194,7 @@
 # text_orig = niGijo nigaanigawaanigi manitaGa lomigo niwatece
 # text_por_orig = aquele menino é na canoa do anzol
 # text_por = aquele menino é na canoa do anzol.
-1	niGijo	niGijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
+1	niGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	nigaanigawaanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	6	nsubj	_	TokenRange=7:23
 3-4	manitaGa	_	_	_	_	_	_	_	TokenRange=24:32
 3	me	me	SCONJ	C	_	6	mark	_	_
@@ -1232,7 +1232,7 @@
 # text_orig = niGijoa lionigipi iwaalo idei minitaGa
 # text_por_orig = aqueles filhos da mulher estão com eles
 # text_por = aqueles filhos da mulher estão com eles.
-1	niGijoa	niGijo	DET	D	Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:7
+1	niGijoa	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:7
 2	lionigipi	iona	NOUN	N$	Gender=Fem,Masc|Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=8:17
 3	iwaalo	iwaalo	NOUN	N	Gender=Fem|Number=Sing	2	nmod:poss	_	TokenRange=18:24
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=25:29
@@ -1302,7 +1302,7 @@
 # text_orig = niGijo lodaajo ajo lodowa aGica digoida liGeladi
 # text_por_orig = esta faca da esposa dele não está na casa
 # text_por = esta faca da esposa dele não está na casa.
-1	niGijo	niGijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:5
+1	niGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:5
 2	lodaajo	odaajo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	8	nsubj	_	StandardForm=lodaajo|TokenRange=6:12
 3	ajo	ijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	4	det	_	TokenRange=13:16
 4	lodowa	odawa	NOUN	N$	Gender=Fem,Masc|Number=Sing|Person[psor]=3	2	nmod:poss	_	StandardForm=lodawa|TokenRange=17:23
@@ -1319,7 +1319,7 @@
 # text_orig = niGidiwa wetiadi iwaGadi
 # text_por_orig = estas pedras estão pesadas
 # text_por = estas pedras estão pesadas.
-1	niGidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	2	det	_	TokenRange=0:8
+1	niGidiwa	niGidi	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	2	det	_	TokenRange=0:8
 2	wetiadi	wetiGa	NOUN	N	Gender=Fem|Number=Plur	3	nsubj	_	TokenRange=9:16
 3	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=17:24
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=24:25
@@ -1341,7 +1341,7 @@
 # text_orig = niGidowa waca lotiidi dapicoGo
 # text_por_orig = este leite está quente
 # text_por = este leite está quente.
-1	niGidowa	niGida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
+1	niGidowa	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
 2	waca	waaca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	StandardForm=waaca|TokenRange=9:13
 3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=14:21
 4	dapicoGo	apicoGo	VERB	VB	Mood=Ind|Number=Sing|Person=3|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=22:30
@@ -1430,7 +1430,7 @@
 # project_git_commit = bb116f1cd6838c21ee591dcb404dcd52d9026382
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
-1	niGidowa	niGida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
+1	niGidowa	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
 2	waca	waaca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	StandardForm=waaca|TokenRange=9:13
 3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=14:21
 4	dapikoGo	apiko	VERB	VB	Mood=Ind|Number=Plur|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=22:30
@@ -1446,7 +1446,7 @@
 # project_git_commit = bb116f1cd6838c21ee591dcb404dcd52d9026382
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
-1	NiGidoa	niGida	DET	D	Gender=Masc|Number=Plur|NumClass=Standing|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:7
+1	NiGidoa	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Standing|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:7
 2	waca	waaca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	StandardForm=waaca|TokenRange=8:12
 3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=13:20
 4	dapicoGo	apicoGo	VERB	VB	Mood=Ind|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=21:29
@@ -1462,7 +1462,7 @@
 # project_git_commit = bb116f1cd6838c21ee591dcb404dcd52d9026382
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
-1	niGijo	niGijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
+1	niGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	nelokodi	nelokodi	NOUN	N$	Gender=Masc|Number=Sing	4	nsubj	_	TokenRange=7:15
 3	Maria	maria	PROPN	NPR	_	2	nmod:poss	_	TokenRange=16:21
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=22:26
@@ -1482,7 +1482,7 @@
 # project_git_commit = bb116f1cd6838c21ee591dcb404dcd52d9026382
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
-1	NaGada	niGida	DET	D	Gender=Fem|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	StandardForm=naGada|TokenRange=0:6
+1	NaGada	niGida	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	StandardForm=naGada|TokenRange=0:6
 2	libiwe	ibiwe	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=7:13
 3	niale	niale	NOUN	N	Gender=Fem|Number=Sing	2	nmod:poss	_	TokenRange=14:19
 4	ixagodi	ixagodi	VERB	VB	_	0	root	_	SpaceAfter=No|TokenRange=20:27
@@ -1498,7 +1498,7 @@
 # project_git_commit = bb116f1cd6838c21ee591dcb404dcd52d9026382
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
-1	Nigijoa	niGijo	DET	D	Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem|Typo=Yes	2	det	_	CorrectForm=NiGijoa|TokenRange=0:7
+1	Nigijoa	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem|Typo=Yes	2	det	_	CorrectForm=NiGijoa|TokenRange=0:7
 2	lianaGa	lianaGa	NOUN	N$	Gender=Fem|Number=Plur	4	nsubj	_	StandardForm=lionaGa|StandardLemma=iona|TokenRange=8:15
 3	Maria	maria	PROPN	NPR	_	2	nmod:poss	_	TokenRange=16:21
 4	libinienigipi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=22:35
@@ -1756,7 +1756,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	niGijoa	niGijo	DET	D	Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:7
+1	niGijoa	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:7
 2	lionaGa	iona	NOUN	N$	Number=Plur	4	nsubj	_	TokenRange=8:15
 3	iwaalo	iwaalo	NOUN	N	Gender=Fem|Number=Sing	2	nmod:poss	_	TokenRange=16:22
 4	idei	dei	VERB	VB	Mood=Ind|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=23:27
@@ -1831,7 +1831,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	niGidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	3	det	_	TokenRange=0:8
+1	niGidiwa	niGidi	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	3	det	_	TokenRange=0:8
 2	okokodi	okokodi	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	StandardForm=okoGokoodi|StandardLemma=okoGokoodi|TokenRange=9:16
 3	ligetedi	getegi	NOUN	N$	Number=Plur|Person[psor]=3	5	nsubj	_	TokenRange=17:25
 4	liwigo	iwigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nmod:poss	_	TokenRange=26:32
@@ -2036,7 +2036,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	NiGijo	niGijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
+1	NiGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	bijo	bijo	NOUN	N	Number=Sing	3	nsubj	_	TokenRange=7:11
 3	dapicoGo	apicoGo	VERB	VB	Mood=Ind|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=12:20
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=20:21
@@ -2051,7 +2051,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	nigidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	2	det	_	StandardForm=niGidiwa|TokenRange=0:8
+1	nigidiwa	niGidi	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	2	det	_	StandardForm=niGidiwa|TokenRange=0:8
 2	bijotedi	bijotedi	NOUN	N	Number=Plur	3	nsubj	_	TokenRange=9:17
 3	dapicoGo	apicoGo	VERB	VB	Mood=Ind|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=18:26
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=26:27
@@ -2066,7 +2066,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	NiGidi	niGidi	DET	D	Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	2	det	_	StandardForm=niGidi|TokenRange=0:6
+1	NiGidi	niGidi	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	2	det	_	StandardForm=niGidi|TokenRange=0:6
 2	lionaGa	iona	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=7:14
 3	iwaalo	iwaalo	NOUN	N	Gender=Fem|Number=Sing	2	nmod:poss	_	TokenRange=15:21
 4	etidi	et	VERB	VB	Gender=Masc|Mood=Ind|NumClass=Lying|VerbForm=Fin	0	root	_	TokenRange=22:27
@@ -2133,7 +2133,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	NiGijo	niGijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	StandardForm=niGijo|TokenRange=0:6
+1	NiGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	StandardForm=niGijo|TokenRange=0:6
 2	nigaanigawaanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	3	nsubj	_	TokenRange=7:23
 3	etini	et	VERB	VB	Gender=Masc|Mood=Ind|NumClass=Sitting|VerbForm=Fin	0	root	_	TokenRange=24:29
 4	liwatece	watece	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	3	obj	_	TokenRange=30:38
@@ -2207,7 +2207,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	niGijo	niGijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	nsubj	_	TokenRange=0:6
+1	niGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	nsubj	_	TokenRange=0:6
 2	ninitibigiwaji	ni	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|TokenRange=7:21
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=21:22
 
@@ -2221,7 +2221,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	naGani	niGini	DET	D	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
+1	naGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=7:13
 3	liwaGatena	iwaaGa	NOUN	N$	Degree=Dim|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=14:24
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=24:25
@@ -2236,7 +2236,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	naGani	niGini	DET	D	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
+1	naGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=7:13
 3	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=14:21
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=21:22
@@ -2706,7 +2706,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	niGidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	3	det	_	TokenRange=0:8
+1	niGidiwa	niGidi	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	3	det	_	TokenRange=0:8
 2	okokodi	okokodi	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=9:16
 3	ligetedi	getegi	NOUN	N$	Number=Plur|Person[psor]=3	7	nsubj	_	TokenRange=17:25
 4-5	midi	_	_	_	_	_	_	_	TokenRange=26:30
