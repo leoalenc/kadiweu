@@ -5,10 +5,10 @@
 # text_por_orig = A canoa dele/a é pesada
 # text_por = A canoa dele/a é pesada.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:3
 2	liwatece	watece	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:12
 3	ja	jaG	AUX	T	Aspect=Perf	4	aux	_	TokenRange=13:15
 4	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=16:23
@@ -21,12 +21,12 @@
 # text_por_orig = A canoa dele/a está no rio
 # text_por = A canoa dele/a está no rio.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:3
 2	liwatece	watece	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=4:12
-3	etadi	etidi	VERB	VB	Gender=Fem|Person=3	0	root	_	TokenRange=13:18
+3	etadi	etidi	VERB	VB	Gender=Fem|NumClass=Lying|Person=3	0	root	_	TokenRange=13:18
 4	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No|TokenRange=19:25
 5	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=25:26
 
@@ -37,13 +37,13 @@
 # text_por_orig = A canoa está lá
 # text_por = A canoa está lá.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:3
 2	niwatece	watece	NOUN	N$	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=4:12
-3	etadi	etidi	VERB	VB	Gender=Fem|Person=3	0	root	_	TokenRange=13:18
-4	digoida	digoida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	3	obj	_	SpaceAfter=No|TokenRange=19:26
+3	etadi	etidi	VERB	VB	Gender=Fem|NumClass=Lying|Person=3	0	root	_	TokenRange=13:18
+4	digoida	digoida	DET	D	Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	3	obj	_	SpaceAfter=No|TokenRange=19:26
 5	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=26:27
 
 # sent_id = ped-gramm-4
@@ -53,8 +53,8 @@
 # text_por_orig = A canoa está pesada
 # text_por = A canoa está pesada.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	niwatece	watece	NOUN	N$	Gender=Fem|Number=Sing	2	nsubj	_	TokenRange=0:8
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=9:16
@@ -67,11 +67,11 @@
 # text_por_orig = A canoa está no rio
 # text_por = A canoa está no rio.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	niwatece	watece	NOUN	N$	Gender=Fem|Number=Sing	2	nsubj	_	TokenRange=0:8
-2	etadi	etidi	VERB	VB	Gender=Fem|Person=3	0	root	_	TokenRange=9:14
+2	etadi	etidi	VERB	VB	Gender=Fem|NumClass=Lying|Person=3	0	root	_	TokenRange=9:14
 3	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No|TokenRange=15:21
 4	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=21:22
 
@@ -82,10 +82,10 @@
 # text_por_orig = A canoa está perto do rio
 # text_por = A canoa está perto do rio.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:3
 2	niwatece	watece	NOUN	N$	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=4:12
 3	ipegitege	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=13:22
 4	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No|TokenRange=23:29
@@ -98,8 +98,8 @@
 # text_por_orig = A casa de Maria não é perto dela
 # text_por = A casa de Maria não é perto dela.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=0:8
 2	Maria	maria	PROPN	NPR	_	1	nmod:poss	_	TokenRange=9:14
@@ -115,10 +115,10 @@
 # text_por_orig = A casa está perto dela
 # text_por = A casa está perto dela.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=4:12
 3	ipegetege	pegi	VERB	VBAPL	Gender[obj]=Fem|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|StandardForm=ipegitege|TokenRange=13:22
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=22:23
@@ -130,8 +130,8 @@
 # text_por_orig = A casa fica perto da cidade
 # text_por = A casa fica perto da cidade.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=9:13
@@ -145,10 +145,10 @@
 # text_por_orig = a casa dela/dele fica perto dele 
 # text_por = a casa dela/dele fica perto dele.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=4:12
 3	ipegitegi	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=13:22
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=22:23
@@ -160,10 +160,10 @@
 # text_por_orig = a comida da Maria não está deliciosa (a não gostosura da comida da Maria)
 # text_por = a comida da Maria não está deliciosa (a não gostosura da comida da Maria).
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	3	det	_	TokenRange=0:3
 2	Maria	maria	PROPN	NPR	_	3	nmod:poss	_	TokenRange=4:9
 3	looligi	ooligi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	5	nsubj	_	TokenRange=10:17
 4-5	alidi	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=18:23
@@ -178,10 +178,10 @@
 # text_por_orig = A comida está/é deliciosa (A gostosura da comida da Maria)
 # text_por = A comida está/é deliciosa (A gostosura da comida da Maria).
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	looligi	ooligi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=4:11
 3	lidi	idi	NOUN	N$	_	0	root	_	SpaceAfter=No|TokenRange=12:16
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=16:17
@@ -193,10 +193,10 @@
 # text_por_orig = A comida dela está quente
 # text_por = A comida dela está quente.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	looligi	ooligi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=4:11
 3	dapico	apico	VERB	VB	Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=12:18
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=18:19
@@ -208,10 +208,10 @@
 # text_por_orig = a comida dela está quente
 # text_por = a comida dela está quente.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	looligi	ooligi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:11
 3	ja	jaG	AUX	T	Aspect=Perf	4	aux	_	TokenRange=12:14
 4	dapico	apico	VERB	VB	Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=15:21
@@ -224,10 +224,10 @@
 # text_por_orig = A comida é deliciosa (a gostosura da comida dela)
 # text_por = A comida é deliciosa (a gostosura da comida dela).
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	looligi	ooligi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=4:11
 3	lideGegi	idi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=12:20
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=20:21
@@ -239,8 +239,8 @@
 # text_por_orig = A comunidade dele/dela é bonita
 # text_por = A comunidade dele/dela é bonita.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	loigipodi	oigi	NOUN	N$	Number=Plur	2	nsubj	_	TokenRange=0:9
 2	libinienigipi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=10:23
@@ -253,12 +253,12 @@
 # text_por_orig = A comunidade do menino é perto da cidade de vocês
 # text_por = A comunidade do menino é perto da cidade de vocês.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	loigi	oigi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	5	nsubj	_	TokenRange=4:9
-3	ijo	ijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	TokenRange=10:13
+3	ijo	ijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	4	det	_	TokenRange=10:13
 4	niganigi	niganigi	NOUN	N	_	2	nmod:poss	_	TokenRange=14:22
 5	ipegitegi	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=23:32
 6	GanigotGa	nigota	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=2	5	obj	_	SpaceAfter=No|TokenRange=33:42
@@ -271,10 +271,10 @@
 # text_por_orig = a deliciosa comida está na casa dela/dele
 # text_por = a deliciosa comida está na casa dela/dele.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	lideGegi	idi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:12
 3	loligi	oligi	NOUN	N$	Person[psor]=3	2	nmod:poss	_	TokenRange=13:19
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=20:24
@@ -288,10 +288,10 @@
 # text_por_orig = a fotografia dela/dele é/está bonita
 # text_por = a fotografia dela/dele é/está bonita.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	liwigo	wigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=4:10
 3	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=11:22
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=22:23
@@ -303,10 +303,10 @@
 # text_por_orig = a fotografia é/está bonita
 # text_por = a fotografia é/está bonita.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	niwigo	wigo	NOUN	N	_	3	nsubj	_	TokenRange=4:10
 3	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=11:22
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=22:23
@@ -318,10 +318,10 @@
 # text_por_orig = A língua do teu irmão 
 # text_por = A língua do teu irmão.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	nioladi	nioladi	NOUN	N	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=4:11
 3	Ganixoa	nixoa	NOUN	N$	_	0	root	_	SpaceAfter=No|TokenRange=12:19
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=19:20
@@ -333,10 +333,10 @@
 # text_por_orig = A língua do irmão dele/dela é bonita
 # text_por = A língua do irmão dele/dela é bonita.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	nioladi	nioladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:11
 3	nioxoa	ioxoa	NOUN	N$	Person[psor]=3	2	nmod:poss	_	TokenRange=12:18
 4	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=19:30
@@ -349,10 +349,10 @@
 # text_por_orig = A língua do marido/esposa dele/dela é bonita
 # text_por = A língua do marido/esposa dele/dela é bonita.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	nioladi	nioladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:11
 3	lodawa	odawa	NOUN	N$	Gender=Fem,Masc|Number=Sing|Person[psor]=3	2	nmod:poss	_	TokenRange=12:18
 4	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=19:30
@@ -365,8 +365,8 @@
 # text_por_orig = a minha casa está naquela suja rua (=minha casa fica no caminho que é sujo)
 # text_por = a minha casa está naquela suja rua (=minha casa fica no caminho que é sujo).
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=8:12
@@ -383,8 +383,8 @@
 # text_por_orig = Minha casa fica na rua suja (na rua que é suja).
 # text_por = Minha casa fica na rua suja (na rua que é suja).
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=8:12
@@ -400,8 +400,8 @@
 # text_por_orig = a casa do João, que é suja
 # text_por = a casa do João, que é suja.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	João	joão	PROPN	NPR	Gender=Masc	2	nsubj	_	TokenRange=0:4
 2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	TokenRange=5:13
@@ -416,16 +416,16 @@
 # text_por_orig = A minha casa fica naquela rua suja dela
 # text_por = A minha casa fica naquela rua suja dela.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=8:12
 3-4	mijo	_	_	_	_	_	_	_	TokenRange=13:17
 3	me	me	SCONJ	C	_	2	dep	_	_
-4	ijo	ijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+4	ijo	ijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	5	det	_	_
 5	naigi	naigi	NOUN	N	Gender=Masc|Number=Sing	2	dep	_	TokenRange=18:23
-6	naGajo	niGijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	SpaceAfter=No|TokenRange=24:30
+6	naGajo	niGijo	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	SpaceAfter=No|TokenRange=24:30
 7	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=30:31
 
 # sent_id = ped-gramm-28
@@ -435,15 +435,15 @@
 # text_por_orig = meu pai cuida da plantação de flores como filhas
 # text_por = meu pai cuida da plantação de flores como filhas.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Eyodi	eyodi	NOUN	N$	_	2	nsubj	_	TokenRange=0:5
 2	dowediteloco	dowediteloco	VERB	VBAPL	Voice=Appl	0	root	_	TokenRange=6:18
 3	nawodigijedi	nawodigijedi	NOUN	N	_	2	obj	_	TokenRange=19:31
 4-5	micoataGa	_	_	_	_	_	_	_	TokenRange=32:41
 4	me	me	SCONJ	C	_	2	dep	_	_
-5	icawataGa	icawataGa	DET	DAPL	Number=Plur	8	det	_	_
+5	icawataGa	icawataGa	DET	DAPL	Gender=Masc|Number=Plur|NumClass=Absent	8	det	_	_
 6	daGa	daga	SCONJ	C	_	2	dep	_	TokenRange=42:46
 7	me	me	SCONJ	C	_	2	dep	_	TokenRange=47:49
 8	lionigipi	iona	NOUN	N$	Number=Plur|Person[psor]=3	2	dep	_	SpaceAfter=No|TokenRange=50:59
@@ -456,8 +456,8 @@
 # text_por_orig = Meu pai que era cantor
 # text_por = Meu pai que era cantor.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Eyodi	eyodi	NOUN	N$	_	3	nsubj	_	TokenRange=0:5
 2	me	me	SCONJ	C	_	3	dep	_	TokenRange=6:8
@@ -471,8 +471,8 @@
 # text_por_orig = Meu pai que era cantor (explicativa)
 # text_por = Meu pai que era cantor (explicativa).
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Eyodi	eyodi	NOUN	N$	_	0	root	_	TokenRange=0:5
 2	ane	ane	PRON	WPRO	PronType=Rel	3	nsubj	_	TokenRange=6:9
@@ -486,8 +486,8 @@
 # text_por_orig = Meu pai se fosse cantor
 # text_por = Meu pai se fosse cantor.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Eyodi	eyodi	NOUN	N$	_	0	root	_	TokenRange=0:5
 2	daGa	daga	SCONJ	C	_	1	dep	_	TokenRange=6:10
@@ -501,12 +501,12 @@
 # text_por_orig = minha casa está lá
 # text_por = minha casa está lá.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=8:12
-3	digoida	digoida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	obj	_	SpaceAfter=No|TokenRange=13:20
+3	digoida	digoida	DET	D	Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	obj	_	SpaceAfter=No|TokenRange=13:20
 4	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=20:21
 
 # sent_id = ped-gramm-33
@@ -516,8 +516,8 @@
 # text_por_orig = Minha casa está perto de você
 # text_por = Minha casa está perto de você.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	ipegitaGagi	pegi	VERB	VBAPL	Mood=Ind|Person[obj]=2|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=8:19
@@ -530,8 +530,8 @@
 # text_por_orig = Minha casa está perto de sua casa
 # text_por = Minha casa está perto de sua casa.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	ipegitegi	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=8:17
@@ -545,8 +545,8 @@
 # text_por_orig = Minha casa está perto desta rua suja (que está suja)
 # text_por = Minha casa está perto desta rua suja (que está suja).
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	ipegitegi	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=8:17
@@ -562,8 +562,8 @@
 # text_por_orig = minha casa está perto da rua suja
 # text_por = minha casa está perto da rua suja.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	ipegitegi	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=8:17
@@ -579,8 +579,8 @@
 # text_por_orig = Minha casa não fica perto do rio
 # text_por = Minha casa não fica perto do rio.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	3	nsubj	_	TokenRange=0:7
 2-3	aGipegitegi	_	_	_	_	_	_	_	TokenRange=8:19
@@ -596,13 +596,13 @@
 # text_por_orig = O tucano está indo nele.
 # text_por = O tucano está indo nele.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:3
 2	Gatodi	gatodi	NOUN	N	_	3	nsubj	_	TokenRange=4:10
-3	etijo	et	VERB	VB	Gender=Masc|Mood=Ind|VerbForm=Fin	0	root	_	TokenRange=11:16
-4	ida	da	DET	D	Gender=Masc	3	obj	_	SpaceAfter=No|TokenRange=17:20
+3	etijo	et	VERB	VB	Gender=Masc|Mood=Ind|NumClass=Going|VerbForm=Fin	0	root	_	TokenRange=11:16
+4	ida	da	DET	D	Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	3	obj	_	SpaceAfter=No|TokenRange=17:20
 5	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=20:21
 
 # sent_id = ped-gramm-39
@@ -612,11 +612,11 @@
 # text_por_orig = Eles (todos) estão (deitados) no rio.
 # text_por = Eles (todos) estão (deitados) no rio.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ijotawece	tawece	DET	D	Gender=Masc	2	nsubj	_	TokenRange=0:9
-2	etidi	et	VERB	VB	Gender=Masc|Mood=Ind|VerbForm=Fin	0	root	_	TokenRange=10:15
+1	ijotawece	tawece	DET	D	Gender=Masc|NumClass=Going	2	nsubj	_	TokenRange=0:9
+2	etidi	et	VERB	VB	Gender=Masc|Mood=Ind|NumClass=Lying|VerbForm=Fin	0	root	_	TokenRange=10:15
 3	akiidi	akiidi	NOUN	N	_	2	obj	_	SpaceAfter=No|TokenRange=16:22
 4	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=22:23
 
@@ -627,11 +627,11 @@
 # text_por_orig = Minha casa é no rio.
 # text_por = Minha casa é no rio.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	3	nsubj	_	TokenRange=0:7
-2	digoida	digoida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	TokenRange=8:15
+2	digoida	digoida	DET	D	Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	3	det	_	TokenRange=8:15
 3	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|TokenRange=16:22
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=22:23
 
@@ -642,8 +642,8 @@
 # text_por_orig = Minha casa é no rio.
 # text_por = Minha casa é no rio.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=8:12
@@ -657,8 +657,8 @@
 # text_por_orig = A cidade da casa dela é perto do rio.
 # text_por = A cidade da casa dela é perto do rio.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	nigotaGa	nigotaGa	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=0:8
 2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	dep	_	TokenRange=9:17
@@ -673,8 +673,8 @@
 # text_por_orig = A palavra de seu (teu) irmão é bonita.
 # text_por = A palavra de seu (teu) irmão é bonita.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	lotaGa	otaGa	NOUN	N$	Person[psor]=3	3	nsubj	_	TokenRange=0:6
 2	GanaginaGa	aginaGa	NOUN	N$	Person[psor]=2	1	nmod:poss	_	TokenRange=7:17
@@ -688,10 +688,10 @@
 # text_por_orig = Aquela comida é muito cara.
 # text_por = Aquela comida é muito cara.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	nGida	niGida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	StandardForm=niGida|TokenRange=0:5
+1	nGida	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	StandardForm=niGida|TokenRange=0:5
 2	niwenigi	wenigi	NOUN	N	Gender=Masc|Number=Sing	5	dislocated	_	TokenRange=6:14
 3	daGaxa	daGaxa	DET	Q	_	5	advmod	_	TokenRange=15:21
 4	me	me	SCONJ	C	_	5	mark	_	TokenRange=22:24
@@ -706,8 +706,8 @@
 # text_por_orig = A casa do João é suja.
 # text_por = A casa do João é suja.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	João	joão	PROPN	NPR	Gender=Masc	2	nsubj	_	TokenRange=0:4
 2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	TokenRange=5:13
@@ -721,8 +721,8 @@
 # text_por_orig = A casa do João é suja.
 # text_por = A casa do João é suja.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=0:8
 2	João	joão	PROPN	NPR	Gender=Masc	1	nmod:poss	_	TokenRange=9:13
@@ -736,8 +736,8 @@
 # text_por_orig = A casa dele/dela é perto da cidade da lagoa.
 # text_por = A casa dele/dela é perto da cidade da lagoa.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	ipegitege	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
@@ -752,8 +752,8 @@
 # text_por_orig = A casa dele/dela é perto da lagoa da cidade.
 # text_por = A casa dele/dela é perto da lagoa da cidade.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	ipegitegi	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
@@ -768,8 +768,8 @@
 # text_por_orig = A canoa é pesada e seu preço é barato
 # text_por = A canoa é pesada e seu preço é barato.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Niwatece	watece	NOUN	N$	Gender=Fem|Number=Sing	2	nsubj	_	TokenRange=0:8
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	StandardForm=iwaaGadi|TokenRange=9:16
@@ -787,13 +787,13 @@
 # text_por_orig = Estou com ele
 # text_por = Estou com ele.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	etee	et	VERB	VB	Gender=Masc|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin	0	root	_	TokenRange=0:4
 2-3	minitaGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=5:13
 2	me	me	SCONJ	C	_	3	mark	_	_
-3	initaGa	ini	DET	DAPL	Gender=Masc|Number=Sing|PronType=Dem	1	obj	_	_
+3	initaGa	ini	DET	DAPL	Gender=Masc|Number=Sing|NumClass=Sitting|PronType=Dem	1	obj	_	_
 4	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=13:14
 
 # sent_id = ped-gramm-51
@@ -803,8 +803,8 @@
 # text_por_orig = Eu não estou feliz
 # text_por = Eu não estou feliz.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	TokenRange=0:2
 2-3	aGidininitibeci	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=3:18
@@ -819,8 +819,8 @@
 # text_por_orig = Estamos perto de vocês.
 # text_por = Estamos perto de vocês.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	jipacaGataGagitiwaji	pegi	VERB	VBAPL	Mood=Ind|Number[erg]=Plur|Number[obj]=Plur|Person[erg]=1|Person[obj]=2|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=0:20
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=20:21
@@ -832,8 +832,8 @@
 # text_por_orig = Eu não estou muito feliz
 # text_por = Eu não estou muito feliz.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1-2	aGee	_	_	_	_	_	_	_	TokenRange=0:4
 1	aG	aG	PART	NEG	Polarity=Neg	4	advmod	_	_
@@ -849,8 +849,8 @@
 # text_por_orig = Estamos perto de vocês.
 # text_por = Estamos perto de vocês.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	akaami	i	PRON	PRO	Number=Plur|PronType=Prs	3	nsubj	_	TokenRange=0:6
 2	oko	oko	PRON	PRO	_	3	dep	_	TokenRange=7:10
@@ -864,10 +864,10 @@
 # text_por_orig = O leite da vaca está quente
 # text_por = O leite da vaca está quente.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGidowa	niGida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
+1	niGidowa	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Standing|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
 2	waca	waca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=9:13
 3	lotiidi	otiidi	NOUN	N$	_	4	nsubj	_	TokenRange=14:21
 4	dapikoGo	apiko	VERB	VB	Mood=Ind|Number=Plur|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=22:30
@@ -880,13 +880,13 @@
 # text_por_orig = A casa dele/dela é no rio.
 # text_por = A casa dele/dela é no rio.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	IiGeladi	Geladi	NOUN	N$	Person[psor]=3	4	nsubj	_	TokenRange=0:8
 2-3	midi	_	_	_	_	_	_	_	TokenRange=9:13
 2	me	me	SCONJ	C	_	4	mark	_	_
-3	idi	idi	DET	D	Gender=Masc|PronType=Dem	4	det	_	_
+3	idi	idi	DET	D	Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	4	det	_	_
 4	akiidi	akiidi	NOUN	N	_	0	root	_	SpaceAfter=No|TokenRange=14:20
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=20:21
 
@@ -897,8 +897,8 @@
 # text_por_orig = A pesada canoa está barata.
 # text_por = A pesada canoa está barata.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	etogo	etogo	NOUN	N	Gender=Fem|Number=Sing	5	dislocated	_	TokenRange=0:5
 2-3	aneiwaGadi	_	_	_	_	_	_	_	TokenRange=6:16
@@ -917,8 +917,8 @@
 # text_por_orig = A canoa está barata.
 # text_por = A canoa está barata.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	etogo	etogo	NOUN	N	Gender=Fem|Number=Sing	3	dislocated	_	TokenRange=0:5
 2-3	adakake	_	_	_	_	_	_	_	TokenRange=6:13
@@ -934,8 +934,8 @@
 # text_por_orig = As canoas (individualmente) são caras (cada uma com um preço caro)
 # text_por = As canoas (individualmente) são caras (cada uma com um preço caro).
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	etogoli	etogo	NOUN	N	Gender=Fem|Number=Plur	2	dislocated	_	TokenRange=0:7
 2	dakake	akake	VERB	VBU	Mood=Ind|Person=3|VerbForm=Fin|Voice=Inv	0	root	_	TokenRange=8:14
@@ -949,8 +949,8 @@
 # text_por_orig = as canoas (como classe/grupo) são caras 
 # text_por = as canoas (como classe/grupo) são caras.
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	etogoli	etogo	NOUN	N	Gender=Fem|Number=Plur	2	dislocated	_	TokenRange=0:7
 2	dakake	akake	VERB	VBU	Mood=Ind|Person=3|VerbForm=Fin|Voice=Inv	0	root	_	TokenRange=8:14
@@ -962,8 +962,8 @@
 # text = Etogoli iwaGadi adakake lojetedi.
 # text_orig = Etogoli iwaGadi adakake lojetedi
 # source_document_uid = 28eeb8a0-d923-4d75-aebe-599aadddfbbb
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Etogoli	etogo	NOUN	N	Gender=Fem|Number=Plur	2	nsubj	_	TokenRange=0:7
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	StandardForm=iwaaGadi|TokenRange=8:15
@@ -980,8 +980,8 @@
 # text_por_orig = A mulher está bonita .
 # text_por = A mulher está bonita.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Iwaalo	iwaalo	NOUN	N	Gender=Fem|Number=Sing	2	nsubj	_	TokenRange=0:6
 2	libiniena	binie	NOUN	N$	Degree=Dim|Gender=Fem|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=7:16
@@ -994,8 +994,8 @@
 # text_por_orig = A mulher está feliz .
 # text_por = A mulher está feliz.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Iwaalo	iwaalo	NOUN	N	Gender=Fem|Number=Sing	2	nsubj	_	TokenRange=0:6
 2	ninitibeci	initibece	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=ninitibece|TokenRange=7:17
@@ -1008,8 +1008,8 @@
 # text_por_orig = A palavra de seu irmão é bonita .
 # text_por = A palavra de seu irmão é bonita.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	LotaGa	otaGa	NOUN	N$	Person[psor]=3	3	nsubj	_	TokenRange=0:6
 2	Ganioxoa	nioxoa	NOUN	N$	_	1	nmod:poss	_	TokenRange=7:15
@@ -1023,8 +1023,8 @@
 # text_por_orig = A palavra do seu marido é bonita .
 # text_por = A palavra do seu marido é bonita.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	LotaGa	otaGa	NOUN	N$	Person[psor]=3	3	nsubj	_	TokenRange=0:6
 2	Gadodawa	odawa	NOUN	N$	Gender=Fem,Masc|Number=Sing|Person[psor]=2	1	nmod:poss	_	TokenRange=7:15
@@ -1038,8 +1038,8 @@
 # text_por_orig = A pesada canoa está barata .
 # text_por = A pesada canoa está barata.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Etogo	etogo	NOUN	N	Gender=Fem|Number=Sing	5	dislocated	_	TokenRange=0:5
 2-3	aneiwaGadi	_	_	_	_	_	_	_	TokenRange=6:16
@@ -1058,8 +1058,8 @@
 # text_por_orig = A canoa pesada é barata .
 # text_por = A canoa pesada é barata.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Etogo	etogo	NOUN	N	Gender=Fem|Number=Sing	5	dislocated	_	TokenRange=0:5
 2	ane	ane	PRON	WPRO	PronType=Rel	3	nsubj	_	TokenRange=6:9
@@ -1077,8 +1077,8 @@
 # text_por_orig = A sua comida é muito bonita .
 # text_por = A sua comida é muito bonita.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Gawenigi	wenigi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=2	4	nsubj	_	TokenRange=0:8
 2	eliodi	eliodi	DET	Q	PronType=Ind	4	det	_	TokenRange=9:15
@@ -1093,10 +1093,10 @@
 # text_por_orig = Aquela comida dela é bonita .
 # text_por = Aquela comida dela é bonita.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NiGijo	niGijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	StandardForm=niGijo|TokenRange=0:6
+1	NiGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	StandardForm=niGijo|TokenRange=0:6
 2	liwenigi	liwenigi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=7:15
 3	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=16:27
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=27:28
@@ -1108,10 +1108,10 @@
 # text_por_orig = Aquela comida é muito cara .
 # text_por = Aquela comida é muito cara.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NiGida	niGida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	StandardForm=niGida|TokenRange=0:6
+1	NiGida	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	StandardForm=niGida|TokenRange=0:6
 2	niwenigi	wenigi	NOUN	N	Gender=Masc|Number=Sing	5	dislocated	_	TokenRange=7:15
 3	eliodi	eliodi	DET	Q	PronType=Ind	5	advmod	_	TokenRange=16:22
 4	me	me	SCONJ	C	_	5	mark	_	TokenRange=23:25
@@ -1126,16 +1126,16 @@
 # text_por_orig = Aquele anzol do Pedro está na canoa .
 # text_por = Aquele anzol do Pedro está na canoa.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NaGajo	niGijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	StandardForm=naGajo|TokenRange=0:6
+1	NaGajo	niGijo	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	StandardForm=naGajo|TokenRange=0:6
 2	lomigo	omiigo	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	4	nsubj	_	StandardForm=lomiigo|TokenRange=7:13
 3	Pedilo	pedilo	PROPN	NPR	_	2	nmod:poss	_	TokenRange=14:20
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=21:25
 5-6	madi	_	_	_	_	_	_	_	TokenRange=26:30
 5	me	me	SCONJ	C	_	7	mark	_	_
-6	adi	idi	DET	D	Gender=Fem|Number=Sing|PronType=Dem	7	det	_	_
+6	adi	idi	DET	D	Gender=Fem|Number=Sing|NumClass=Lying|PronType=Dem	7	det	_	_
 7	niwatece	watece	NOUN	N$	Gender=Fem|Number=Sing	4	obj	_	SpaceAfter=No|TokenRange=31:39
 8	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=39:40
 
@@ -1146,15 +1146,15 @@
 # text_por_orig = Aquele anzol do menino é na canoa .
 # text_por = Aquele anzol do menino é na canoa.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NaGajo	niGijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	StandardForm=naGajo|TokenRange=0:6
+1	NaGajo	niGijo	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	StandardForm=naGajo|TokenRange=0:6
 2	lomigo	omiigo	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	6	nsubj	_	StandardForm=lomiigo|TokenRange=7:13
 3	niganigawanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	2	nmod:poss	_	StandardForm=nigaanigawaanigi|TokenRange=14:28
 4-5	madi	_	_	_	_	_	_	_	TokenRange=29:33
 4	me	me	SCONJ	C	_	6	mark	_	_
-5	adi	idi	DET	D	Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+5	adi	idi	DET	D	Gender=Fem|Number=Sing|NumClass=Lying|PronType=Dem	6	det	_	_
 6	niwatece	watece	NOUN	N$	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No|TokenRange=34:42
 7	.	.	PUNCT	PUNCT	_	6	punct	_	SpaceAfter=No|TokenRange=42:43
 
@@ -1165,8 +1165,8 @@
 # text_por_orig = Estou na cidade .
 # text_por = Estou na cidade.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Te	te	VERB	VB	_	0	root	_	TokenRange=0:2
 2	ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	1	nsubj	_	TokenRange=3:5
@@ -1180,16 +1180,16 @@
 # text_por_orig = Aqueles filhos da mulher estão com eles .
 # text_por = Aqueles filhos da mulher estão com eles.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGijoa	niGijo	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	TokenRange=0:7
+1	niGijoa	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:7
 2	lionaGa	iona	NOUN	N$	Number=Plur	4	nsubj	_	TokenRange=8:15
 3	iwaalo	iwaalo	NOUN	N	Gender=Fem|Number=Sing	2	nmod:poss	_	TokenRange=16:22
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=23:27
 5-6	mijotaGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=28:36
 5	me	me	SCONJ	C	_	6	mark	_	_
-6	ijotaGa	ijotaGa	DET	DAPL	_	4	obj	_	_
+6	ijotaGa	ijotaGa	DET	DAPL	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	4	obj	_	_
 7	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=36:37
 
 # sent_id = hil-data-14
@@ -1199,14 +1199,14 @@
 # text_por_orig = As formigas estão nela .
 # text_por = As formigas estão nela.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	dibixodi	dibixodi	NOUN	N	_	2	nsubj	_	TokenRange=0:8
 2	ideiticoaci	dei	VERB	VB	Mood=Ind|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=9:20
 3-4	maditaGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=21:29
 3	me	me	SCONJ	C	_	4	mark	_	_
-4	aditaGa	aditaGa	DET	DAPL	_	2	obj	_	_
+4	aditaGa	aditaGa	DET	DAPL	Gender=Fem|Number=Sing|NumClass=Lying|PronType=Dem	2	obj	_	_
 5	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=29:30
 
 # sent_id = hil-data-15
@@ -1216,8 +1216,8 @@
 # text_por_orig = As mulheres estão bonitas .
 # text_por = As mulheres estão bonitas.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Iwaalepodi	iwaalo	NOUN	N	Gender=Fem|Number=Plur	2	nsubj	_	TokenRange=0:10
 2	libinienigipi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=11:24
@@ -1230,8 +1230,8 @@
 # text_por_orig = Ela está feliz .
 # text_por = Ela está feliz.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Ninitibeci	initibece	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=ninitibece|TokenRange=0:10
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=10:11
@@ -1243,11 +1243,11 @@
 # text_por_orig = Ela está feliz .
 # text_por = Ela está feliz.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	ninitibeci	initibece	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	StandardForm=ninitibece|TokenRange=0:10
-2	naGada	niGida	DET	D	Gender=Fem|Number=Sing|PronType=Dem	1	obj	_	SpaceAfter=No|TokenRange=11:17
+2	naGada	niGida	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Standing|PronType=Dem	1	obj	_	SpaceAfter=No|TokenRange=11:17
 3	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=17:18
 
 # sent_id = hil-data-18
@@ -1257,11 +1257,11 @@
 # text_por_orig = Ela está feliz .
 # text_por = Ela está feliz.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Ninitibeci	initibece	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	StandardForm=ninitibece|TokenRange=0:10
-2	naGadi	niGidi	DET	D	Gender=Fem|Number=Sing|PronType=Dem	1	obj	_	SpaceAfter=No|TokenRange=11:17
+2	naGadi	niGidi	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Lying|PronType=Dem	1	obj	_	SpaceAfter=No|TokenRange=11:17
 3	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=17:18
 
 # sent_id = hil-data-19
@@ -1271,10 +1271,10 @@
 # text_por_orig = Ela está pesada
 # text_por = Ela está pesada.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	naGada	niGida	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	nsubj	_	TokenRange=0:6
+1	naGada	niGida	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Standing|PronType=Dem	2	nsubj	_	TokenRange=0:6
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=7:14
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=14:15
 
@@ -1285,10 +1285,10 @@
 # text_por_orig = Ela está pesada.
 # text_por = Ela está pesada.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	naGadi	niGidi	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	nsubj	_	TokenRange=0:6
+1	naGadi	niGidi	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Lying|PronType=Dem	2	nsubj	_	TokenRange=0:6
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=7:14
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=14:15
 
@@ -1299,10 +1299,10 @@
 # text_por_orig = Ela está pesada.
 # text_por = Ela está pesada.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NaGana	niGina	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	nsubj	_	StandardForm=naGana|TokenRange=0:6
+1	NaGana	niGina	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Coming|PronType=Dem	2	nsubj	_	StandardForm=naGana|TokenRange=0:6
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=7:14
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=14:15
 
@@ -1313,10 +1313,10 @@
 # text_por_orig = Ela está é pesada.
 # text_por = Ela está é pesada.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	Ada	da	DET	D	Gender=Fem|PronType=Dem	2	nsubj	_	TokenRange=0:3
+1	Ada	da	DET	D	Gender=Fem|Number=Sing|NumClass=Standing|PronType=Dem	2	nsubj	_	TokenRange=0:3
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=4:11
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=11:12
 
@@ -1327,10 +1327,10 @@
 # text_por_orig = Ela está é pesada.
 # text_por = Ela está é pesada.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	Ani	ni	DET	D	Gender=Fem|PronType=Dem	2	nsubj	_	TokenRange=0:3
+1	Ani	ni	DET	D	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	nsubj	_	TokenRange=0:3
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=4:11
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=11:12
 
@@ -1341,10 +1341,10 @@
 # text_por_orig = Ela está é pesada.
 # text_por = Ela está é pesada.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	Adi	idi	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	nsubj	_	TokenRange=0:3
+1	Adi	idi	DET	D	Gender=Fem|Number=Sing|NumClass=Lying|PronType=Dem	2	nsubj	_	TokenRange=0:3
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=4:11
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=11:12
 
@@ -1355,10 +1355,10 @@
 # text_por_orig = Ela é muito feliz .
 # text_por = Ela é muito feliz.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	naGana	niGina	DET	D	Gender=Fem|Number=Sing|PronType=Dem	4	nsubj	_	TokenRange=0:6
+1	naGana	niGina	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Coming|PronType=Dem	4	nsubj	_	TokenRange=0:6
 2	eliodi	eliodi	DET	Q	PronType=Ind	4	advmod	_	TokenRange=7:13
 3-4	meninitibeci	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=14:26
 3	me	me	SCONJ	C	_	4	mark	_	_
@@ -1372,8 +1372,8 @@
 # text_por_orig = Ela é quente .
 # text_por = Ela é quente.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	DapicoGo	apicoGo	VERB	VB	Mood=Ind|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=0:8
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=8:9
@@ -1385,8 +1385,8 @@
 # text_por_orig = Ela está quente .
 # text_por = Ela está quente.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	DapipocoGo	dapipocoGo	VERB	VB	_	0	root	_	SpaceAfter=No|TokenRange=0:10
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=10:11
@@ -1398,8 +1398,8 @@
 # text_por_orig = Ele está bonito .
 # text_por = Ele está bonito.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	libiniena	binie	NOUN	N$	Degree=Dim|Gender=Fem|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=0:9
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=9:10
@@ -1411,8 +1411,8 @@
 # text_por_orig = Ele é bonito.
 # text_por = Ele é bonito.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=0:11
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=11:12
@@ -1424,8 +1424,8 @@
 # text_por_orig = Ele é quente .
 # text_por = Ele é quente.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	DapicoGo	apicoGo	VERB	VB	Mood=Ind|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=0:8
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=8:9
@@ -1437,8 +1437,8 @@
 # text_por_orig = Ele está quente .
 # text_por = Ele está quente.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	DapicoGo	apicoGo	VERB	VB	Mood=Ind|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=0:8
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=8:9
@@ -1450,8 +1450,8 @@
 # text_por_orig = Eles são felizes .
 # text_por = Eles são felizes.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Ninitibigiwaji	ni	NOUN	N	Person=3	0	root	_	SpaceAfter=No|TokenRange=0:14
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=14:15
@@ -1463,10 +1463,10 @@
 # text_por_orig = Esta faca da esposa dele (do marido dela) não está na casa .
 # text_por = Esta faca da esposa dele (do marido dela) não está na casa.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NiGida	niGida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	StandardForm=niGida|TokenRange=0:6
+1	NiGida	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	StandardForm=niGida|TokenRange=0:6
 2	lodajo	odaajo	NOUN	N$	_	5	nsubj	_	StandardForm=lodaajo|TokenRange=7:13
 3	lodawa	odawa	NOUN	N	Gender=Fem,Masc|Number=Sing|Person[psor]=3	2	nmod:poss	_	TokenRange=14:20
 4-5	aidei	_	_	_	_	_	_	_	TokenRange=21:26
@@ -1482,8 +1482,8 @@
 # text_por_orig = Esta fotografia da criança é bonita .
 # text_por = Esta fotografia da criança é bonita.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	liwigo	wigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=0:6
 2	niganigawanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	1	nmod:poss	_	StandardForm=nigaanigawaanigi|TokenRange=7:21
@@ -1497,10 +1497,10 @@
 # text_por_orig = Esta pedra está muito pesada .
 # text_por = Esta pedra está muito pesada.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	naGani	niGini	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:6
+1	naGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	5	nsubj	_	TokenRange=7:13
 3	eliodi	eliodi	DET	Q	PronType=Ind	5	advmod	_	TokenRange=14:20
 4	me	me	SCONJ	C	_	5	mark	_	TokenRange=21:23
@@ -1514,10 +1514,10 @@
 # text_por_orig = Esta pedra está pesada .
 # text_por = Esta pedra está pesada.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NaGani	niGini	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	StandardForm=naGani|TokenRange=0:6
+1	NaGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	StandardForm=naGani|TokenRange=0:6
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=7:13
 3	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=14:21
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=21:22
@@ -1529,10 +1529,10 @@
 # text_por_orig = Estas pedras estão pesadas .
 # text_por = Estas pedras estão pesadas.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NiGinoa	niGina	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	StandardForm=niGinoa|TokenRange=0:7
+1	NiGinoa	niGinoa	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Coming|PronType=Dem	2	det	_	StandardForm=niGinoa|TokenRange=0:7
 2	wetiadi	wetiGa	NOUN	N	Gender=Fem|Number=Plur	3	nsubj	_	TokenRange=8:15
 3	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=16:23
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=23:24
@@ -1544,10 +1544,10 @@
 # text_por_orig = Esta pedra é pesada .
 # text_por = Esta pedra é pesada.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NaGani	niGini	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	StandardForm=naGani|TokenRange=0:6
+1	NaGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	StandardForm=naGani|TokenRange=0:6
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=7:13
 3	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=14:21
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=21:22
@@ -1559,10 +1559,10 @@
 # text_por_orig = Esta pedra que é pesada caiu no meu pé .
 # text_por = Esta pedra que é pesada caiu no meu pé.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NaGani	niGini	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	StandardForm=naGani|TokenRange=0:6
+1	NaGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	StandardForm=naGani|TokenRange=0:6
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	5	nsubj	_	TokenRange=7:13
 3	ane	ane	PRON	WPRO	PronType=Rel	4	nsubj	_	TokenRange=14:17
 4	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	2	acl:relcl	_	StandardForm=iwaaGadi|TokenRange=18:25
@@ -1577,10 +1577,10 @@
 # text_por_orig = Esta pedra , que é pesada , caiu no meu pé .
 # text_por = Esta pedra , que é pesada , caiu no meu pé.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NaGani	niGini	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	StandardForm=naGani|TokenRange=0:6
+1	NaGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	StandardForm=naGani|TokenRange=0:6
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	5	nsubj	_	TokenRange=7:13
 3	,	,	PUNCT	PUNCT	_	5	punct	_	TokenRange=14:15
 4	ane	ane	PRON	WPRO	PronType=Rel	5	dep	_	TokenRange=16:19
@@ -1597,10 +1597,10 @@
 # text_por_orig = Este leite está quente .
 # text_por = Este leite está quente.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NiGidoa	niGida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:7
+1	NiGidoa	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Standing|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:7
 2	waca	waca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=8:12
 3	lotiidi	otiidi	NOUN	N$	Person[psor]=3	4	nsubj	_	TokenRange=13:20
 4	dapicoGo	apicoGo	VERB	VB	Mood=Ind|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=21:29
@@ -1613,15 +1613,15 @@
 # text_por_orig = Estes ovos da fotografia dela estão bonitos .
 # text_por = Estes ovos da fotografia dela estão bonitos.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	TokenRange=0:8
+1	niGidiwa	niGidi	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	3	det	_	TokenRange=0:8
 2	okokodi	okokodi	NOUN	N	_	3	nmod:poss	_	TokenRange=9:16
 3	ligetedi	getegi	NOUN	N$	Number=Plur|Person[psor]=3	7	nsubj	_	TokenRange=17:25
 4-5	midi	_	_	_	_	_	_	_	TokenRange=26:30
 4	me	me	SCONJ	C	_	6	mark	_	_
-5	idi	idi	DET	D	PronType=Dem	6	det	_	_
+5	idi	idi	DET	D	Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	6	det	_	_
 6	niwigo	wigo	NOUN	N	_	3	acl:relcl	_	TokenRange=31:37
 7	libinienaGa	binie	NOUN	N$	Degree=Dim|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=38:49
 8	.	.	PUNCT	PUNCT	_	7	punct	_	SpaceAfter=No|TokenRange=49:50
@@ -1633,10 +1633,10 @@
 # text_por_orig = Estes ovos da fotografia estão bonitos .
 # text_por = Estes ovos da fotografia estão bonitos.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	TokenRange=0:8
+1	niGidiwa	niGidi	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	3	det	_	TokenRange=0:8
 2	okokodi	okokodi	NOUN	N	_	3	nmod:poss	_	TokenRange=9:16
 3	ligetedi	getegi	NOUN	N$	Number=Plur|Person[psor]=3	5	nsubj	_	TokenRange=17:25
 4	liwigo	wigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nmod:poss	_	TokenRange=26:32
@@ -1650,10 +1650,10 @@
 # text_por_orig = Estes peixes vermelhos estão baratos .
 # text_por = Estes peixes vermelhos estão baratos.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NiGidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidiwa|TokenRange=0:8
+1	NiGidiwa	niGidi	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	3	det	_	StandardForm=niGidiwa|TokenRange=0:8
 2	noGojedi	noGojegi	NOUN	N	Gender=Masc|Number=Plur	3	nmod:poss	_	TokenRange=9:17
 3	lixagotaGaGa	ixagodi	NOUN	N$	Number=Plur	5	dislocated	_	TokenRange=18:30
 4-5	adakake	_	_	_	_	_	_	_	TokenRange=31:38
@@ -1669,13 +1669,13 @@
 # text_por_orig = Eu estou aqui .
 # text_por = Eu estou aqui.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	TokenRange=0:2
 2	ite	ite	VERB	VB	_	0	root	_	TokenRange=3:6
 3	ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	2	obj	_	TokenRange=7:9
-4	ina	ina	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	SpaceAfter=No|TokenRange=10:13
+4	ina	ina	DET	D	Gender=Masc|Number=Sing|NumClass=Coming|PronType=Dem	2	det	_	SpaceAfter=No|TokenRange=10:13
 5	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=13:14
 
 # sent_id = hil-data-46
@@ -1685,14 +1685,14 @@
 # text_por_orig = Eu estou com ela .
 # text_por = Eu estou com ela.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Ite	ite	VERB	VB	_	0	root	_	TokenRange=0:3
 2	ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	1	obj	_	TokenRange=4:6
 3-4	madataGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=7:15
 3	me	me	SCONJ	C	_	1	dep	_	_
-4	adataGa	adataGa	DET	DAPL	_	1	det	_	_
+4	adataGa	adataGa	DET	DAPL	Gender=Fem|Number=Sing|NumClass=Standing|PronType=Dem	1	det	_	_
 5	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=15:16
 
 # sent_id = hil-data-47
@@ -1702,14 +1702,14 @@
 # text_por_orig = Eu estou com ele .
 # text_por = Eu estou com ele.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Ite	ite	VERB	VB	_	0	root	_	TokenRange=0:3
 2	ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	1	obj	_	TokenRange=4:6
 3-4	midataGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=7:15
 3	me	me	SCONJ	C	_	1	dep	_	_
-4	idataGa	idataGa	DET	DAPL	_	1	det	_	_
+4	idataGa	idataGa	DET	DAPL	Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	1	det	_	_
 5	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=15:16
 
 # sent_id = hil-data-48
@@ -1719,8 +1719,8 @@
 # text_por_orig = Eu não estou feliz .
 # text_por = Eu não estou feliz.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	TokenRange=0:2
 2-3	aidinitibeci	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=3:15
@@ -1735,8 +1735,8 @@
 # text_por_orig = Eu não estou muito feliz .
 # text_por = Eu não estou muito feliz.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	TokenRange=0:2
 2-3	ageliodi	_	_	_	_	_	_	_	TokenRange=3:11
@@ -1753,8 +1753,8 @@
 # text_por_orig = Eu não estou perto dela .
 # text_por = Eu não estou perto dela.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	TokenRange=0:2
 2-3	ajipegitege	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=3:14
@@ -1769,8 +1769,8 @@
 # text_por_orig = Eu não estou perto dele .
 # text_por = Eu não estou perto dele.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	TokenRange=0:2
 2-3	ajipegitege	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=3:14
@@ -1785,8 +1785,8 @@
 # text_por_orig = Eu sou pesado .
 # text_por = Eu sou pesado.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	TokenRange=0:2
 2	idiwaGadi	iwaGadi	VERB	VB	_	0	root	_	SpaceAfter=No|TokenRange=3:12
@@ -1799,8 +1799,8 @@
 # text_por_orig = Estou perto dela .
 # text_por = Estou perto dela.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	jipegitege	pegi	VERB	VBAPL	Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=0:10
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=10:11
@@ -1812,8 +1812,8 @@
 # text_por_orig = Estou perto dele .
 # text_por = Estou perto dele.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	jipegitege	pegi	VERB	VBAPL	Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=0:10
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=10:11
@@ -1825,8 +1825,8 @@
 # text_por_orig = Não sou muito feliz .
 # text_por = Não sou muito feliz.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1-2	aGeliodi	_	_	_	_	_	_	_	TokenRange=0:8
 1	aG	aG	PART	NEG	Polarity=Neg	4	advmod	_	_
@@ -1842,8 +1842,8 @@
 # text_por_orig = Nós estamos perto de você .
 # text_por = Nós estamos perto de você.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	jipecaGataGagi	taGagi	VERB	VBAPL	Mood=Ind|Number=Plur|Person[erg]=1|Person[obj]=2|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=0:14
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=14:15
@@ -1855,8 +1855,8 @@
 # text_por_orig = Nós não estamos na comunidade .
 # text_por = Nós não estamos na comunidade.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	oko	oko	NOUN	N	_	3	nsubj	_	TokenRange=0:3
 2-3	aidejonaGa	_	_	_	_	_	_	_	TokenRange=4:14
@@ -1864,7 +1864,7 @@
 3	idejonaGa	dei	VERB	VB	Mood=Ind|Number[erg]=Plur|Person[erg]=1|VerbForm=Fin|Voice=Inv	0	root	_	_
 4-5	midi	_	_	_	_	_	_	_	TokenRange=15:19
 4	me	me	SCONJ	C	_	6	mark	_	_
-5	idi	idi	DET	D	PronType=Dem	6	det	_	_
+5	idi	idi	DET	D	Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	6	det	_	_
 6	Godoigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	3	obj	_	SpaceAfter=No|TokenRange=20:27
 7	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=27:28
 
@@ -1875,8 +1875,8 @@
 # text_por_orig = Estamos perto de vocês .
 # text_por = Estamos perto de vocês.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	jipecaGataGagitiwaji	pegi	VERB	VBAPL	Mood=Ind|Number=Plur|Person[erg]=1|Person[obj]=2|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=0:20
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=20:21
@@ -1888,15 +1888,15 @@
 # text_por_orig = Não estamos na comunidade.
 # text_por = Não estamos na comunidade.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1-2	aidejonaGa	_	_	_	_	_	_	_	TokenRange=0:10
 1	aG	aG	PART	NEG	Polarity=Neg	2	advmod	_	_
 2	idejonaGa	dei	VERB	VB	Mood=Ind|Number[erg]=Plur|Person[erg]=1|VerbForm=Fin|Voice=Inv	0	root	_	_
 3-4	midi	_	_	_	_	_	_	_	TokenRange=11:15
 3	me	me	SCONJ	C	_	5	mark	_	_
-4	idi	idi	DET	D	PronType=Dem	5	det	_	_
+4	idi	idi	DET	D	Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	5	det	_	_
 5	Godoigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	2	obj	_	SpaceAfter=No|TokenRange=16:23
 6	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=23:24
 
@@ -1907,16 +1907,16 @@
 # text_por_orig = O avô da Maria está no rio .
 # text_por = O avô da Maria está no rio.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGijo	niGijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:6
+1	niGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	nelokodi	nelokodi	NOUN	N$	_	4	nsubj	_	TokenRange=7:15
 3	Maria	maria	PROPN	NPR	_	2	nmod:poss	_	TokenRange=16:21
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=22:26
 5-6	midi	_	_	_	_	_	_	_	TokenRange=27:31
 5	me	me	SCONJ	C	_	7	mark	_	_
-6	idi	idi	DET	D	PronType=Dem	7	det	_	_
+6	idi	idi	DET	D	Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	7	det	_	_
 7	akiidi	akiidi	NOUN	N	_	4	obj	_	SpaceAfter=No|TokenRange=32:38
 8	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=38:39
 
@@ -1927,10 +1927,10 @@
 # text_por_orig = O beiju está quente .
 # text_por = O beiju está quente.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NiGijo	niGijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	StandardForm=niGijo|TokenRange=0:6
+1	NiGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	StandardForm=niGijo|TokenRange=0:6
 2	bijo	bijo	NOUN	N	_	3	nsubj	_	TokenRange=7:11
 3	dapicoGo	apicoGo	VERB	VB	Mood=Ind|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=12:20
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=20:21
@@ -1942,10 +1942,10 @@
 # text_por_orig = O galho da árvore é vermelho .
 # text_por = O galho da árvore é vermelho.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NaGada	niGida	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	StandardForm=naGada|TokenRange=0:6
+1	NaGada	niGida	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	StandardForm=naGada|TokenRange=0:6
 2	libiwe	ibiwe	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=7:13
 3	niale	niale	NOUN	N	_	2	nmod:poss	_	TokenRange=14:19
 4	ixagodi	ixagodi	VERB	VB	_	0	root	_	SpaceAfter=No|TokenRange=20:27
@@ -1958,10 +1958,10 @@
 # text_por_orig = Os beijus estão quentes .
 # text_por = Os beijus estão quentes.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	nigidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	StandardForm=niGidiwa|TokenRange=0:8
+1	nigidiwa	niGidi	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	2	det	_	StandardForm=niGidiwa|TokenRange=0:8
 2	bijotedi	bijotedi	NOUN	N	_	3	nsubj	_	TokenRange=9:17
 3	dapicoGo	apicoGo	VERB	VB	Mood=Ind|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=18:26
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=26:27
@@ -1973,10 +1973,10 @@
 # text_por_orig = Os filhos da Maria são bonitos .
 # text_por = Os filhos da Maria são bonitos.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	Nigijoa	nigijoa	DET	D	_	2	det	_	TokenRange=0:7
+1	Nigijoa	nigijoa	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:7
 2	lianaGa	lianaGa	NOUN	N$	_	4	nsubj	_	TokenRange=8:15
 3	Maria	maria	PROPN	NPR	_	2	nmod:poss	_	TokenRange=16:21
 4	libinienigipi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=22:35
@@ -1989,13 +1989,13 @@
 # text_por_orig = Os filhos da mulher estão comigo .
 # text_por = Os filhos da mulher estão comigo.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NiGidi	niGidi	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	StandardForm=niGidi|TokenRange=0:6
+1	NiGidi	niGidi	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	2	det	_	StandardForm=niGidi|TokenRange=0:6
 2	lionaGa	iona	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=7:14
 3	iwaalo	iwaalo	NOUN	N	Gender=Fem|Number=Sing	2	nmod:poss	_	TokenRange=15:21
-4	etidi	et	VERB	VB	Gender=Masc|Mood=Ind|VerbForm=Fin	0	root	_	TokenRange=22:27
+4	etidi	et	VERB	VB	Gender=Masc|Mood=Ind|NumClass=Lying|VerbForm=Fin	0	root	_	TokenRange=22:27
 5-6	meetaGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=28:35
 5	me	me	SCONJ	C	_	6	mark	_	_
 6	eetaGa	eetaGa	DET	DAPL	Person=1|PronType=Prs	4	obj	_	_
@@ -2008,8 +2008,8 @@
 # text_por_orig = A casa dela é perto do rio da cidade .
 # text_por = A casa dela é perto do rio da cidade.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	ipegitege	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
@@ -2024,8 +2024,8 @@
 # text_por_orig = A casa dele é perto do rio da cidade .
 # text_por = A casa dele é perto do rio da cidade.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	ipegitege	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
@@ -2040,8 +2040,8 @@
 # text_por_orig = A cidade da casa dela é perto do rio.
 # text_por = A cidade da casa dela é perto do rio.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	nigotaGa	nigotaGa	NOUN	N$	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=0:8
 2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	1	nmod:poss	_	TokenRange=9:17
@@ -2056,11 +2056,11 @@
 # text_por_orig = Menino está na canoa do Pedro.
 # text_por = Menino está na canoa do Pedro.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Nigaanigawaanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	2	nsubj	_	TokenRange=0:16
-2	etini	et	VERB	VB	Gender=Masc|Mood=Ind|VerbForm=Fin	0	root	_	TokenRange=17:22
+2	etini	et	VERB	VB	Gender=Masc|Mood=Ind|NumClass=Sitting|VerbForm=Fin	0	root	_	TokenRange=17:22
 3	liwatece	watece	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	2	obj	_	TokenRange=23:31
 4	Pedilo	pedilo	PROPN	NPR	_	3	nmod:poss	_	SpaceAfter=No|TokenRange=32:38
 5	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=38:39
@@ -2072,12 +2072,12 @@
 # text_por_orig = Aquele menino está na canoa da lagoinha.
 # text_por = Aquele menino está na canoa da lagoinha.
 # source_document_uid = ffef8450-e302-4882-8306-e5998d31f584
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	NiGijo	niGijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	StandardForm=niGijo|TokenRange=0:6
+1	NiGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	StandardForm=niGijo|TokenRange=0:6
 2	nigaanigawaanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	3	nsubj	_	TokenRange=7:23
-3	etini	et	VERB	VB	Gender=Masc|Mood=Ind|VerbForm=Fin	0	root	_	TokenRange=24:29
+3	etini	et	VERB	VB	Gender=Masc|Mood=Ind|NumClass=Sitting|VerbForm=Fin	0	root	_	TokenRange=24:29
 4	liwatece	watece	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	3	obj	_	TokenRange=30:38
 5	ideloGole	ideloGole	NOUN	N	_	4	nmod:poss	_	SpaceAfter=No|TokenRange=39:48
 6	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=48:49
@@ -2089,11 +2089,11 @@
 # text_por_orig = Minha casa é no rio
 # text_por = Minha casa é no rio.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	3	nsubj	_	TokenRange=0:7
-2	digoida	digoida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	TokenRange=8:15
+2	digoida	digoida	DET	D	Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	3	det	_	TokenRange=8:15
 3	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|TokenRange=16:22
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=22:23
 
@@ -2104,8 +2104,8 @@
 # text_por_orig = Minha casa é no rio
 # text_por = Minha casa é no rio.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=8:12
@@ -2119,8 +2119,8 @@
 # text_por_orig = Minha casa é no rio
 # text_por = Minha casa é no rio.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1	2	nsubj	_	TokenRange=0:7
 2	ideaGi	ideaGi	VERB	VB	_	0	root	_	TokenRange=8:14
@@ -2134,8 +2134,8 @@
 # text_por_orig = a mulher está bonita
 # text_por = a mulher está bonita.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iwaalo	iwaalo	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=0:6
 2	ja	jaG	AUX	T	Aspect=Perf	3	aux	_	TokenRange=7:9
@@ -2149,8 +2149,8 @@
 # text_por_orig = a mulher está feliz
 # text_por = a mulher está feliz.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iwaalo	iwaalo	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=0:6
 2	ja	jaG	AUX	T	Aspect=Perf	3	aux	_	TokenRange=7:9
@@ -2164,8 +2164,8 @@
 # text_por_orig = a palavra de seu irmão é bonita
 # text_por = a palavra de seu irmão é bonita.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	lotaGa	otaGa	NOUN	N$	Person[psor]=3	3	nsubj	_	TokenRange=0:6
 2	GanaaginaGa	aaginaGa	NOUN	N$	Person[psor]=2	1	nmod:poss	_	TokenRange=7:18
@@ -2179,8 +2179,8 @@
 # text_por_orig = a palavra do seu marido é bonita
 # text_por = a palavra do seu marido é bonita.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	lotaGa	otaGa	NOUN	N$	Person[psor]=3	3	nsubj	_	TokenRange=0:6
 2	Gadodawa	odawa	NOUN	N$	Gender=Fem,Masc|Number=Sing|Person[psor]=2	1	nmod:poss	_	TokenRange=7:15
@@ -2194,8 +2194,8 @@
 # text_por_orig = a pesada canoa está barata
 # text_por = a pesada canoa está barata.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	niwatece	watece	NOUN	N$	Gender=Fem|Number=Sing	2	nsubj	_	TokenRange=0:8
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	StandardForm=iwaaGadi|TokenRange=9:16
@@ -2210,13 +2210,13 @@
 # text_por_orig = a canoa pesada barata está na lagoa
 # text_por = a canoa pesada barata está na lagoa.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	niwatece	watece	NOUN	N	Gender=Fem|Number=Sing	4	nsubj	_	TokenRange=0:8
 2	liwaGatena	iwaaGadi	NOUN	N$	_	4	dep	_	TokenRange=9:19
 3	lodejedi	oojedi	NOUN	N$	_	2	nmod:poss	_	StandardForm=lojetedi|TokenRange=20:28
-4	etidi	et	VERB	VB	_	0	root	_	TokenRange=29:34
+4	etidi	et	VERB	VB	Gender=Masc|NumClass=Lying	0	root	_	TokenRange=29:34
 5	weiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No|TokenRange=35:41
 6	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=41:42
 
@@ -2227,8 +2227,8 @@
 # text_por_orig = a sua comida é muito bonita
 # text_por = a sua comida é muito bonita.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Gawenigi	wenigi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=2	4	nsubj	_	TokenRange=0:8
 2	eliodi	eliodi	DET	Q	PronType=Ind	4	det	_	TokenRange=9:15
@@ -2243,10 +2243,10 @@
 # text_por_orig = aquela comida dela é bonita
 # text_por = aquela comida dela é bonita.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGida	niGida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:6
+1	niGida	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	TokenRange=0:6
 2	liwenigi	liwenigi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=7:15
 3	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=16:27
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=27:28
@@ -2258,10 +2258,10 @@
 # text_por_orig = aquela comida é muito cara
 # text_por = aquela comida é muito cara.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGida	niGida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:6
+1	niGida	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	2	det	_	TokenRange=0:6
 2	niwenigi	wenigi	NOUN	N	Gender=Masc|Number=Sing	5	dislocated	_	TokenRange=7:15
 3	daGaxa	daGaxa	DET	Q	_	5	advmod	_	TokenRange=16:22
 4	me	me	SCONJ	C	_	5	mark	_	TokenRange=23:25
@@ -2276,10 +2276,10 @@
 # text_por_orig = aquele anzol do Pedro está na canoa
 # text_por = aquele anzol do Pedro está na canoa.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	naGajo	niGijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:6
+1	naGajo	niGijo	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	lomiigo	omiigo	NOUN	N$	Person[psor]=3	4	nsubj	_	TokenRange=7:14
 3	Pedro	pedro	PROPN	NPR	_	2	nmod:poss	_	TokenRange=15:20
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=21:25
@@ -2293,15 +2293,15 @@
 # text_por_orig = Aquele anzol do menino está na canoa.
 # text_por = Aquele anzol do menino está na canoa.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	naGajo	niGijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:6
+1	naGajo	niGijo	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	lomiigo	omiigo	NOUN	N$	Person[psor]=3	6	nsubj	_	TokenRange=7:14
 3	nigaanigawaanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	2	nmod:poss	_	TokenRange=15:31
 4-5	manitaGa	_	_	_	_	_	_	_	TokenRange=32:40
 4	me	me	SCONJ	C	_	6	mark	_	_
-5	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+5	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	6	det	_	_
 6	niwatece	watece	NOUN	N	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No|TokenRange=41:49
 7	.	.	PUNCT	PUNCT	_	6	punct	_	SpaceAfter=No|TokenRange=49:50
 
@@ -2312,17 +2312,17 @@
 # text_por_orig = O menino está na canoa que (tem) o anzol
 # text_por = O menino está na canoa que (tem) o anzol.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Nigaanigawaanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	2	nsubj	_	TokenRange=0:16
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=17:21
 3-4	madi	_	_	_	_	_	_	_	TokenRange=22:26
 3	me	me	SCONJ	C	_	2	dep	_	_
-4	adi	idi	DET	D	Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
+4	adi	idi	DET	D	Gender=Fem|Number=Sing|NumClass=Lying|PronType=Dem	5	det	_	_
 5	niwatece	watece	NOUN	N$	Gender=Fem|Number=Sing	2	dep	_	TokenRange=27:35
 6	ane	ane	PRON	WPRO	PronType=Rel	8	dep	_	TokenRange=36:39
-7	adi	idi	DET	D	Gender=Fem|Number=Sing|PronType=Dem	8	det	_	TokenRange=40:43
+7	adi	idi	DET	D	Gender=Fem|Number=Sing|NumClass=Lying|PronType=Dem	8	det	_	TokenRange=40:43
 8	nomiigo	omiigo	NOUN	N	_	5	acl:relcl	_	SpaceAfter=No|TokenRange=44:51
 9	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=51:52
 
@@ -2333,14 +2333,14 @@
 # text_por_orig = Aquele menino está na canoa do anzol.
 # text_por = Aquele menino está na canoa do anzol.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGijo	niGijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:6
+1	niGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	nigaanigawaanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	5	nsubj	_	TokenRange=7:23
 3-4	manitaGa	_	_	_	_	_	_	_	TokenRange=24:32
 3	me	me	SCONJ	C	_	5	dep	_	_
-4	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
+4	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	5	det	_	_
 5	lomigo	omiigo	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	0	root	_	StandardForm=lomiigo|TokenRange=33:39
 6	niwatece	watece	NOUN	N	Gender=Fem|Number=Sing	5	dep	_	SpaceAfter=No|TokenRange=40:48
 7	.	.	PUNCT	PUNCT	_	5	punct	_	SpaceAfter=No|TokenRange=48:49
@@ -2352,8 +2352,8 @@
 # text_por_orig = Estou na cidade
 # text_por = Estou na cidade.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Eeyo	eeyo	PRON	PRO	Gender[spkr]=Fem|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	TokenRange=0:4
 2	nigotaGa	nigotaGa	NOUN	N	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No|TokenRange=5:13
@@ -2366,13 +2366,13 @@
 # text_por_orig = Estou na cidade
 # text_por = Estou na cidade.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	Eyo	eeyo	PRON	PRO	Gender[spkr]=Fem|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	TokenRange=0:3
 2-3	manitaGa	_	_	_	_	_	_	_	TokenRange=4:12
 2	me	me	SCONJ	C	_	4	mark	_	_
-3	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|PronType=Dem	4	det	_	_
+3	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	4	det	_	_
 4	nigotaGa	nigotaGa	NOUN	N	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No|TokenRange=13:21
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=21:22
 
@@ -2383,16 +2383,16 @@
 # text_por_orig = aqueles filhos da mulher estão com eles
 # text_por = aqueles filhos da mulher estão com eles.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGijoa	niGijo	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	TokenRange=0:7
+1	niGijoa	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:7
 2	lionigipi	iona	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=8:17
 3	iwaalo	iwaalo	NOUN	N	Gender=Fem|Number=Sing	2	nmod:poss	_	TokenRange=18:24
 4	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=25:29
 5-6	minitaGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=30:38
 5	me	me	SCONJ	C	_	6	mark	_	_
-6	initaGa	ini	DET	DAPL	Gender=Masc|Number=Sing|PronType=Dem	4	obj	_	_
+6	initaGa	ini	DET	DAPL	Gender=Masc|Number=Sing|NumClass=Sitting|PronType=Dem	4	obj	_	_
 7	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=38:39
 
 # sent_id = van-data-20
@@ -2402,14 +2402,14 @@
 # text_por_orig = as formigas estão nela
 # text_por = as formigas estão nela.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	dibixodi	dibixodi	NOUN	N	_	2	nsubj	_	TokenRange=0:8
 2	idei	dei	VERB	VB	Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin	0	root	_	TokenRange=9:13
 3-4	manitaGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=14:22
 3	me	me	SCONJ	C	_	4	mark	_	_
-4	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|PronType=Dem	2	obj	_	_
+4	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	obj	_	_
 5	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=22:23
 
 # sent_id = van-data-21
@@ -2419,8 +2419,8 @@
 # text_por_orig = as mulheres estão bonitas
 # text_por = as mulheres estão bonitas.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	iwalepodi	iwaalo	NOUN	N	_	3	nsubj	_	StandardForm=iwaalepodi|TokenRange=0:9
 2	ja	jaG	AUX	T	Aspect=Perf	3	aux	_	TokenRange=10:12
@@ -2434,10 +2434,10 @@
 # text_por_orig = ela está feliz
 # text_por = ela está feliz.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	nsubj	_	TokenRange=0:3
+1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	nsubj	_	TokenRange=0:3
 2	ninitibeci	initibece	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=ninitibece|TokenRange=4:14
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=14:15
 
@@ -2448,10 +2448,10 @@
 # text_por_orig = ela está pesada / é pesada
 # text_por = ela está pesada / é pesada.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	nsubj	_	TokenRange=0:3
+1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	nsubj	_	TokenRange=0:3
 2	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=4:11
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=11:12
 
@@ -2462,10 +2462,10 @@
 # text_por_orig = ela é muito feliz
 # text_por = ela é muito feliz.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	3	nsubj	_	TokenRange=0:3
+1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	3	nsubj	_	TokenRange=0:3
 2	daGaxa	daGaxa	ADV	ADV	_	3	advmod	_	TokenRange=4:10
 3	ninitibeci	initibece	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=ninitibece|TokenRange=11:21
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=21:22
@@ -2477,10 +2477,10 @@
 # text_por_orig = ela é muito feliz
 # text_por = ela é muito feliz.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	3	nsubj	_	TokenRange=0:3
+1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	3	nsubj	_	TokenRange=0:3
 2	eliodi	eliodi	DET	Q	PronType=Ind	3	det	_	TokenRange=4:10
 3	linikeGegi	ni	NOUN	N$	Gender=Masc|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=11:21
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=21:22
@@ -2492,10 +2492,10 @@
 # text_por_orig = ela é / está quente
 # text_por = ela é / está quente.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	nsubj	_	TokenRange=0:3
+1	ajo	ijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	2	nsubj	_	TokenRange=0:3
 2	lapicaGa	apica	NOUN	N$	Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=4:12
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=12:13
 
@@ -2506,10 +2506,10 @@
 # text_por_orig = ele está / é bonito
 # text_por = ele está / é bonito.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	nsubj	_	TokenRange=0:3
+1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	nsubj	_	TokenRange=0:3
 2	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=4:15
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=15:16
 
@@ -2520,10 +2520,10 @@
 # text_por_orig = ele é / está quente
 # text_por = ele é / está quente.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	nsubj	_	TokenRange=0:3
+1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	nsubj	_	TokenRange=0:3
 2	lapicaGigi	apico	NOUN	N$	Gender=Masc|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=4:14
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=14:15
 
@@ -2534,10 +2534,10 @@
 # text_por_orig = eles são felizes
 # text_por = eles são felizes.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGijo	niGijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	nsubj	_	TokenRange=0:6
+1	niGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	nsubj	_	TokenRange=0:6
 2	ninitibigiwaji	ni	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|TokenRange=7:21
 3	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=21:22
 
@@ -2548,17 +2548,17 @@
 # text_por_orig = esta faca da esposa dele não está na casa
 # text_por = esta faca da esposa dele não está na casa.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGijo	niGijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:6
+1	niGijo	niGijo	DET	D	Deixis=Prox|Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:6
 2	lodaajo	odajo	NOUN	N$	Person[psor]=3	8	nsubj	_	TokenRange=7:14
-3	ajo	ijo	DET	D	Gender=Fem|Number=Sing|PronType=Dem	4	det	_	TokenRange=15:18
+3	ajo	ijo	DET	D	Gender=Fem|Number=Sing|NumClass=Going|PronType=Dem	4	det	_	TokenRange=15:18
 4	lodowa	odawa	NOUN	N$	Gender=Fem,Masc|Number=Sing|Person[psor]=3	2	nmod:poss	_	StandardForm=lodawa|TokenRange=19:25
 5-6	aGica	_	_	_	_	_	_	_	TokenRange=26:31
 5	aG	aG	PART	NEG	Polarity=Neg	8	advmod	_	_
-6	ica	ica	DET	Q	Gender=Masc|Number=Sing|PronType=Dem	8	det	_	_
-7	digoida	digoida	DET	D	Gender=Masc|Number=Sing|PronType=Dem	8	det	_	TokenRange=32:39
+6	ica	ica	DET	Q	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	8	det	_	_
+7	digoida	digoida	DET	D	Gender=Masc|Number=Sing|NumClass=Standing|PronType=Dem	8	det	_	TokenRange=32:39
 8	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=40:48
 9	.	.	PUNCT	PUNCT	_	8	punct	_	SpaceAfter=No|TokenRange=48:49
 
@@ -2569,10 +2569,10 @@
 # text_por_orig = esta fotografia da criança é bonita
 # text_por = esta fotografia da criança é bonita.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	2	det	_	TokenRange=0:3
 2	liwigo	wigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	4	nsubj	_	TokenRange=4:10
 3	niganigawanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	2	nmod:poss	_	StandardForm=nigaanigawaanigi|TokenRange=11:25
 4	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=26:37
@@ -2585,10 +2585,10 @@
 # text_por_orig = esta pedra está muito pesada
 # text_por = esta pedra está muito pesada.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	naGani	niGini	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:6
+1	naGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=7:13
 3	liwaGatena	iwaaGa	NOUN	N$	Degree=Dim|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=14:24
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=24:25
@@ -2600,10 +2600,10 @@
 # text_por_orig = esta pedra está pesada
 # text_por = esta pedra está pesada.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	naGani	niGini	DET	D	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:6
+1	naGani	niGini	DET	D	Deixis=Prox|Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:6
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=7:13
 3	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=14:21
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=21:22
@@ -2615,10 +2615,10 @@
 # text_por_orig = estas pedras estão pesadas
 # text_por = estas pedras estão pesadas.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGidiwa	niGidi	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	TokenRange=0:8
+1	niGidiwa	niGidi	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	2	det	_	TokenRange=0:8
 2	wetiadi	wetiGa	NOUN	N	Gender=Fem|Number=Plur	3	nsubj	_	TokenRange=9:16
 3	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=17:24
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=24:25
@@ -2630,10 +2630,10 @@
 # text_por_orig = esta pedra está muito pesada
 # text_por = esta pedra está muito pesada.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ani	ni	DET	D	Gender=Fem|PronType=Dem	2	det	_	TokenRange=0:3
+1	ani	ni	DET	D	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:3
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	5	nsubj	_	TokenRange=4:10
 3	eliodi	eliodi	DET	Q	PronType=Ind	5	advmod	_	TokenRange=11:17
 4	me	me	SCONJ	C	_	5	mark	_	TokenRange=18:20
@@ -2647,10 +2647,10 @@
 # text_por_orig = esta pedra é pesada
 # text_por = esta pedra é pesada.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ani	ni	DET	D	Gender=Fem|PronType=Dem	2	det	_	TokenRange=0:3
+1	ani	ni	DET	D	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:3
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=4:10
 3	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=11:18
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=18:19
@@ -2662,10 +2662,10 @@
 # text_por_orig = esta pedra que é pesada caiu no meu pé
 # text_por = esta pedra que é pesada caiu no meu pé.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ani	ni	DET	D	Gender=Fem|PronType=Dem	2	det	_	TokenRange=0:3
+1	ani	ni	DET	D	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:3
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	5	nsubj	_	TokenRange=4:10
 3	me	me	SCONJ	C	_	4	mark	_	TokenRange=11:13
 4	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	2	acl:relcl	_	StandardForm=iwaaGadi|TokenRange=14:21
@@ -2680,10 +2680,10 @@
 # text_por_orig = esta pedra , que é pesada , caiu no meu pé
 # text_por = esta pedra , que é pesada , caiu no meu pé.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ani	ni	DET	D	Gender=Fem|PronType=Dem	2	det	_	TokenRange=0:3
+1	ani	ni	DET	D	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	2	det	_	TokenRange=0:3
 2	wetiGa	wetiGa	NOUN	N	Gender=Fem|Number=Sing	5	nsubj	_	TokenRange=4:10
 3	ane	ane	PRON	WPRO	PronType=Rel	4	nsubj	_	TokenRange=11:14
 4	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	2	acl:relcl	_	StandardForm=iwaaGadi|TokenRange=15:22
@@ -2698,10 +2698,10 @@
 # text_por_orig = estas pedras estão pesadas
 # text_por = estas pedras estão pesadas.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	idiwa	idi	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	TokenRange=0:5
+1	idiwa	idi	DET	D	Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	2	det	_	TokenRange=0:5
 2	wetiadi	wetiGa	NOUN	N	Gender=Fem|Number=Plur	3	nsubj	_	TokenRange=6:13
 3	iwaGadi	waaGadi	VERB	VB	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No|StandardForm=iwaaGadi|TokenRange=14:21
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=21:22
@@ -2713,10 +2713,10 @@
 # text_por_orig = este leite está quente
 # text_por = este leite está quente.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	niGidowa	niGida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
+1	niGidowa	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Standing|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
 2	waca	waca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=9:13
 3	lotiidi	otiidi	NOUN	N$	Person[psor]=3	4	nsubj	_	TokenRange=14:21
 4	dapicoGo	apicoGo	VERB	VB	Mood=Ind|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=22:30
@@ -2729,10 +2729,10 @@
 # text_por_orig = este leite está quente
 # text_por = este leite está quente.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	idowa	ida	DET	D	Number=Plur	3	det	_	StandardForm=idoa|TokenRange=0:5
+1	idowa	ida	DET	D	Gender=Masc|Number=Plur|NumClass=Standing|PronType=Dem	3	det	_	StandardForm=idoa|TokenRange=0:5
 2	waca	waca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	TokenRange=6:10
 3	lotiidi	otiidi	NOUN	N$	Person[psor]=3	4	nsubj	_	TokenRange=11:18
 4	dapicoGo	apicoGo	VERB	VB	_	0	root	_	SpaceAfter=No|TokenRange=19:27
@@ -2745,10 +2745,10 @@
 # text_por_orig = estes ovos da fotografia dela estão bonitos
 # text_por = estes ovos da fotografia dela estão bonitos.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ijoa	ijo	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	TokenRange=0:4
+1	ijoa	ijo	DET	D	Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:4
 2	nigetedi	getegi	NOUN	N	Number=Plur	3	nsubj	_	TokenRange=5:13
 3	liwigo	wigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	0	root	_	TokenRange=14:20
 4	libinienaGa	binie	NOUN	N$	Degree=Dim|Number=Plur|Person[psor]=3	3	dep	_	SpaceAfter=No|TokenRange=21:32
@@ -2761,13 +2761,13 @@
 # text_por_orig = estes ovos da fotografia dela estão bonitos
 # text_por = estes ovos da fotografia dela estão bonitos.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	TokenRange=0:3
+1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	3	det	_	TokenRange=0:3
 2	niwigo	wigo	NOUN	N	_	3	nmod:poss	_	TokenRange=4:10
 3	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	5	nsubj	_	TokenRange=11:22
-4	ijowa	ijo	DET	D	PronType=Dem	5	det	_	TokenRange=23:28
+4	ijowa	ijo	DET	D	Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	5	det	_	TokenRange=23:28
 5	nigetedi	getegi	NOUN	N$	Number=Plur	0	root	_	SpaceAfter=No|TokenRange=29:37
 6	.	.	PUNCT	PUNCT	_	5	punct	_	SpaceAfter=No|TokenRange=37:38
 
@@ -2778,10 +2778,10 @@
 # text_por_orig = estes ovos da fotografia estão bonitos
 # text_por = estes ovos da fotografia estão bonitos.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ijoa	ijo	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	TokenRange=0:4
+1	ijoa	ijo	DET	D	Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:4
 2	nigetedi	getegi	NOUN	N	Number=Plur	4	nsubj	_	TokenRange=5:13
 3	niwigo	wigo	NOUN	N	_	4	dep	_	TokenRange=14:20
 4	libinienigipi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=21:34
@@ -2794,14 +2794,14 @@
 # text_por_orig = Os ovos da fotografia são bonitos. (Os ovos de galinha que estão na fotografia são bonitos.)
 # text_por = Os ovos da fotografia são bonitos. (Os ovos de galinha que estão na fotografia são bonitos.).
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	okokodi	okokodi	NOUN	N	_	0	root	_	TokenRange=0:7
 2	ligetedi	getegi	NOUN	N$	Number=Plur|Person[psor]=3	1	dep	_	TokenRange=8:16
 3-4	midi	_	_	_	_	_	_	_	TokenRange=17:21
 3	me	me	SCONJ	C	_	1	dep	_	_
-4	idi	idi	DET	D	Gender=Masc|PronType=Dem	5	det	_	_
+4	idi	idi	DET	D	Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	5	det	_	_
 5	niwigo	wigo	NOUN	N	_	1	dep	_	TokenRange=22:28
 6	libinienaGa	binie	NOUN	N$	Degree=Dim|Number=Plur|Person[psor]=3	1	dep	_	SpaceAfter=No|TokenRange=29:40
 7	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=40:41
@@ -2813,8 +2813,8 @@
 # text_por_orig = A fotografia dos ovos (da galinha) é bonita.
 # text_por = A fotografia dos ovos (da galinha) é bonita.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	liwigo	wigo	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=0:6
 2	okokodi	okokodi	NOUN	N	_	3	dep	_	TokenRange=7:14
@@ -2829,10 +2829,10 @@
 # text_por_orig = estes peixes vermelhos estão baratos
 # text_por = estes peixes vermelhos estão baratos.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	idiwa	idi	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	TokenRange=0:5
+1	idiwa	idi	DET	D	Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	3	det	_	TokenRange=0:5
 2	noGojedi	noGojegi	NOUN	N	Gender=Masc|Number=Plur	3	nmod:poss	_	TokenRange=6:14
 3	lixagotaGaGa	ixagodi	NOUN	N$	Number=Plur	5	dislocated	_	TokenRange=15:27
 4-5	adakake	_	_	_	_	_	_	_	TokenRange=28:35
@@ -2848,11 +2848,11 @@
 # text_por_orig = eu estou aqui
 # text_por = eu estou aqui.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	etee	et	VERB	VB	Gender=Masc|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin	0	root	_	TokenRange=0:4
-2	ina	ina	DET	D	Gender=Masc|Number=Sing|PronType=Dem	1	obj	_	SpaceAfter=No|TokenRange=5:8
+2	ina	ina	DET	D	Gender=Masc|Number=Sing|NumClass=Coming|PronType=Dem	1	obj	_	SpaceAfter=No|TokenRange=5:8
 3	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=8:9
 
 # sent_id = van-data-49
@@ -2862,11 +2862,11 @@
 # text_por_orig = eu estou aqui
 # text_por = eu estou aqui.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	eteyo	et	VERB	VB	Mood=Ind|Person=1|PronType=Prs|VerbForm=Fin	0	root	_	TokenRange=0:5
-2	ina	ina	DET	D	Gender=Masc|Number=Sing|PronType=Dem	1	obj	_	SpaceAfter=No|TokenRange=6:9
+1	eteyo	et	VERB	VB	Mood=Ind|Number=Sing|Person=1|PronType=Prs|VerbForm=Fin	0	root	_	TokenRange=0:5
+2	ina	ina	DET	D	Gender=Masc|Number=Sing|NumClass=Coming|PronType=Dem	1	obj	_	SpaceAfter=No|TokenRange=6:9
 3	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=9:10
 
 # sent_id = van-data-50
@@ -2876,13 +2876,13 @@
 # text_por_orig = eu estou com ela
 # text_por = eu estou com ela.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	etee	et	VERB	VB	Gender=Masc|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin	0	root	_	TokenRange=0:4
 2-3	manitaGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=5:13
 2	me	me	SCONJ	C	_	3	mark	_	_
-3	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|PronType=Dem	1	obj	_	_
+3	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	1	obj	_	_
 4	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=13:14
 
 # sent_id = van-data-51
@@ -2892,13 +2892,13 @@
 # text_por_orig = eu estou com ele
 # text_por = eu estou com ele.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	etee	et	VERB	VB	Gender=Masc|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin	0	root	_	TokenRange=0:4
 2-3	minitaGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=5:13
 2	me	me	SCONJ	C	_	3	mark	_	_
-3	initaGa	ini	DET	DAPL	Gender=Masc|Number=Sing|PronType=Dem	1	obj	_	_
+3	initaGa	ini	DET	DAPL	Gender=Masc|Number=Sing|NumClass=Sitting|PronType=Dem	1	obj	_	_
 4	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=13:14
 
 # sent_id = van-data-52
@@ -2908,13 +2908,13 @@
 # text_por_orig = eu não estou feliz
 # text_por = eu não estou feliz.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	TokenRange=0:2
 2-3	aGica	_	_	_	_	_	_	_	TokenRange=3:8
 2	aG	aG	PART	NEG	Polarity=Neg	4	advmod	_	_
-3	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	_
+3	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	4	det	_	_
 4	inikeGegi	nike	NOUN	N$	Gender=Masc|Person[psor]=1	0	root	_	SpaceAfter=No|TokenRange=9:18
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=18:19
 
@@ -2925,13 +2925,13 @@
 # text_por_orig = eu não estou feliz
 # text_por = eu não estou feliz.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	TokenRange=0:2
 2-3	aGidininitibeci	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=3:18
 2	aG	aG	PART	NEG	Polarity=Neg	3	advmod	_	_
-3	dininitibeci	nini	VERB	VB	Mood=Ind|Number=Sing|Person=1|VerbForm=Fin|Voice=Inv	0	root	_	_
+3	dininitibeci	nini	VERB	VB	Gender=Masc|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin|Voice=Inv	0	root	_	_
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=18:19
 
 # sent_id = van-data-54
@@ -2941,8 +2941,8 @@
 # text_por_orig = eu não estou muito feliz
 # text_por = eu não estou muito feliz.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1-2	aGee	_	_	_	_	_	_	_	TokenRange=0:4
 1	aG	aG	PART	NEG	Polarity=Neg	4	advmod	_	_
@@ -2958,8 +2958,8 @@
 # text_por_orig = eu não estou muito feliz
 # text_por = eu não estou muito feliz.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	TokenRange=0:2
 2	eliodi	eliodi	DET	Q	PronType=Ind	5	advmod	_	TokenRange=3:9
@@ -2976,12 +2976,12 @@
 # text_por_orig = eu não estou perto dela
 # text_por = eu não estou perto dela.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1-2	aGica	_	_	_	_	_	_	_	TokenRange=0:5
 1	aG	aG	PART	NEG	Polarity=Neg	4	advmod	_	_
-2	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	_
+2	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	4	det	_	_
 3	daGa	daga	SCONJ	C	_	4	mark	_	TokenRange=6:10
 4	jipegitege	pegi	VERB	VBAPL	Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=11:21
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=21:22
@@ -2993,12 +2993,12 @@
 # text_por_orig = eu não estou perto dele
 # text_por = eu não estou perto dele.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1-2	aGica	_	_	_	_	_	_	_	TokenRange=0:5
 1	aG	aG	PART	NEG	Polarity=Neg	4	advmod	_	_
-2	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	_
+2	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	4	det	_	_
 3	daGa	daga	SCONJ	C	_	4	mark	_	TokenRange=6:10
 4	jipegitegi	jipegitegi	VERB	VBAPL	Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=11:21
 5	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=21:22
@@ -3010,8 +3010,8 @@
 # text_por_orig = eu sou pesado
 # text_por = eu sou pesado.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	TokenRange=0:2
 2	idiwaaGadi	waaGadi	VERB	VB	Mood=Ind|Person=1|VerbForm=Fin	0	root	_	SpaceAfter=No|TokenRange=3:13
@@ -3024,8 +3024,8 @@
 # text_por_orig = estou perto dela
 # text_por = estou perto dela.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	TokenRange=0:2
 2	jigipegitege	pegi	VERB	VB	Gender[obj]=Fem|Mood=Ind|Person[erg]=1|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=3:15
@@ -3038,8 +3038,8 @@
 # text_por_orig = estou perto dele
 # text_por = estou perto dele.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	ee	ee	PRON	PRO	Gender[spkr]=Masc|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	TokenRange=0:2
 2	jigipegitegi	pegi	VERB	VB	Gender[obj]=Masc|Mood=Ind|Person[erg]=1|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=3:15
@@ -3052,8 +3052,8 @@
 # text_por_orig = não sou muito feliz (não é verdade que eu sou feliz)
 # text_por = não sou muito feliz (não é verdade que eu sou feliz).
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1-3	aGeewi	_	_	_	_	_	_	_	TokenRange=0:6
 1	aG	aG	PART	NEG	Polarity=Neg	6	advmod	_	_
@@ -3061,7 +3061,7 @@
 3	ewi	ewi	ADJ	ADJ	PronType=Prs	6	dep	_	_
 4-5	mica	_	_	_	_	_	_	_	TokenRange=7:11
 4	me	me	SCONJ	C	_	6	mark	_	_
-5	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	_
+5	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	6	det	_	_
 6	iniKGigi	gi	NOUN	N$	_	0	root	_	SpaceAfter=No|TokenRange=12:20
 7	.	.	PUNCT	PUNCT	_	6	punct	_	SpaceAfter=No|TokenRange=20:21
 
@@ -3072,15 +3072,15 @@
 # text_por_orig = não sou muito feliz
 # text_por = não sou muito feliz.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1-2	aGeyo	_	_	_	_	_	_	_	TokenRange=0:5
 1	aG	aG	PART	NEG	Polarity=Neg	5	advmod	_	_
 2	eyo	eeyo	PRON	PRO	Gender[spkr]=Fem|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	_
 3-4	mica	_	_	_	_	_	_	_	TokenRange=6:10
 3	me	me	SCONJ	C	_	5	mark	_	_
-4	ica	ica	DET	D	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+4	ica	ica	DET	D	Gender=Masc|Number=Sing|NumClass=Absent|PronType=Dem	5	det	_	_
 5	inikGigi	gi	NOUN	N$	_	0	root	_	SpaceAfter=No|TokenRange=11:19
 6	.	.	PUNCT	PUNCT	_	5	punct	_	SpaceAfter=No|TokenRange=19:20
 
@@ -3091,8 +3091,8 @@
 # text_por_orig = nós estamos perto de você
 # text_por = nós estamos perto de você.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	JipecaGataGagi	pegi	VERB	VBAPL	Mood=Ind|Number=Plur|Person[erg]=1|Person[obj]=2|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=0:14
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=14:15
@@ -3104,15 +3104,15 @@
 # text_por_orig = nós não estamos na comunidade
 # text_por = nós não estamos na comunidade.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1-2	aGidedonaGa	_	_	_	_	_	_	_	TokenRange=0:11
 1	aG	aG	PART	NEG	Polarity=Neg	2	advmod	_	_
 2	idedonaGa	idedonaGa	VERB	VB	Mood=Ind|Number=Plur|Person=1|VerbForm=Fin|Voice=Inv	0	root	_	_
 3-4	midi	_	_	_	_	_	_	_	TokenRange=12:16
 3	me	me	SCONJ	C	_	5	mark	_	_
-4	idi	idi	DET	D	PronType=Dem	5	det	_	_
+4	idi	idi	DET	D	Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	5	det	_	_
 5	Godoigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	2	obj	_	SpaceAfter=No|TokenRange=17:24
 6	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=24:25
 
@@ -3123,8 +3123,8 @@
 # text_por_orig = estamos perto de vocês
 # text_por = estamos perto de vocês.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	jipacaGataGagitiwaji	pegi	VERB	VBAPL	Mood=Ind|Number[erg]=Plur|Number[obj]=Plur|Person[erg]=1|Person[obj]=2|VerbForm=Fin|Voice=Appl	0	root	_	SpaceAfter=No|TokenRange=0:20
 2	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=20:21
@@ -3136,15 +3136,15 @@
 # text_por_orig = não estamos na comunidade
 # text_por = não estamos na comunidade.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1-2	aGidejonaGa	_	_	_	_	_	_	_	TokenRange=0:11
 1	aG	aG	PART	NEG	Polarity=Neg	2	advmod	_	_
 2	idejonaGa	dei	VERB	VB	Mood=Ind|Number[erg]=Plur|Person[erg]=1|VerbForm=Fin|Voice=Inv	0	root	_	_
 3-4	midi	_	_	_	_	_	_	_	TokenRange=12:16
 3	me	me	SCONJ	C	_	5	mark	_	_
-4	idi	idi	DET	D	PronType=Dem	5	det	_	_
+4	idi	idi	DET	D	Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	5	det	_	_
 5	Godoigi	oiigi	NOUN	N$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	2	obj	_	SpaceAfter=No|TokenRange=17:24
 6	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=24:25
 
@@ -3155,10 +3155,10 @@
 # text_por_orig = o avô da Maria está no rio
 # text_por = o avô da Maria está no rio.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:3
+1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:3
 2	lemé	emé	NOUN	N$	_	4	nsubj	_	TokenRange=4:8
 3	Maria	maria	PROPN	NPR	_	2	nmod:poss	_	TokenRange=9:14
 4	ipegitegi	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=15:24
@@ -3172,8 +3172,8 @@
 # text_por_orig = o beiju está quente
 # text_por = o beiju está quente.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	biju	biju	NOUN	N	_	2	nsubj	_	TokenRange=0:4
 2	dapico	apico	VERB	VB	Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=5:11
@@ -3186,8 +3186,8 @@
 # text_por_orig = o galho da árvore é vermelho
 # text_por = o galho da árvore é vermelho.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	libiwe	ibiwe	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	3	nsubj	_	TokenRange=0:6
 2	niale	niale	NOUN	N	_	1	nmod:poss	_	TokenRange=7:12
@@ -3201,10 +3201,10 @@
 # text_por_orig = os beijus estão quentes
 # text_por = os beijus estão quentes.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	idiwa	idi	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	TokenRange=0:5
+1	idiwa	idi	DET	D	Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	2	det	_	TokenRange=0:5
 2	bejoli	biju	NOUN	N	Number=Plur	3	nsubj	_	TokenRange=6:12
 3	dapico	apico	VERB	VB	Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=13:19
 4	.	.	PUNCT	PUNCT	_	3	punct	_	SpaceAfter=No|TokenRange=19:20
@@ -3216,10 +3216,10 @@
 # text_por_orig = os filhos da Maria são bonitos
 # text_por = os filhos da Maria são bonitos.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	idiwa	idi	DET	Q	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	TokenRange=0:5
+1	idiwa	idi	DET	Q	Gender=Masc|Number=Plur|NumClass=Lying|PronType=Dem	2	det	_	TokenRange=0:5
 2	leonigipi	iona	NOUN	N$	Gender=Fem,Masc|Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=6:15
 3	Maria	maria	PROPN	NPR	_	2	nmod:poss	_	TokenRange=16:21
 4	libinienigipi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Plur|Person[psor]=3	0	root	_	SpaceAfter=No|TokenRange=22:35
@@ -3232,13 +3232,13 @@
 # text_por_orig = os filhos da mulher estão com ele
 # text_por = os filhos da mulher estão com ele.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
-1	ijowa	ijo	DET	D	PronType=Dem	2	det	_	TokenRange=0:5
+1	ijowa	ijo	DET	D	Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:5
 2	leonigipi	iona	NOUN	N$	Gender=Fem,Masc|Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=6:15
 3	iwaalo	iwaalo	NOUN	N	Gender=Fem|Number=Sing	2	nmod:poss	_	TokenRange=16:22
-4	idi	idi	DET	D	Gender=Masc|PronType=Dem	0	root	_	TokenRange=23:26
+4	idi	idi	DET	D	Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	0	root	_	TokenRange=23:26
 5	metaGa	taGa	X	CAPL	Person[obj]=3|Voice=Appl	4	mark	_	SpaceAfter=No|TokenRange=27:33
 6	.	.	PUNCT	PUNCT	_	4	punct	_	SpaceAfter=No|TokenRange=33:34
 
@@ -3249,8 +3249,8 @@
 # text_por_orig = a casa dela é perto da cidade do rio
 # text_por = a casa dela é perto da cidade do rio.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	ligeladi	Geladi	NOUN	N$	Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	ipegitege	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
@@ -3265,8 +3265,8 @@
 # text_por_orig = a casa dele é perto do rio da cidade
 # text_por = a casa dele é perto do rio da cidade.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	ligeladi	Geladi	NOUN	N$	Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	ipegitegi	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
@@ -3281,8 +3281,8 @@
 # text_por_orig = a cidade da casa dela é perto do rio
 # text_por = a cidade da casa dela é perto do rio.
 # source_document_uid = 9d0f60a9-8c32-44c0-ac68-0b5d5b993db8
-# project_git_commit = 8c394d56aefd7f1815fad69e47a75db72274f95a
-# generation_timestamp = 2026-10-22 20:38
+# project_git_commit = 2d88777ce735a317147498195706a814d526a160
+# generation_timestamp = 2026-12-21 16:03
 # ud_review_status = TODO
 1	nigotaGa	nigotaGa	NOUN	N$	Gender=Fem|Number=Sing	3	nsubj	_	TokenRange=0:8
 2	liGeladi	Geladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	1	nmod:poss	_	TokenRange=9:17
