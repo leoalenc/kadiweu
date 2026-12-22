@@ -477,7 +477,7 @@
 # text_orig = ijotawece etidi akiidi .
 # text_por_orig = Eles (todos) estão (deitados) no rio.
 # text_por = Eles (todos) estão (deitados) no rio.
-1	ijotawece	ijo	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	nsubj	_	TokenRange=0:9
+1	ijotawece	ijo	DET	D	Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	2	nsubj	_	TokenRange=0:9
 2	etidi	et	VERB	VB	Gender=Masc|Mood=Ind|Number=Sing|NumClass=Lying|Person=3|VerbForm=Fin	0	root	_	TokenRange=10:15
 3	akiidi	akiidi	NOUN	N	Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No|TokenRange=16:22
 4	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=22:23
@@ -1184,7 +1184,7 @@
 3	nigaanigawaanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	2	nmod:poss	_	TokenRange=15:31
 4-5	manitaGa	_	_	_	_	_	_	_	TokenRange=32:40
 4	me	me	SCONJ	C	_	6	mark	_	_
-5	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+5	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	6	det	_	_
 6	niwatece	watece	NOUN	N	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No|TokenRange=41:49
 7	.	.	PUNCT	PUNCT	_	6	punct	_	SpaceAfter=No|TokenRange=49:50
 
@@ -1198,7 +1198,7 @@
 2	nigaanigawaanigi	nigaanigi	NOUN	N	Degree=Dim|Gender=Masc|Number=Sing	6	nsubj	_	TokenRange=7:23
 3-4	manitaGa	_	_	_	_	_	_	_	TokenRange=24:32
 3	me	me	SCONJ	C	_	6	mark	_	_
-4	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+4	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	6	det	_	_
 5	lomigo	lomigo	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	6	nmod:poss	_	TokenRange=33:39
 6	niwatece	watece	NOUN	N	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No|TokenRange=40:48
 7	.	.	PUNCT	PUNCT	_	6	punct	_	SpaceAfter=No|TokenRange=48:49
@@ -1341,7 +1341,7 @@
 # text_orig = niGidowa waca lotiidi dapicoGo
 # text_por_orig = este leite está quente
 # text_por = este leite está quente.
-1	niGidowa	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
+1	niGidowa	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Standing|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
 2	waca	waaca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	StandardForm=waaca|TokenRange=9:13
 3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=14:21
 4	dapicoGo	apicoGo	VERB	VB	Mood=Ind|Number=Sing|Person=3|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=22:30
@@ -1353,7 +1353,7 @@
 # text_orig = idowa waca lotiidi dapicoGo
 # text_por_orig = este leite está quente
 # text_por = este leite está quente.
-1	idowa	ida	DET	D	Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=idoa|TokenRange=0:5
+1	idowa	ida	DET	D	Gender=Masc|Number=Plur|NumClass=Standing|PronType=Dem	3	det	_	StandardForm=idoa|TokenRange=0:5
 2	waca	waaca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	StandardForm=waaca|TokenRange=6:10
 3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=11:18
 4	dapicoGo	apicoGo	VERB	VB	Mood=Ind|Number=Sing|Person=3|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=19:27
@@ -1405,7 +1405,7 @@
 1	etee	et	VERB	VB	Gender[spkr]=Masc|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin	0	root	_	TokenRange=0:4
 2-3	manitaGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=5:13
 2	me	me	SCONJ	C	_	3	mark	_	_
-3	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|PronType=Dem	1	obj	_	Case=Com
+3	anitaGa	ini	DET	DAPL	Gender=Fem|Number=Sing|NumClass=Sitting|PronType=Dem	1	obj	_	Case=Com
 4	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=13:14
 
 # sent_id = van-data-51
@@ -1417,7 +1417,7 @@
 1	etee	et	VERB	VB	Gender[spkr]=Masc|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin	0	root	_	TokenRange=0:4
 2-3	minitaGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=5:13
 2	me	me	SCONJ	C	_	3	mark	_	_
-3	initaGa	ini	DET	DAPL	Gender=Masc|Number=Sing|PronType=Dem	1	obj	_	Case=Com
+3	initaGa	ini	DET	DAPL	Gender=Masc|Number=Sing|NumClass=Sitting|PronType=Dem	1	obj	_	Case=Com
 4	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=13:14
 
 # sent_id = ped-gramm-55
@@ -1430,7 +1430,7 @@
 # project_git_commit = bb116f1cd6838c21ee591dcb404dcd52d9026382
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
-1	niGidowa	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
+1	niGidowa	niGida	DET	D	Deixis=Prox|Gender=Masc|Number=Plur|NumClass=Standing|PronType=Dem	3	det	_	StandardForm=niGidoa|TokenRange=0:8
 2	waca	waaca	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	StandardForm=waaca|TokenRange=9:13
 3	lotiidi	otiidi	NOUN	N$	Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=14:21
 4	dapikoGo	apiko	VERB	VB	Mood=Ind|Number=Plur|VerbForm=Fin|Voice=Inv	0	root	_	SpaceAfter=No|TokenRange=22:30
@@ -1598,7 +1598,7 @@
 1	etee	et	VERB	VB	Gender[spkr]=Masc|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin	0	root	_	TokenRange=0:4
 2-3	minitaGa	_	_	_	_	_	_	_	SpaceAfter=No|TokenRange=5:13
 2	me	me	SCONJ	C	_	3	mark	_	_
-3	initaGa	ini	DET	DAPL	Gender=Masc|Number=Sing|PronType=Dem	1	obj	_	_
+3	initaGa	ini	DET	DAPL	Gender=Masc|Number=Sing|NumClass=Sitting|PronType=Dem	1	obj	_	_
 4	.	.	PUNCT	PUNCT	_	1	punct	_	SpaceAfter=No|TokenRange=13:14
 
 # sent_id = ped-gramm-52
@@ -2322,7 +2322,7 @@
 1	ijo	ijo	DET	D	Gender=Masc|Number=Sing|NumClass=Going|PronType=Dem	3	det	_	TokenRange=0:3
 2	niwigo	iwigo	NOUN	N	Gender=Masc|Number=Sing	3	nmod:poss	_	TokenRange=4:10
 3	libinienigi	binie	NOUN	N$	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	5	nsubj	_	TokenRange=11:22
-4	ijowa	ijo	DET	D	Gender=Masc|Number=Plur|PronType=Dem	5	det	_	TokenRange=23:28
+4	ijowa	ijo	DET	D	Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	5	det	_	TokenRange=23:28
 5	nigetedi	getegi	NOUN	N$	Gender=Masc|Number=Plur	0	root	_	SpaceAfter=No|TokenRange=29:37
 6	.	.	PUNCT	PUNCT	_	5	punct	_	SpaceAfter=No|TokenRange=37:38
 
@@ -2673,7 +2673,7 @@
 # project_git_commit = e3dd2730d767a027ae702dd06c52097642972b69
 # generation_timestamp = 2026-09-03 12:38
 # ud_review_status = DONE
-1	ijowa	ijo	DET	D	Gender=Masc|Number=Plur|PronType=Dem	2	det	_	TokenRange=0:5
+1	ijowa	ijo	DET	D	Gender=Masc|Number=Plur|NumClass=Going|PronType=Dem	2	det	_	TokenRange=0:5
 2	leonigipi	iona	NOUN	N$	Gender=Fem,Masc|Number=Plur|Person[psor]=3	4	nsubj	_	TokenRange=6:15
 3	iwaalo	iwaalo	NOUN	N	Gender=Fem|Number=Sing	2	nmod:poss	_	TokenRange=16:22
 4	idi	idi	DET	D	Gender=Masc|Number=Sing|NumClass=Lying|PronType=Dem	0	root	_	TokenRange=23:26
