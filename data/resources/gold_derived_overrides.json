@@ -1,38 +1,45 @@
 {
   "form_feat_overrides": {
     "aG": "Polarity=Neg",
-    "adi": "Gender=Fem|Number=Sing",
-    "ajo": "Gender=Fem|Number=Sing",
+    "adi": "Gender=Fem|NumClass=Lying|Number=Sing",
+    "ajo": "Gender=Fem|NumClass=Going|Number=Sing",
+    "akiidi": "Gender=Masc|Number=Sing",
     "ane": "_",
-    "anitaGa": "Gender=Fem|Number=Sing",
+    "ani": "Gender=Fem|NumClass=Sitting|Number=Sing",
+    "anitaGa": "Gender=Fem|NumClass=Sitting|Number=Sing",
     "daGa": "_",
     "daGaxa": "_",
     "dakake": "Mood=Ind|Person=3|VerbForm=Fin|Voice=Inv",
     "dapico": "Voice=Inv",
-    "digoida": "Gender=Masc|Number=Sing",
+    "digoida": "Gender=Masc|NumClass=Standing|Number=Sing",
     "dininitibeci": "Mood=Ind|Number=Sing|Person=1|VerbForm=Fin|Voice=Inv",
     "ee": "Gender[spkr]=Masc|Number=Sing|Person=1",
     "eeyo": "Gender[spkr]=Fem|Number=Sing|Person=1",
     "eliodi": "_",
-    "etadi": "Gender=Fem|Person=3",
-    "etee": "Gender=Masc|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin",
-    "etini": "Gender=Masc|Mood=Ind|VerbForm=Fin",
+    "etadi": "Gender=Fem|NumClass=Lying|Person=3",
+    "etee": "Gender[spkr]=Masc|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin",
+    "etini": "Gender=Masc|Mood=Ind|NumClass=Sitting|VerbForm=Fin",
     "etogo": "Gender=Fem|Number=Sing",
     "etogoli": "Gender=Fem|Number=Plur",
     "eyo": "Gender[spkr]=Fem|Number=Sing|Person=1",
+    "eyodi": "Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1",
     "gadodawa": "Gender=Fem,Masc|Number=Sing|Person[psor]=2",
+    "ganioxoa": "Gender=Masc|Number=Sing|Person[psor]=2",
+    "gaweenigi": "Gender=Masc|Number=Sing|Person[psor]=2",
     "gawenigi": "Gender=Masc|Number=Sing|Person[psor]=2",
     "godoigi": "Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1",
     "godoiigi": "Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1",
     "iGeladi": "Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1",
-    "ica": "Gender=Masc|Number=Sing",
+    "ica": "Gender=Masc|NumClass=Absent|Number=Sing",
     "idei": "Mood=Ind|Number[erg]=Sing|Person[erg]=3|VerbForm=Fin",
     "idejonaGa": "Mood=Ind|Number[erg]=Plur|Person[erg]=1|VerbForm=Fin|Voice=Inv",
-    "idiwa": "Gender=Masc|Number=Plur",
-    "ijo": "Gender=Masc|Number=Sing",
-    "ijoa": "Gender=Masc|Number=Plur",
-    "ina": "Gender=Masc|Number=Sing",
-    "initaGa": "Gender=Masc|Number=Sing",
+    "idi": "Gender=Masc|NumClass=Lying|Number=Sing",
+    "idiwa": "Gender=Masc|NumClass=Lying|Number=Plur",
+    "ijo": "Gender=Masc|NumClass=Going|Number=Sing",
+    "ijoa": "Gender=Masc|NumClass=Going|Number=Plur",
+    "ijowa": "Gender=Masc|NumClass=Going|Number=Plur",
+    "ina": "Gender=Masc|NumClass=Coming|Number=Sing",
+    "initaGa": "Gender=Masc|NumClass=Sitting|Number=Sing",
     "ipegetege": "Gender[obj]=Fem|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl",
     "iwaGadi": "Mood=Ind|Person=3|VerbForm=Fin",
     "iwaaGadi": "Mood=Ind|Person=3|VerbForm=Fin",
@@ -48,45 +55,54 @@
     "libinienigipi": "Degree=Dim|Gender=Masc|Number=Plur|Person[psor]=3",
     "libiwe": "Gender=Fem|Number=Sing|Person[psor]=3",
     "lideGegi": "Gender=Masc|Number=Sing|Person[psor]=3",
+    "ligetedi": "Gender=Masc|Number=Plur|Person[psor]=3",
     "liwatece": "Gender=Fem|Number=Sing|Person[psor]=3",
+    "liweenigi": "Gender=Masc|Number=Sing|Person[psor]=3",
     "liwenigi": "Gender=Masc|Number=Sing|Person[psor]=3",
     "liwigo": "Gender=Masc|Number=Sing|Person[psor]=3",
     "lixagotaGaGa": "Number=Plur",
+    "lodaajo": "Gender=Masc|Number=Sing|Person[psor]=3",
     "lodawa": "Gender=Fem,Masc|Number=Sing|Person[psor]=3",
     "lojedi": "Gender=Masc|Number=Sing|Person[psor]=3",
     "lomigo": "Gender=Fem|Number=Sing|Person[psor]=3",
     "loojedi": "Gender=Masc|Number=Sing|Person[psor]=3",
     "looligi": "Gender=Masc|Number=Sing|Person[psor]=3",
+    "lotiidi": "Number=Plur|Person[psor]=3",
     "maria": "_",
     "me": "_",
-    "naGada": "Gender=Fem|Number=Sing",
-    "naGadi": "Gender=Fem|Number=Sing",
-    "naGajo": "Gender=Fem|Number=Sing",
-    "naGana": "Gender=Fem|Number=Sing",
-    "naGani": "Gender=Fem|Number=Sing",
+    "naGada": "Deixis=Prox|Gender=Fem|NumClass=Standing|Number=Sing",
+    "naGadi": "Deixis=Prox|Gender=Fem|NumClass=Lying|Number=Sing",
+    "naGajo": "Deixis=Prox|Gender=Fem|NumClass=Going|Number=Sing",
+    "naGana": "Deixis=Prox|Gender=Fem|NumClass=Coming|Number=Sing",
+    "naGani": "Deixis=Prox|Gender=Fem|NumClass=Sitting|Number=Sing",
     "naigi": "Gender=Masc|Number=Sing",
     "nakidi": "Gender=Masc|Number=Sing",
     "nakiidi": "Gender=Masc|Number=Sing",
     "napioi": "_",
-    "niGida": "Gender=Masc|Number=Sing",
-    "niGidiwa": "Gender=Masc|Number=Plur",
-    "niGidoa": "Gender=Masc|Number=Plur",
-    "niGidowa": "Gender=Masc|Number=Plur",
-    "niGijo": "Gender=Masc|Number=Sing",
-    "niGijoa": "Gender=Masc|Number=Plur",
-    "niale": "_",
+    "niGida": "Deixis=Prox|Gender=Masc|NumClass=Standing|Number=Sing",
+    "niGidiwa": "Deixis=Prox|Gender=Masc|NumClass=Lying|Number=Plur",
+    "niGidoa": "Deixis=Prox|Gender=Masc|NumClass=Standing|Number=Plur",
+    "niGidowa": "Deixis=Prox|Gender=Masc|NumClass=Standing|Number=Plur",
+    "niGijo": "Deixis=Prox|Gender=Masc|NumClass=Going|Number=Sing",
+    "niGijoa": "Deixis=Prox|Gender=Masc|NumClass=Going|Number=Plur",
+    "niale": "Gender=Fem|Number=Sing",
     "nigaanigawaanigi": "Degree=Dim|Gender=Masc|Number=Sing",
     "niganaGacanajo": "Gender=Masc|Number=Sing",
     "niganigawanigi": "Degree=Dim|Gender=Masc|Number=Sing",
+    "nigetedi": "Gender=Masc|Number=Plur",
     "nigotaGa": "Gender=Fem|Number=Sing",
     "niinikeGegi": "Gender=Masc",
     "ninitibece": "Mood=Ind|Person=3|VerbForm=Fin",
     "ninitibeci": "Mood=Ind|Person=3|VerbForm=Fin",
     "nioladi": "Gender=Masc|Number=Sing|Person[psor]=3",
     "niwatece": "Gender=Fem|Number=Sing",
+    "niweenigi": "Gender=Masc|Number=Sing",
     "niwenigi": "Gender=Masc|Number=Sing",
+    "niwigo": "Gender=Masc|Number=Sing",
     "noGojedi": "Gender=Masc|Number=Plur",
+    "okokodi": "Gender=Fem|Number=Sing",
     "pedilo": "_",
+    "waaca": "Gender=Fem|Number=Sing",
     "waca": "Gender=Fem|Number=Sing",
     "weiigi": "Gender=Masc|Number=Sing",
     "wetiGa": "Gender=Fem|Number=Sing",
@@ -129,6 +145,7 @@
     "naigi": "NOUN",
     "napioi": "NOUN",
     "niGida": "DET",
+    "niGidiwa": "DET",
     "niGijo": "DET",
     "nigaanigawaanigi": "NOUN",
     "nigotaGa": "NOUN",
@@ -173,6 +190,7 @@
     "naGani": "D",
     "naigi": "N",
     "niGida": "D",
+    "niGidiwa": "D",
     "niGijo": "D",
     "nigaanigawaanigi": "N",
     "ninitibece": "VB",
@@ -206,10 +224,12 @@
     "etogoli": "etogo",
     "eyo": "eeyo",
     "gadodawa": "odawa",
-    "gawenigi": "wenigi",
+    "ganioxoa": "nioxoa",
+    "gaweenigi": "weenigi",
+    "gawenigi": "weenigi",
     "godoigi": "oiigi",
     "godoiigi": "oiigi",
-    "iGeladi": "Geladi",
+    "iGeladi": "iGeladi",
     "iGonagi": "Gonagi",
     "ica": "ica",
     "idei": "dei",
@@ -233,7 +253,7 @@
     "jipegitege": "pegi",
     "joão": "joão",
     "leonigipi": "iona",
-    "liGeladi": "Geladi",
+    "liGeladi": "iGeladi",
     "libiniena": "binie",
     "libinienaGa": "binie",
     "libinienigi": "binie",
@@ -241,12 +261,15 @@
     "libiwe": "ibiwe",
     "lideGegi": "idi",
     "lidi": "idi",
-    "ligeladi": "Geladi",
-    "lionaGa": "iona",
+    "ligeladi": "iGeladi",
+    "ligetedi": "getegi",
     "lionigipi": "iona",
     "liwatece": "watece",
-    "liwigo": "wigo",
+    "liweenigi": "weenigi",
+    "liwenigi": "weenigi",
+    "liwigo": "iwigo",
     "lixagotaGaGa": "ixagodi",
+    "lodaajo": "odaajo",
     "lodawa": "odawa",
     "lojedi": "oojedi",
     "lojetedi": "oojedi",
@@ -280,13 +303,18 @@
     "niinikeGegi": "nini",
     "ninitibece": "initibece",
     "ninitibeci": "initibece",
-    "nioladi": "nioladi",
+    "nioladi": "ioladi",
     "niwatece": "watece",
+    "niweenigi": "weenigi",
     "niweiigi": "weiigi",
-    "niwigo": "wigo",
+    "niwenigi": "weenigi",
+    "niwigo": "iwigo",
     "noGojedi": "noGojegi",
+    "oko": "oko",
+    "okokodi": "okokodi",
     "pedilo": "pedilo",
-    "waca": "waca",
+    "waaca": "waaca",
+    "waca": "waaca",
     "weiigi": "weiigi",
     "wetiGa": "wetiGa",
     "wetiadi": "wetiGa"
@@ -297,14 +325,14 @@
     "ini\tDET": "Dem"
   },
   "metadata": {
-    "aligned_sentence_count": 197,
+    "aligned_sentence_count": 198,
     "alignment_rejected_sentence_count": 1,
-    "gold_file": "../data/treebank/kbc_unicamp-ud-test.conllu",
-    "gold_sentence_count": 198,
+    "gold_file": "data/treebank/kbc_unicamp-ud-test.conllu",
+    "gold_sentence_count": 199,
     "json_files": [
-      "../data/ped-gramm.json",
-      "../data/hil-data.json",
-      "../data/van-data.json"
+      "data/ped-gramm.json",
+      "data/hil-data.json",
+      "data/van-data.json"
     ],
     "json_sentence_count": 206,
     "thresholds": {
@@ -317,8 +345,8 @@
       "tag_pron_min_count": 5,
       "tag_pron_min_share": 0.9
     },
-    "uid_matched_sentence_count": 198,
-    "usable_aligned_sentence_count": 197
+    "uid_matched_sentence_count": 199,
+    "usable_aligned_sentence_count": 198
   },
   "prontype_overrides": {
     "adi\tDET": "Dem",
@@ -350,34 +378,11 @@
     "niGidoa\tDET": "Dem",
     "niGidowa\tDET": "Dem",
     "niGijo\tDET": "Dem",
-    "niGijoa\tDET": "Dem"
+    "niGijoa\tDET": "Dem",
+    "oko\tPRON": "Prs"
   },
   "review": {
     "ambiguous_feats": [
-      {
-        "best": "Gender=Masc|Number=Sing",
-        "best_count": 2,
-        "counts": {
-          "Gender=Masc|Number=Sing": 2,
-          "_": 2
-        },
-        "form": "akiidi",
-        "share": 0.5,
-        "total": 4,
-        "upos": "NOUN"
-      },
-      {
-        "best": "Gender=Fem",
-        "best_count": 3,
-        "counts": {
-          "Gender=Fem|Number=Sing|PronType=Dem": 2,
-          "Gender=Fem|PronType=Dem": 3
-        },
-        "form": "ani",
-        "share": 0.6,
-        "total": 5,
-        "upos": "DET"
-      },
       {
         "best": "Mood=Ind|VerbForm=Fin|Voice=Inv",
         "best_count": 5,
@@ -396,7 +401,7 @@
         "best_count": 1,
         "counts": {
           "Gender=Masc|Number=Plur": 1,
-          "_": 1
+          "Gender=Masc|Number=Sing": 1
         },
         "form": "dibixodi",
         "share": 0.5,
@@ -429,28 +434,16 @@
         "upos": "VERB"
       },
       {
-        "best": "Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin",
+        "best": "Gender=Masc|Mood=Ind|NumClass=Lying|Number=Sing|Person=3|VerbForm=Fin",
         "best_count": 1,
         "counts": {
-          "Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin": 1,
-          "Gender=Masc|Mood=Ind|VerbForm=Fin": 1
+          "Gender=Masc|Mood=Ind|NumClass=Lying|Number=Sing|Person=3|VerbForm=Fin": 1,
+          "Gender=Masc|Mood=Ind|NumClass=Lying|VerbForm=Fin": 1
         },
         "form": "etidi",
         "share": 0.5,
         "total": 2,
         "upos": "VERB"
-      },
-      {
-        "best": "Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1",
-        "best_count": 2,
-        "counts": {
-          "Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1": 2,
-          "_": 2
-        },
-        "form": "eyodi",
-        "share": 0.5,
-        "total": 4,
-        "upos": "NOUN"
       },
       {
         "best": "Number=Sing",
@@ -465,19 +458,6 @@
         "upos": "NOUN"
       },
       {
-        "best": "Gender=Masc|Number=Sing",
-        "best_count": 3,
-        "counts": {
-          "Gender=Masc|Number=Sing|PronType=Dem": 3,
-          "Gender=Masc|PronType=Dem": 2,
-          "PronType=Dem": 2
-        },
-        "form": "idi",
-        "share": 0.4286,
-        "total": 7,
-        "upos": "DET"
-      },
-      {
         "best": "Mood=Ind|VerbForm=Fin",
         "best_count": 2,
         "counts": {
@@ -488,18 +468,6 @@
         "share": 0.6667,
         "total": 3,
         "upos": "VERB"
-      },
-      {
-        "best": "Gender=Masc|Number=Sing",
-        "best_count": 1,
-        "counts": {
-          "Gender=Masc|Number=Plur|PronType=Dem": 1,
-          "Gender=Masc|Number=Sing|PronType=Dem": 1
-        },
-        "form": "ijowa",
-        "share": 0.5,
-        "total": 2,
-        "upos": "DET"
       },
       {
         "best": "Gender[obj]=Fem|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl",
@@ -532,7 +500,7 @@
         "best_count": 1,
         "counts": {
           "Gender=Fem|Number=Plur": 1,
-          "_": 1
+          "Gender=Fem|Number=Sing": 1
         },
         "form": "iwaalepodi",
         "share": 0.5,
@@ -601,15 +569,16 @@
         "upos": "NOUN"
       },
       {
-        "best": "Number=Plur",
+        "best": "Gender=Fem|Number=Plur",
         "best_count": 1,
         "counts": {
+          "Gender=Fem|Number=Plur": 1,
           "Number=Plur": 1,
           "Number=Plur|Person[psor]=3": 1
         },
         "form": "lionaGa",
-        "share": 0.5,
-        "total": 2,
+        "share": 0.3333,
+        "total": 3,
         "upos": "NOUN"
       },
       {
@@ -661,31 +630,6 @@
         "upos": "NOUN"
       },
       {
-        "best": "_",
-        "best_count": 2,
-        "counts": {
-          "Number=Plur|Person[psor]=3": 1,
-          "Person[psor]=3": 1,
-          "_": 2
-        },
-        "form": "lotiidi",
-        "share": 0.5,
-        "total": 4,
-        "upos": "NOUN"
-      },
-      {
-        "best": "Gender=Masc|Number=Plur",
-        "best_count": 2,
-        "counts": {
-          "Gender=Masc|Number=Plur": 2,
-          "Number=Plur": 1
-        },
-        "form": "nigetedi",
-        "share": 0.6667,
-        "total": 3,
-        "upos": "NOUN"
-      },
-      {
         "best": "Mood=Ind|Number=Plur|Person=3|VerbForm=Fin",
         "best_count": 1,
         "counts": {
@@ -699,27 +643,27 @@
       },
       {
         "best": "Gender=Masc|Number=Sing",
-        "best_count": 2,
+        "best_count": 3,
         "counts": {
-          "Gender=Masc|Number=Sing": 2,
-          "_": 2
+          "Gender=Masc|Number=Plur": 1,
+          "Gender=Masc|Number=Sing": 3
         },
         "form": "niweiigi",
-        "share": 0.5,
+        "share": 0.75,
         "total": 4,
         "upos": "NOUN"
       },
       {
-        "best": "Gender=Masc|Number=Sing",
-        "best_count": 2,
+        "best": "_",
+        "best_count": 1,
         "counts": {
-          "Gender=Masc|Number=Sing": 2,
-          "_": 1
+          "Number=Plur|Person=1|PronType=Prs": 1,
+          "PronType=Prs": 1
         },
-        "form": "niwigo",
-        "share": 0.6667,
-        "total": 3,
-        "upos": "NOUN"
+        "form": "oko",
+        "share": 0.5,
+        "total": 2,
+        "upos": "PRON"
       }
     ],
     "ambiguous_form_to_upos": [
@@ -867,15 +811,15 @@
         "upos": "VERB"
       },
       {
-        "best": "liwenigi",
-        "best_count": 1,
+        "best": "iona",
+        "best_count": 2,
         "counts": {
-          "liwenigi": 1,
-          "wenigi": 1
+          "iona": 2,
+          "lianaGa": 1
         },
-        "form": "liwenigi",
-        "share": 0.5,
-        "total": 2,
+        "form": "lionaGa",
+        "share": 0.6667,
+        "total": 3,
         "upos": "NOUN"
       },
       {
@@ -913,18 +857,6 @@
         "share": 0.5,
         "total": 2,
         "upos": "VERB"
-      },
-      {
-        "best": "wenigi",
-        "best_count": 2,
-        "counts": {
-          "enigi": 1,
-          "wenigi": 2
-        },
-        "form": "niwenigi",
-        "share": 0.6667,
-        "total": 3,
-        "upos": "NOUN"
       }
     ],
     "ambiguous_prontype": [],
@@ -995,7 +927,7 @@
         "json_path": "$.pages[0].sentences[27]",
         "sent_id": "ped-gramm-28",
         "sent_uid": "ee1a1190-7803-404c-83f6-49d3ccf63b0d",
-        "source_file": "../data/ped-gramm.json",
+        "source_file": "data/ped-gramm.json",
         "type": "token_count_mismatch"
       },
       {
@@ -1008,16 +940,16 @@
         ],
         "sent_id": "ped-gramm-56",
         "sent_uid": "edb3d8e5-d0c3-4ee6-97a8-ecb3afc84ded",
-        "source_file": "../data/ped-gramm.json",
+        "source_file": "data/ped-gramm.json",
         "type": "token_form_mismatch"
       }
     ],
     "low_evidence_feats": [
       {
-        "best": "Gender=Fem|Number=Sing",
+        "best": "Gender=Fem|NumClass=Standing|Number=Sing",
         "best_count": 1,
         "counts": {
-          "Gender=Fem|Number=Sing|PronType=Dem": 1
+          "Gender=Fem|NumClass=Standing|Number=Sing|PronType=Dem": 1
         },
         "form": "ada",
         "share": 1.0,
@@ -1025,10 +957,10 @@
         "upos": "DET"
       },
       {
-        "best": "Gender=Fem|Number=Sing",
+        "best": "Gender=Fem|NumClass=Lying|Number=Sing",
         "best_count": 1,
         "counts": {
-          "Gender=Fem|Number=Sing|PronType=Dem": 1
+          "Gender=Fem|NumClass=Lying|Number=Sing|PronType=Dem": 1
         },
         "form": "aditaGa",
         "share": 1.0,
@@ -1157,10 +1089,10 @@
         "upos": "PRON"
       },
       {
-        "best": "Gender=Fem|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin",
+        "best": "Gender[spkr]=Fem|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin",
         "best_count": 1,
         "counts": {
-          "Gender=Fem|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin": 1
+          "Gender[spkr]=Fem|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin": 1
         },
         "form": "eteeyo",
         "share": 1.0,
@@ -1168,10 +1100,10 @@
         "upos": "VERB"
       },
       {
-        "best": "Gender=Fem|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin",
+        "best": "Gender[spkr]=Fem|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin",
         "best_count": 1,
         "counts": {
-          "Gender=Fem|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin": 1
+          "Gender[spkr]=Fem|Mood=Ind|Number=Sing|Person=1|VerbForm=Fin": 1
         },
         "form": "eteyo",
         "share": 1.0,
@@ -1179,10 +1111,10 @@
         "upos": "VERB"
       },
       {
-        "best": "Gender=Masc|Mood=Ind|Number=Sing|Person=3",
+        "best": "Gender=Masc|Mood=Ind|NumClass=Going|Number=Sing|Person=3",
         "best_count": 1,
         "counts": {
-          "Gender=Masc|Mood=Ind|Number=Sing|Person=3": 1
+          "Gender=Masc|Mood=Ind|NumClass=Going|Number=Sing|Person=3": 1
         },
         "form": "etijo",
         "share": 1.0,
@@ -1245,12 +1177,12 @@
         "upos": "NOUN"
       },
       {
-        "best": "Gender=Masc|Number=Sing|Person[psor]=2",
+        "best": "Gender=Fem|Number=Sing|Person[psor]=2",
         "best_count": 1,
         "counts": {
-          "Gender=Masc|Number=Sing|Person[psor]=2": 1
+          "Gender=Fem|Number=Sing|Person[psor]=2": 1
         },
-        "form": "ganioxoa",
+        "form": "ganigotaGa",
         "share": 1.0,
         "total": 1,
         "upos": "NOUN"
@@ -1278,10 +1210,10 @@
         "upos": "NOUN"
       },
       {
-        "best": "Gender=Masc|Number=Sing",
+        "best": "Gender=Masc|NumClass=Standing|Number=Sing",
         "best_count": 1,
         "counts": {
-          "Gender=Masc|Number=Sing|PronType=Dem": 1
+          "Gender=Masc|NumClass=Standing|Number=Sing|PronType=Dem": 1
         },
         "form": "ida",
         "share": 1.0,
@@ -1322,10 +1254,10 @@
         "upos": "VERB"
       },
       {
-        "best": "_",
+        "best": "Gender=Fem|Number=Sing",
         "best_count": 1,
         "counts": {
-          "_": 1
+          "Gender=Fem|Number=Sing": 1
         },
         "form": "ideloGole",
         "share": 1.0,
@@ -1377,10 +1309,10 @@
         "upos": "VERB"
       },
       {
-        "best": "Gender=Masc|Number=Plur",
+        "best": "Gender=Masc|NumClass=Standing|Number=Plur",
         "best_count": 1,
         "counts": {
-          "Gender=Masc|Number=Plur|PronType=Dem": 1
+          "Gender=Masc|NumClass=Standing|Number=Plur|PronType=Dem": 1
         },
         "form": "idoa",
         "share": 1.0,
@@ -1388,10 +1320,10 @@
         "upos": "DET"
       },
       {
-        "best": "Gender=Masc|Number=Plur",
+        "best": "Gender=Masc|NumClass=Standing|Number=Plur",
         "best_count": 1,
         "counts": {
-          "Gender=Masc|Number=Plur|PronType=Dem": 1
+          "Gender=Masc|NumClass=Standing|Number=Plur|PronType=Dem": 1
         },
         "form": "idowa",
         "share": 1.0,
@@ -1399,10 +1331,10 @@
         "upos": "DET"
       },
       {
-        "best": "Gender=Masc|Number=Sing",
+        "best": "Gender=Masc|NumClass=Going|Number=Sing",
         "best_count": 1,
         "counts": {
-          "Gender=Masc|Number=Sing|PronType=Dem": 1
+          "Gender=Masc|NumClass=Going|Number=Sing|PronType=Dem": 1
         },
         "form": "ijotaGa",
         "share": 1.0,
@@ -1410,10 +1342,10 @@
         "upos": "DET"
       },
       {
-        "best": "Gender=Masc|Number=Plur",
+        "best": "Gender=Masc|NumClass=Going|Number=Plur",
         "best_count": 1,
         "counts": {
-          "Gender=Masc|Number=Plur|PronType=Dem": 1
+          "Gender=Masc|NumClass=Going|Number=Plur|PronType=Dem": 1
         },
         "form": "ijotawece",
         "share": 1.0,
@@ -1476,10 +1408,10 @@
         "upos": "VERB"
       },
       {
-        "best": "_",
+        "best": "Gender=Fem|Number=Sing",
         "best_count": 1,
         "counts": {
-          "_": 1
+          "Gender=Fem|Number=Sing": 1
         },
         "form": "iwalepodi",
         "share": 1.0,
@@ -1553,10 +1485,10 @@
         "upos": "NOUN"
       },
       {
-        "best": "_",
+        "best": "Gender=Masc|Number=Sing",
         "best_count": 1,
         "counts": {
-          "_": 1
+          "Gender=Masc|Number=Sing": 1
         },
         "form": "lemé",
         "share": 1.0,
@@ -1564,23 +1496,12 @@
         "upos": "NOUN"
       },
       {
-        "best": "_",
+        "best": "Gender=Fem|Number=Plur",
         "best_count": 1,
         "counts": {
-          "_": 1
+          "Gender=Fem|Number=Plur": 1
         },
         "form": "lianaGa",
-        "share": 1.0,
-        "total": 1,
-        "upos": "NOUN"
-      },
-      {
-        "best": "Number=Plur|Person[psor]=3",
-        "best_count": 1,
-        "counts": {
-          "Number=Plur|Person[psor]=3": 1
-        },
-        "form": "ligetedi",
         "share": 1.0,
         "total": 1,
         "upos": "NOUN"
@@ -1603,17 +1524,6 @@
           "Degree=Dim|Person[psor]=3": 1
         },
         "form": "liwaGatena",
-        "share": 1.0,
-        "total": 1,
-        "upos": "NOUN"
-      },
-      {
-        "best": "Gender=Masc|Number=Sing|Person[psor]=3",
-        "best_count": 1,
-        "counts": {
-          "Gender=Masc|Number=Sing|Person[psor]=3": 1
-        },
-        "form": "lodaajo",
         "share": 1.0,
         "total": 1,
         "upos": "NOUN"
@@ -1668,6 +1578,28 @@
         "counts": {
           "Gender=Masc|Number=Sing|Person[psor]=3": 1
         },
+        "form": "loiigi",
+        "share": 1.0,
+        "total": 1,
+        "upos": "NOUN"
+      },
+      {
+        "best": "Gender=Masc|Number=Plur|Person[psor]=3",
+        "best_count": 1,
+        "counts": {
+          "Gender=Masc|Number=Plur|Person[psor]=3": 1
+        },
+        "form": "loiigiwepodi",
+        "share": 1.0,
+        "total": 1,
+        "upos": "NOUN"
+      },
+      {
+        "best": "Gender=Masc|Number=Sing|Person[psor]=3",
+        "best_count": 1,
+        "counts": {
+          "Gender=Masc|Number=Sing|Person[psor]=3": 1
+        },
         "form": "loligi",
         "share": 1.0,
         "total": 1,
@@ -1696,10 +1628,10 @@
         "upos": "SCONJ"
       },
       {
-        "best": "Gender=Masc|Number=Sing",
+        "best": "Deixis=Prox|Gender=Masc|NumClass=Standing|Number=Sing",
         "best_count": 1,
         "counts": {
-          "Gender=Masc|Number=Sing|PronType=Dem": 1
+          "Deixis=Prox|Gender=Masc|NumClass=Standing|Number=Sing|PronType=Dem": 1
         },
         "form": "nGida",
         "share": 1.0,
@@ -1718,10 +1650,10 @@
         "upos": "NOUN"
       },
       {
-        "best": "_",
+        "best": "Gender=Masc|Number=Sing",
         "best_count": 1,
         "counts": {
-          "_": 1
+          "Gender=Masc|Number=Sing": 1
         },
         "form": "nelokodi",
         "share": 1.0,
@@ -1729,10 +1661,10 @@
         "upos": "NOUN"
       },
       {
-        "best": "Gender=Masc|Number=Sing",
+        "best": "Deixis=Prox|Gender=Masc|NumClass=Lying|Number=Sing",
         "best_count": 1,
         "counts": {
-          "Gender=Masc|Number=Sing|PronType=Dem": 1
+          "Deixis=Prox|Gender=Masc|NumClass=Lying|Number=Sing|PronType=Dem": 1
         },
         "form": "niGidi",
         "share": 1.0,
@@ -1740,15 +1672,26 @@
         "upos": "DET"
       },
       {
-        "best": "Number=Plur",
+        "best": "Deixis=Prox|Gender=Masc|NumClass=Coming|Number=Plur",
         "best_count": 1,
         "counts": {
-          "Number=Plur|PronType=Dem": 1
+          "Deixis=Prox|Gender=Masc|NumClass=Coming|Number=Plur|PronType=Dem": 1
         },
         "form": "niGinoa",
         "share": 1.0,
         "total": 1,
         "upos": "DET"
+      },
+      {
+        "best": "Gender=Masc|Number=Sing",
+        "best_count": 1,
+        "counts": {
+          "Gender=Masc|Number=Sing": 1
+        },
+        "form": "nigaanigi",
+        "share": 1.0,
+        "total": 1,
+        "upos": "NOUN"
       },
       {
         "best": "Gender=Masc|Number=Sing",
@@ -1762,10 +1705,10 @@
         "upos": "NOUN"
       },
       {
-        "best": "Gender=Masc|Number=Plur",
+        "best": "Deixis=Prox|Gender=Masc|NumClass=Lying|Number=Plur",
         "best_count": 1,
         "counts": {
-          "Gender=Masc|Number=Plur|PronType=Dem": 1
+          "Deixis=Prox|Gender=Masc|NumClass=Lying|Number=Plur|PronType=Dem": 1
         },
         "form": "nigidiwa",
         "share": 1.0,
@@ -1773,10 +1716,10 @@
         "upos": "DET"
       },
       {
-        "best": "Gender=Masc|Number=Plur|Typo=Yes",
+        "best": "Deixis=Prox|Gender=Masc|NumClass=Going|Number=Plur|Typo=Yes",
         "best_count": 1,
         "counts": {
-          "Gender=Masc|Number=Plur|PronType=Dem|Typo=Yes": 1
+          "Deixis=Prox|Gender=Masc|NumClass=Going|Number=Plur|PronType=Dem|Typo=Yes": 1
         },
         "form": "nigijoa",
         "share": 1.0,
@@ -1817,34 +1760,12 @@
         "upos": "VERB"
       },
       {
-        "best": "_",
+        "best": "Gender=Fem|Number=Sing",
         "best_count": 1,
         "counts": {
-          "_": 1
+          "Gender=Fem|Number=Sing": 1
         },
-        "form": "oko",
-        "share": 1.0,
-        "total": 1,
-        "upos": "NOUN"
-      },
-      {
-        "best": "_",
-        "best_count": 1,
-        "counts": {
-          "PronType=Prs": 1
-        },
-        "form": "oko",
-        "share": 1.0,
-        "total": 1,
-        "upos": "PRON"
-      },
-      {
-        "best": "_",
-        "best_count": 1,
-        "counts": {
-          "_": 1
-        },
-        "form": "okokodi",
+        "form": "okoGokoodi",
         "share": 1.0,
         "total": 1,
         "upos": "NOUN"
@@ -2269,9 +2190,19 @@
         "counts": {
           "NOUN": 1
         },
-        "form": "ganioxoa",
+        "form": "ganigotaGa",
         "share": 1.0,
         "total": 1
+      },
+      {
+        "best": "NOUN",
+        "best_count": 2,
+        "counts": {
+          "NOUN": 2
+        },
+        "form": "ganioxoa",
+        "share": 1.0,
+        "total": 2
       },
       {
         "best": "NOUN",
@@ -2299,6 +2230,16 @@
         "counts": {
           "NOUN": 2
         },
+        "form": "gaweenigi",
+        "share": 1.0,
+        "total": 2
+      },
+      {
+        "best": "NOUN",
+        "best_count": 2,
+        "counts": {
+          "NOUN": 2
+        },
         "form": "gawenigi",
         "share": 1.0,
         "total": 2
@@ -2315,13 +2256,13 @@
       },
       {
         "best": "NOUN",
-        "best_count": 3,
+        "best_count": 4,
         "counts": {
-          "NOUN": 3
+          "NOUN": 4
         },
         "form": "godoiigi",
         "share": 1.0,
-        "total": 3
+        "total": 4
       },
       {
         "best": "NOUN",
@@ -2795,13 +2736,13 @@
       },
       {
         "best": "NOUN",
-        "best_count": 1,
+        "best_count": 2,
         "counts": {
-          "NOUN": 1
+          "NOUN": 2
         },
         "form": "ligetedi",
         "share": 1.0,
-        "total": 1
+        "total": 2
       },
       {
         "best": "NOUN",
@@ -2815,13 +2756,13 @@
       },
       {
         "best": "NOUN",
-        "best_count": 2,
+        "best_count": 3,
         "counts": {
-          "NOUN": 2
+          "NOUN": 3
         },
         "form": "lionaGa",
         "share": 1.0,
-        "total": 2
+        "total": 3
       },
       {
         "best": "NOUN",
@@ -2859,6 +2800,16 @@
         "counts": {
           "NOUN": 2
         },
+        "form": "liweenigi",
+        "share": 1.0,
+        "total": 2
+      },
+      {
+        "best": "NOUN",
+        "best_count": 2,
+        "counts": {
+          "NOUN": 2
+        },
         "form": "liwenigi",
         "share": 1.0,
         "total": 2
@@ -2875,13 +2826,13 @@
       },
       {
         "best": "NOUN",
-        "best_count": 1,
+        "best_count": 2,
         "counts": {
-          "NOUN": 1
+          "NOUN": 2
         },
         "form": "lodaajo",
         "share": 1.0,
-        "total": 1
+        "total": 2
       },
       {
         "best": "NOUN",
@@ -2930,6 +2881,26 @@
           "NOUN": 1
         },
         "form": "loigipodi",
+        "share": 1.0,
+        "total": 1
+      },
+      {
+        "best": "NOUN",
+        "best_count": 1,
+        "counts": {
+          "NOUN": 1
+        },
+        "form": "loiigi",
+        "share": 1.0,
+        "total": 1
+      },
+      {
+        "best": "NOUN",
+        "best_count": 1,
+        "counts": {
+          "NOUN": 1
+        },
+        "form": "loiigiwepodi",
         "share": 1.0,
         "total": 1
       },
@@ -3105,16 +3076,6 @@
       },
       {
         "best": "DET",
-        "best_count": 4,
-        "counts": {
-          "DET": 4
-        },
-        "form": "niGidiwa",
-        "share": 1.0,
-        "total": 4
-      },
-      {
-        "best": "DET",
         "best_count": 3,
         "counts": {
           "DET": 3
@@ -3162,6 +3123,16 @@
         "form": "niale",
         "share": 1.0,
         "total": 2
+      },
+      {
+        "best": "NOUN",
+        "best_count": 1,
+        "counts": {
+          "NOUN": 1
+        },
+        "form": "nigaanigi",
+        "share": 1.0,
+        "total": 1
       },
       {
         "best": "NOUN",
@@ -3275,6 +3246,16 @@
       },
       {
         "best": "NOUN",
+        "best_count": 3,
+        "counts": {
+          "NOUN": 3
+        },
+        "form": "niweenigi",
+        "share": 1.0,
+        "total": 3
+      },
+      {
+        "best": "NOUN",
         "best_count": 4,
         "counts": {
           "NOUN": 4
@@ -3295,13 +3276,13 @@
       },
       {
         "best": "NOUN",
-        "best_count": 3,
+        "best_count": 4,
         "counts": {
-          "NOUN": 3
+          "NOUN": 4
         },
         "form": "niwigo",
         "share": 1.0,
-        "total": 3
+        "total": 4
       },
       {
         "best": "NOUN",
@@ -3325,13 +3306,12 @@
       },
       {
         "best": "PRON",
-        "best_count": 1,
+        "best_count": 2,
         "counts": {
-          "NOUN": 1,
-          "PRON": 1
+          "PRON": 2
         },
         "form": "oko",
-        "share": 0.5,
+        "share": 1.0,
         "total": 2
       },
       {
@@ -3340,9 +3320,19 @@
         "counts": {
           "NOUN": 1
         },
-        "form": "okokodi",
+        "form": "okoGokoodi",
         "share": 1.0,
         "total": 1
+      },
+      {
+        "best": "NOUN",
+        "best_count": 2,
+        "counts": {
+          "NOUN": 2
+        },
+        "form": "okokodi",
+        "share": 1.0,
+        "total": 2
       },
       {
         "best": "PROPN",
@@ -3373,6 +3363,16 @@
         "form": "te",
         "share": 1.0,
         "total": 1
+      },
+      {
+        "best": "NOUN",
+        "best_count": 4,
+        "counts": {
+          "NOUN": 4
+        },
+        "form": "waaca",
+        "share": 1.0,
+        "total": 4
       },
       {
         "best": "NOUN",
@@ -3793,9 +3793,19 @@
         "counts": {
           "N$": 1
         },
-        "form": "ganioxoa",
+        "form": "ganigotaGa",
         "share": 1.0,
         "total": 1
+      },
+      {
+        "best": "N$",
+        "best_count": 2,
+        "counts": {
+          "N$": 2
+        },
+        "form": "ganioxoa",
+        "share": 1.0,
+        "total": 2
       },
       {
         "best": "N$",
@@ -3823,6 +3833,16 @@
         "counts": {
           "N$": 2
         },
+        "form": "gaweenigi",
+        "share": 1.0,
+        "total": 2
+      },
+      {
+        "best": "N$",
+        "best_count": 2,
+        "counts": {
+          "N$": 2
+        },
         "form": "gawenigi",
         "share": 1.0,
         "total": 2
@@ -3839,13 +3859,13 @@
       },
       {
         "best": "N$",
-        "best_count": 3,
+        "best_count": 4,
         "counts": {
-          "N$": 3
+          "N$": 4
         },
         "form": "godoiigi",
         "share": 1.0,
-        "total": 3
+        "total": 4
       },
       {
         "best": "N$",
@@ -4320,13 +4340,13 @@
       },
       {
         "best": "N$",
-        "best_count": 1,
+        "best_count": 2,
         "counts": {
-          "N$": 1
+          "N$": 2
         },
         "form": "ligetedi",
         "share": 1.0,
-        "total": 1
+        "total": 2
       },
       {
         "best": "N$",
@@ -4340,13 +4360,13 @@
       },
       {
         "best": "N$",
-        "best_count": 2,
+        "best_count": 3,
         "counts": {
-          "N$": 2
+          "N$": 3
         },
         "form": "lionaGa",
         "share": 1.0,
-        "total": 2
+        "total": 3
       },
       {
         "best": "N$",
@@ -4384,6 +4404,16 @@
         "counts": {
           "N$": 2
         },
+        "form": "liweenigi",
+        "share": 1.0,
+        "total": 2
+      },
+      {
+        "best": "N$",
+        "best_count": 2,
+        "counts": {
+          "N$": 2
+        },
         "form": "liwenigi",
         "share": 1.0,
         "total": 2
@@ -4400,13 +4430,13 @@
       },
       {
         "best": "N$",
-        "best_count": 1,
+        "best_count": 2,
         "counts": {
-          "N$": 1
+          "N$": 2
         },
         "form": "lodaajo",
         "share": 1.0,
-        "total": 1
+        "total": 2
       },
       {
         "best": "N$",
@@ -4455,6 +4485,26 @@
           "N$": 1
         },
         "form": "loigipodi",
+        "share": 1.0,
+        "total": 1
+      },
+      {
+        "best": "N$",
+        "best_count": 1,
+        "counts": {
+          "N$": 1
+        },
+        "form": "loiigi",
+        "share": 1.0,
+        "total": 1
+      },
+      {
+        "best": "N$",
+        "best_count": 1,
+        "counts": {
+          "N$": 1
+        },
+        "form": "loiigiwepodi",
         "share": 1.0,
         "total": 1
       },
@@ -4630,16 +4680,6 @@
       },
       {
         "best": "D",
-        "best_count": 4,
-        "counts": {
-          "D": 4
-        },
-        "form": "niGidiwa",
-        "share": 1.0,
-        "total": 4
-      },
-      {
-        "best": "D",
         "best_count": 3,
         "counts": {
           "D": 3
@@ -4687,6 +4727,16 @@
         "form": "niale",
         "share": 1.0,
         "total": 2
+      },
+      {
+        "best": "N",
+        "best_count": 1,
+        "counts": {
+          "N": 1
+        },
+        "form": "nigaanigi",
+        "share": 1.0,
+        "total": 1
       },
       {
         "best": "N",
@@ -4801,6 +4851,17 @@
         "total": 1
       },
       {
+        "best": "N$",
+        "best_count": 2,
+        "counts": {
+          "N": 1,
+          "N$": 2
+        },
+        "form": "niweenigi",
+        "share": 0.6667,
+        "total": 3
+      },
+      {
         "best": "N",
         "best_count": 2,
         "counts": {
@@ -4824,14 +4885,14 @@
       },
       {
         "best": "N",
-        "best_count": 2,
+        "best_count": 3,
         "counts": {
-          "N": 2,
+          "N": 3,
           "N$": 1
         },
         "form": "niwigo",
-        "share": 0.6667,
-        "total": 3
+        "share": 0.75,
+        "total": 4
       },
       {
         "best": "N",
@@ -4870,9 +4931,19 @@
         "counts": {
           "N": 1
         },
-        "form": "okokodi",
+        "form": "okoGokoodi",
         "share": 1.0,
         "total": 1
+      },
+      {
+        "best": "N",
+        "best_count": 2,
+        "counts": {
+          "N": 2
+        },
+        "form": "okokodi",
+        "share": 1.0,
+        "total": 2
       },
       {
         "best": "NPR",
@@ -4903,6 +4974,16 @@
         "form": "te",
         "share": 1.0,
         "total": 1
+      },
+      {
+        "best": "N",
+        "best_count": 4,
+        "counts": {
+          "N": 4
+        },
+        "form": "waaca",
+        "share": 1.0,
+        "total": 4
       },
       {
         "best": "N",
@@ -5237,21 +5318,21 @@
         "upos": "NOUN"
       },
       {
-        "best": "nioxoa",
+        "best": "nigotaGa",
         "best_count": 1,
         "counts": {
-          "nioxoa": 1
+          "nigotaGa": 1
         },
-        "form": "ganioxoa",
+        "form": "ganigotaGa",
         "share": 1.0,
         "total": 1,
         "upos": "NOUN"
       },
       {
-        "best": "nixoa",
+        "best": "nioxoa",
         "best_count": 1,
         "counts": {
-          "nixoa": 1
+          "nioxoa": 1
         },
         "form": "ganixoa",
         "share": 1.0,
@@ -5567,17 +5648,6 @@
         "upos": "NOUN"
       },
       {
-        "best": "getegi",
-        "best_count": 1,
-        "counts": {
-          "getegi": 1
-        },
-        "form": "ligetedi",
-        "share": 1.0,
-        "total": 1,
-        "upos": "NOUN"
-      },
-      {
         "best": "ni",
         "best_count": 1,
         "counts": {
@@ -5605,17 +5675,6 @@
         "counts": {
           "odaajo": 1
         },
-        "form": "lodaajo",
-        "share": 1.0,
-        "total": 1,
-        "upos": "NOUN"
-      },
-      {
-        "best": "odajo",
-        "best_count": 1,
-        "counts": {
-          "odajo": 1
-        },
         "form": "lodajo",
         "share": 1.0,
         "total": 1,
@@ -5633,10 +5692,10 @@
         "upos": "NOUN"
       },
       {
-        "best": "oigi",
+        "best": "oiigi",
         "best_count": 1,
         "counts": {
-          "oigi": 1
+          "oiigi": 1
         },
         "form": "loigi",
         "share": 1.0,
@@ -5644,10 +5703,10 @@
         "upos": "NOUN"
       },
       {
-        "best": "oigi",
+        "best": "oiigi",
         "best_count": 1,
         "counts": {
-          "oigi": 1
+          "oiigi": 1
         },
         "form": "loigipodi",
         "share": 1.0,
@@ -5655,10 +5714,32 @@
         "upos": "NOUN"
       },
       {
-        "best": "oligi",
+        "best": "oiigi",
         "best_count": 1,
         "counts": {
-          "oligi": 1
+          "oiigi": 1
+        },
+        "form": "loiigi",
+        "share": 1.0,
+        "total": 1,
+        "upos": "NOUN"
+      },
+      {
+        "best": "oiigi",
+        "best_count": 1,
+        "counts": {
+          "oiigi": 1
+        },
+        "form": "loiigiwepodi",
+        "share": 1.0,
+        "total": 1,
+        "upos": "NOUN"
+      },
+      {
+        "best": "ooligi",
+        "best_count": 1,
+        "counts": {
+          "ooligi": 1
         },
         "form": "loligi",
         "share": 1.0,
@@ -5743,10 +5824,21 @@
         "upos": "DET"
       },
       {
-        "best": "niganigi",
+        "best": "nigaanigi",
         "best_count": 1,
         "counts": {
-          "niganigi": 1
+          "nigaanigi": 1
+        },
+        "form": "nigaanigi",
+        "share": 1.0,
+        "total": 1,
+        "upos": "NOUN"
+      },
+      {
+        "best": "nigaanigi",
+        "best_count": 1,
+        "counts": {
+          "nigaanigi": 1
         },
         "form": "niganigi",
         "share": 1.0,
@@ -5809,34 +5901,12 @@
         "upos": "VERB"
       },
       {
-        "best": "oko",
-        "best_count": 1,
-        "counts": {
-          "oko": 1
-        },
-        "form": "oko",
-        "share": 1.0,
-        "total": 1,
-        "upos": "NOUN"
-      },
-      {
-        "best": "oko",
-        "best_count": 1,
-        "counts": {
-          "oko": 1
-        },
-        "form": "oko",
-        "share": 1.0,
-        "total": 1,
-        "upos": "PRON"
-      },
-      {
         "best": "okokodi",
         "best_count": 1,
         "counts": {
           "okokodi": 1
         },
-        "form": "okokodi",
+        "form": "okoGokoodi",
         "share": 1.0,
         "total": 1,
         "upos": "NOUN"
@@ -6018,17 +6088,6 @@
         "share": 1.0,
         "total": 1,
         "upos": "DET"
-      },
-      {
-        "best": "Prs",
-        "best_count": 1,
-        "counts": {
-          "Prs": 1
-        },
-        "form": "oko",
-        "share": 1.0,
-        "total": 1,
-        "upos": "PRON"
       }
     ],
     "low_evidence_tag_to_prontype": [
@@ -6039,6 +6098,17 @@
           "Prs": 1
         },
         "raw_tag": "DAPL",
+        "share": 1.0,
+        "total": 1,
+        "upos": "PRON"
+      },
+      {
+        "best": "Prs",
+        "best_count": 1,
+        "counts": {
+          "Prs": 1
+        },
+        "raw_tag": "N",
         "share": 1.0,
         "total": 1,
         "upos": "PRON"
@@ -7100,14 +7170,14 @@
       },
       {
         "best": "NOUN",
-        "best_count": 1,
+        "best_count": 2,
         "counts": {
-          "NOUN": 1
+          "NOUN": 2
         },
         "form": "ligetedi",
         "raw_tag": "N$",
         "share": 1.0,
-        "total": 1
+        "total": 2
       },
       {
         "best": "NOUN",
@@ -7463,14 +7533,14 @@
       },
       {
         "best": "DET",
-        "best_count": 3,
+        "best_count": 4,
         "counts": {
-          "DET": 3
+          "DET": 4
         },
         "form": "niGidiwa",
         "raw_tag": "D",
         "share": 1.0,
-        "total": 3
+        "total": 4
       },
       {
         "best": "DET",
@@ -7749,14 +7819,14 @@
       },
       {
         "best": "NOUN",
-        "best_count": 3,
+        "best_count": 4,
         "counts": {
-          "NOUN": 3
+          "NOUN": 4
         },
         "form": "niwigo",
         "raw_tag": "N",
         "share": 1.0,
-        "total": 3
+        "total": 4
       },
       {
         "best": "NOUN",
@@ -7781,10 +7851,10 @@
         "total": 1
       },
       {
-        "best": "NOUN",
+        "best": "PRON",
         "best_count": 1,
         "counts": {
-          "NOUN": 1
+          "PRON": 1
         },
         "form": "oko",
         "raw_tag": "N",
@@ -7804,14 +7874,14 @@
       },
       {
         "best": "NOUN",
-        "best_count": 1,
+        "best_count": 2,
         "counts": {
-          "NOUN": 1
+          "NOUN": 2
         },
         "form": "okokodi",
         "raw_tag": "N",
         "share": 1.0,
-        "total": 1
+        "total": 2
       },
       {
         "best": "PROPN",
