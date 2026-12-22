@@ -4,7 +4,7 @@ Only sentences with matching `sent_uid` are considered. Token-level accuracy is 
 
 | draft_file | matched_sents | comparable_sents | token_count_mismatch_sents | token_id_mismatch_sents | scored_tokens | FORM | LEMMA | UPOS | XPOS | FEATS | UAS | DEPREL | LAS |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| draft-all.conllu | 199 | 198 | 1 | 0 | 909 | 99.34 | 90.10 | 98.57 | 98.57 | 85.37 | 97.25 | 94.61 | 93.73 |
+| draft-all.conllu | 199 | 198 | 1 | 0 | 909 | 99.34 | 90.10 | 98.57 | 98.57 | 86.47 | 97.25 | 94.61 | 93.73 |
 
 ## Token-count / token-ID mismatches
 
