@@ -583,7 +583,7 @@
 # text_por = A casa dele/dela é perto da lagoa da cidade.
 1	liGeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	nsubj	_	TokenRange=0:8
 2	ipegitegi	pegi	VERB	VBAPL	Gender[obj]=Masc|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
-3	niweiigi	weiigi	NOUN	N$	Gender=Masc|Number=Sing	2	obj:appl	_	TokenRange=19:27
+3	niweiigi	weiigi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	obj:appl	_	TokenRange=19:27
 4	nigotaGa	nigotaGa	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	SpaceAfter=No|TokenRange=28:36
 5	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=36:37
 
@@ -1563,10 +1563,10 @@
 # project_git_commit = bb116f1cd6838c21ee591dcb404dcd52d9026382
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
-1	ligeladi	iGeladi	NOUN	N$	Person[psor]=3|Typo=Yes	2	nsubj	_	CorrectForm=liGeladi|TokenRange=0:8
-2	ipegitege	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
-3	niweiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing	4	nmod:poss	_	TokenRange=19:27
-4	nigotaGa	nigotaGa	NOUN	N$	Gender=Fem|Number=Sing	2	obj:appl	_	SpaceAfter=No|TokenRange=28:36
+1	ligeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3|Typo=Yes	2	nsubj	_	CorrectForm=liGeladi|TokenRange=0:8
+2	ipegitege	pegi	VERB	VBAPL	Gender[obj]=Fem|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
+3	niweiigi	weiigi	NOUN	N	Gender=Masc|Number=Sing|Person[psor]=3	4	nmod:poss	_	TokenRange=19:27
+4	nigotaGa	nigotaGa	NOUN	N$	Gender=Fem|Number=Sing|Person[psor]=3	2	obj:appl	_	SpaceAfter=No|TokenRange=28:36
 5	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=36:37
 
 # sent_id = van-data-74
@@ -1579,9 +1579,9 @@
 # project_git_commit = bb116f1cd6838c21ee591dcb404dcd52d9026382
 # generation_timestamp = 2026-08-27 23:08
 # ud_review_status = DONE
-1	ligeladi	iGeladi	NOUN	N$	Person[psor]=3	2	nsubj	_	CorrectForm=liGeladi|TokenRange=0:8
-2	ipegitegi	pegi	VERB	VBAPL	Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
-3	niweiigi	weiigi	NOUN	N$	Gender=Masc|Number=Plur	2	obj:appl	_	TokenRange=19:27
+1	ligeladi	iGeladi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3|Typo=Yes	2	nsubj	_	CorrectForm=liGeladi|TokenRange=0:8
+2	ipegitegi	pegi	VERB	VBAPL	Gender[obj]=Masc|Mood=Ind|Person[erg]=3|Person[obj]=3|VerbForm=Fin|Voice=Appl	0	root	_	TokenRange=9:18
+3	niweiigi	weiigi	NOUN	N$	Gender=Masc|Number=Sing|Person[psor]=3	2	obj:appl	_	TokenRange=19:27
 4	nigotaGa	nigotaGa	NOUN	N	Gender=Fem|Number=Sing	3	nmod:poss	_	SpaceAfter=No|TokenRange=28:36
 5	.	.	PUNCT	PUNCT	_	2	punct	_	SpaceAfter=No|TokenRange=36:37
 
