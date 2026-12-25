@@ -21,8 +21,8 @@ __pycache__/
 /data/generated/constituency/*-run/
 
 # Generated reports
-#/data/reports/det-token-sentences/
-#/data/reports/lexicon-stats/
+/data/reports/det-token-sentences/
+/data/reports/lexicon-stats/
 
 # Temporary treebank files
 /data/treebank/.empty-reference.*
