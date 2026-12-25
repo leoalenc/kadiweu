@@ -1,0 +1,26 @@
+{
+  "source_sha256": "95c5b4b6c9a4f8fd09a5df6b2caefd88cd4a09856c200c4aa802325eea6aaaf0",
+  "decisions": [
+    {
+      "page": 9, "order": 15, "offset": 1203, "font": "TimesNewRomanPSMT",
+      "original": "aº-ele", "corrected": "aǥ-ele",
+      "evidence": "PDF p. 15 has aǥ-ele. TBP lists aǥele.",
+      "reviewer": "Leonel Figueiredo de Alencar", "review_date": "2026-12-25",
+      "status": "approved", "correction_type": "font_selection_error"
+    },
+    {
+      "page": 66, "order": 215, "offset": 4, "font": "TimesNewRomanPS-BoldMT",
+      "original": "ºomaadotaadi", "corrected": "ǥomaadotaadi",
+      "evidence": "Plural variant accompanying ǥomadotayo (PDF pp. 66 and 205 for the singular). TBP lists ǥomaadotaadi as a plural variant.",
+      "reviewer": "Leonel Figueiredo de Alencar", "review_date": "2026-12-25",
+      "status": "approved", "correction_type": "font_selection_error"
+    },
+    {
+      "page": 227, "order": 33, "offset": 4, "font": "TimesNewRomanPS-BoldItalicMT",
+      "original": "metaºa", "corrected": "metaǥa",
+      "evidence": "PDF pp. 122 and 227 have metaǥa in Sophia. TBP also lists metaǥa.",
+      "reviewer": "Leonel Figueiredo de Alencar", "review_date": "2026-12-25",
+      "status": "approved", "correction_type": "font_selection_error"
+    }
+  ]
+}
