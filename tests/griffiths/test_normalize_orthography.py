@@ -29,8 +29,22 @@ class Orthography(unittest.TestCase):
             events = []
             norm.normalize_span(s, 140, Counter(), events)
             self.assertEqual(s["text_restored"], expected)
-            self.assertEqual(s["text_project"], expected.replace("ǥ", "G"))
+            self.assertEqual(s["text_project"], expected.replace("ǥ", "G").replace("Ǥ", "G"))
             self.assertEqual(events[0]["offset"], 6)
+
+    def test_uppercase(self):
+        for font, gid, expected in [
+                ("BRBSILSophiaBold",203,"Ǥǥ"), ("BRBSILSophiaBoldItalic",203,"Ǥǥ"),
+                ("BRBSILSophiaBold",130,"šǥ"), ("BRBSILSophia",203,"šǥ"),
+                ("TimesNewRomanPSMT",203,"šº")]:
+            s = dict(order=0,text="šº",font=font,xref=1,glyphs=[[gid],[130]])
+            events = []
+            norm.normalize_span(s, 1, Counter(), events)
+            self.assertEqual(s["text_restored"], expected)
+            self.assertEqual(s["text_project"], expected.replace("Ǥ","G").replace("ǥ","G"))
+            self.assertEqual(s["text"], "šº")
+            self.assertEqual(sum(e["reason"]=="sophia_glyph_203" for e in events),
+                             int(expected.startswith("Ǥ")))
 
     def test_nfc(self):
         s = dict(order=0, text="2º cafe\u0301", font="TimesNewRomanPSMT",
@@ -65,7 +79,7 @@ class Orthography(unittest.TestCase):
             audit = json.loads(b.read_bytes())
             self.assertEqual(audit["counts"], dict(pages=348, spans=62232,
                 characters=640776, nfc_spans=0, ordinary_o=18196, ordinal=8,
-                review=3, sophia_glyph_130=11008))
+                review=3, sophia_glyph_203=10, sophia_glyph_130=11008))
             self.assertEqual([e["page"] for e in audit["events"]
                               if e["reason"] == "review"], [9, 66, 227])
             events = iter(audit["events"])
@@ -75,11 +89,11 @@ class Orthography(unittest.TestCase):
                     p, q = json.loads(line), json.loads(next(result))
                     for s in q["spans"]:
                         text = s["text"]
-                        expected = text.replace("º", "ǥ") if s["font"].startswith("BRBSILSophia") else text
+                        expected = text.replace("º", "ǥ").replace("š", "Ǥ") if s["font"].startswith("BRBSILSophia") else text
                         self.assertEqual(s.pop("text_restored"), expected)
-                        self.assertEqual(s.pop("text_project"), expected.replace("ǥ", "G"))
+                        self.assertEqual(s.pop("text_project"), expected.replace("ǥ", "G").replace("Ǥ", "G"))
                         for i, ch in enumerate(text):
-                            if ch == "º":
+                            if ch in "ºš":
                                 e = next(events)
                                 self.assertEqual((e["page"], e["order"], e["offset"], e["result"]),
                                                  (p["page"], s["order"], i, expected[i]))

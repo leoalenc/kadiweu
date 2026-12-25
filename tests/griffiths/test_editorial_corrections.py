@@ -37,7 +37,7 @@ class EditorialCorrections(unittest.TestCase):
             a, b = Path(tmp)/"a.gz", Path(tmp)/"b.gz"
             stats = editor.run(Path(SOURCE), a)
             self.assertEqual(stats, dict(pages=348, corrections=3, restored_ǥ=11008,
-                                         reviewed_ǥ=11011, ordinals=8, unresolved=0))
+                                         reviewed_Ǥ=10, reviewed_ǥ=11011, ordinals=8, unresolved=0))
             expected = {(9, 15): (1203, "aǥ-ele"), (66, 215): (4, "ǥomaadotaadi"),
                         (227, 33): (4, "metaǥa")}
             opener = gzip.open if SOURCE.endswith(".gz") else open
@@ -53,6 +53,7 @@ class EditorialCorrections(unittest.TestCase):
                             value = value[:i] + "ǥ" + value[i+1:]
                             self.assertIn(word, value)
                             s["text_project"] = value.replace("ǥ", "G")
+                        self.assertEqual(s["text_project"], value.replace("Ǥ","G").replace("ǥ","G"))
                         s["text_reviewed"] = value
                     self.assertEqual(p, q)
                 self.assertFalse(result.read())

@@ -12,6 +12,14 @@ SOURCE = "95c5b4b6c9a4f8fd09a5df6b2caefd88cd4a09856c200c4aa802325eea6aaaf0"
 SOPHIA = {"BRBSILSophia" + suffix for suffix in ("", "Bold", "Italic", "BoldItalic")}
 
 
+UPPER_FONTS = {"BRBSILSophiaBold", "BRBSILSophiaBoldItalic"}
+
+
+def project(text):
+    """The ASCII convention uses G for both cases of barred g."""
+    return text.replace("ǥ", "G").replace("Ǥ", "G")
+
+
 def normalize_span(span, page, counts, events):
     raw = span["text"]
     font = span["font"]
@@ -25,9 +33,12 @@ def normalize_span(span, page, counts, events):
         gid = glyphs[i][0]
         if ch == "o" and font in SOPHIA and gid == 81:
             counts["ordinary_o"] += 1
-        if ch != "º":
+        if ch == "š" and font in UPPER_FONTS and gid == 203:
+            reason = "sophia_glyph_203"
+            chars[i] = "Ǥ"
+        elif ch != "º":
             continue
-        if font in SOPHIA and gid == 130:
+        elif font in SOPHIA and gid == 130:
             reason = "sophia_glyph_130"
             chars[i] = "ǥ"
         elif font.startswith("TimesNewRoman") and i and raw[i-1].isdigit():
@@ -37,7 +48,7 @@ def normalize_span(span, page, counts, events):
         counts[reason] += 1
         events.append(dict(page=page, order=span["order"], offset=i, font=font,
                            xref=span["xref"], gid=gid, original=ch, result=chars[i],
-                           project="G" if chars[i] == "ǥ" else chars[i], reason=reason,
+                           project=project(chars[i]), reason=reason,
                            context=raw[max(i-12, 0):i+13]))
     before = "".join(chars)
     restored = unicodedata.normalize("NFC", before)
@@ -47,7 +58,7 @@ def normalize_span(span, page, counts, events):
                            xref=span["xref"], gid=[g[0] for g in glyphs],
                            original=before, result=restored, reason="nfc_span"))
     span["text_restored"] = restored
-    span["text_project"] = restored.replace("ǥ", "G")
+    span["text_project"] = project(restored)
 
 
 def encode(obj):

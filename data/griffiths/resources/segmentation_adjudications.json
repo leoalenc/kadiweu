@@ -11,7 +11,8 @@
       "flag": "check_label",
       "decision": "source_label_absent",
       "segmentation_confirmed": true,
-      "note": "Preserve the absence of a grammatical label."
+      "note": "Preserve the absence of a grammatical label.",
+      "entry_sha256": "e1368632295ddb4b331eae49d64f900a3213d74ca45d919945f97de1841bc8d3"
     },
     {
       "id": "kbc-026-0155",
@@ -21,7 +22,8 @@
       "flag": "check_label",
       "decision": "source_label_absent",
       "segmentation_confirmed": true,
-      "note": "Preserve the absence of a grammatical label."
+      "note": "Preserve the absence of a grammatical label.",
+      "entry_sha256": "793a04f9d36056f5562a8f67980db005bfe14e511b42c233ecb88b66e411e0b0"
     },
     {
       "id": "kbc-026-0175",
@@ -31,7 +33,8 @@
       "flag": "check_label",
       "decision": "source_label_absent",
       "segmentation_confirmed": true,
-      "note": "Preserve the absence of a grammatical label."
+      "note": "Preserve the absence of a grammatical label.",
+      "entry_sha256": "41d129cf4d4d37ea984ae90eced4f166dc5210fe75d3145532fe6b986c275e42"
     },
     {
       "id": "kbc-029-0072",
@@ -41,7 +44,8 @@
       "flag": "check_label",
       "decision": "source_label_absent",
       "segmentation_confirmed": true,
-      "note": "Preserve the absence of a grammatical label."
+      "note": "Preserve the absence of a grammatical label.",
+      "entry_sha256": "4c3ecfb806ad992c35cf06c56fe9732bd173e22cdeecff0d3db855035df10dfd"
     },
     {
       "id": "kbc-035-0084",
@@ -51,7 +55,8 @@
       "flag": "exception",
       "decision": "source_typographical_exception",
       "segmentation_confirmed": true,
-      "note": "Retain the headword despite exceptional typography."
+      "note": "Retain the headword despite exceptional typography.",
+      "entry_sha256": "4ee540a94c0c9e92c6a16ee59abd299a17a78e2a7e82708186771737b43e059d"
     },
     {
       "id": "kbc-037-0025",
@@ -61,7 +66,8 @@
       "flag": "check_label",
       "decision": "source_label_absent",
       "segmentation_confirmed": true,
-      "note": "Preserve the absence of a grammatical label."
+      "note": "Preserve the absence of a grammatical label.",
+      "entry_sha256": "3e679187a1f40a2aa4afb94b65e5b6624cddba862a17b0b955ef2c616cb4ed91"
     },
     {
       "id": "kbc-047-0051",
@@ -71,7 +77,8 @@
       "flag": "check_label",
       "decision": "source_label_absent",
       "segmentation_confirmed": true,
-      "note": "Preserve the absence of a grammatical label."
+      "note": "Preserve the absence of a grammatical label.",
+      "entry_sha256": "24669a79eb38f21fd3f67ad627564bf45d429c7b46f5985fd1ef967e33963ec2"
     },
     {
       "id": "kbc-047-0054",
@@ -81,7 +88,8 @@
       "flag": "exception",
       "decision": "source_typographical_exception",
       "segmentation_confirmed": true,
-      "note": "Retain the headword despite exceptional typography."
+      "note": "Retain the headword despite exceptional typography.",
+      "entry_sha256": "54d8898d9fb68a95f6e1d6b261a69a2f9267a79135759df910d109cf2fef2771"
     },
     {
       "id": "kbc-057-0115",
@@ -91,7 +99,8 @@
       "flag": "check_label",
       "decision": "source_label_absent",
       "segmentation_confirmed": true,
-      "note": "Preserve the absence of a grammatical label."
+      "note": "Preserve the absence of a grammatical label.",
+      "entry_sha256": "5338d7c12430e8f5cf1282c003de3920ecd9df7d6834d475dff78954f2b3d531"
     },
     {
       "id": "kbc-057-0121",
@@ -101,7 +110,8 @@
       "flag": "check_label",
       "decision": "source_label_absent",
       "segmentation_confirmed": true,
-      "note": "Preserve the absence of a grammatical label."
+      "note": "Preserve the absence of a grammatical label.",
+      "entry_sha256": "e0b23e12cc07d4b5db5f998f7c91e0c8d8601603330ae0f462fd23c89958f2b4"
     },
     {
       "id": "kbc-073-0251",
@@ -111,7 +121,8 @@
       "flag": "check_numbering",
       "decision": "source_numbering_irregularity",
       "segmentation_confirmed": true,
-      "note": "Preserve brigar without a printed numeral. Treat sense 1 as implicit and senses 2 and 3 as explicit."
+      "note": "Preserve brigar without a printed numeral. Treat sense 1 as implicit and senses 2 and 3 as explicit.",
+      "entry_sha256": "7a9bf68fd6d6d98041ca5450bd547133b5e15bd51aa9704e1fea8491f263e8ce"
     },
     {
       "id": "kbc-093-0132",
@@ -121,7 +132,8 @@
       "flag": "exception",
       "decision": "source_typographical_exception",
       "segmentation_confirmed": true,
-      "note": "Preserve vestida in regular type after the bold definition saia comprida."
+      "note": "Preserve vestida in regular type after the bold definition saia comprida.",
+      "entry_sha256": "c83023705c6e185acf30d366b8ca281a6a5a38d11deb070ad5adb2fe82c0f099"
     },
     {
       "id": "kbc-097-0013",
@@ -131,7 +143,8 @@
       "flag": "check_label",
       "decision": "source_label_absent",
       "segmentation_confirmed": true,
-      "note": "Preserve the absence of a grammatical label."
+      "note": "Preserve the absence of a grammatical label.",
+      "entry_sha256": "d731e8a7c9f53d60c66fd1d4dbf4d72ad65cc174e49233211a97953bd7b2063d"
     },
     {
       "id": "kbc-121-0011",
@@ -141,7 +154,8 @@
       "flag": "cross_column",
       "decision": "cross_column_confirmed",
       "segmentation_confirmed": true,
-      "note": "Attach caçula in regular type to the preceding definition o mais moço."
+      "note": "Attach caçula in regular type to the preceding definition o mais moço.",
+      "entry_sha256": "45e9601d3963ffee7542f8021df0ce0d974f0a548c935976ffea8351bd2eebdf"
     },
     {
       "id": "kbc-137-0154",
@@ -151,7 +165,8 @@
       "flag": "check_label",
       "decision": "source_label_absent",
       "segmentation_confirmed": true,
-      "note": "Preserve the absence of a grammatical label."
+      "note": "Preserve the absence of a grammatical label.",
+      "entry_sha256": "39b2ffc64d128b194be5f0cd604f7e471e3a88127e46306ecffc1b0d1c00508c"
     },
     {
       "id": "kbc-172-0025",
@@ -161,7 +176,8 @@
       "flag": "cross_column",
       "decision": "cross_column_confirmed",
       "segmentation_confirmed": true,
-      "note": "Attach bold imagem ou ídolo and the Portuguese borrowing marker port to xaanto."
+      "note": "Attach bold imagem ou ídolo and the Portuguese borrowing marker port to xaanto.",
+      "entry_sha256": "e7deaba7cef979dce00753a59d406942036e7a64882e42143a54a7ff79141b92"
     }
   ]
 }

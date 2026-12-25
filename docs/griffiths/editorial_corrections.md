@@ -42,9 +42,9 @@ The script derives text_reviewed from text_restored on every pass and
 regenerates text_project from text_reviewed. It leaves text, text_restored,
 glyphs and coordinates intact. To recover Phase 2, use the retained input
 or remove text_reviewed and regenerate text_project from text_restored
-by mapping ǥ to G. Apply this editorial step after each normalization.
+by mapping ǥ and Ǥ to G. Apply this editorial step after each normalization.
 
 Expected counts across 348 pages are 11,008 automatic restorations plus
-three approved substitutions, yielding 11,011 reviewed ǥ, eight ordinals
+three approved substitutions, yielding 11,011 reviewed ǥ, ten Ǥ, eight ordinals
 and zero unresolved º. The regression compares all fields against the
 expected changes and checks byte equality on a second pass.

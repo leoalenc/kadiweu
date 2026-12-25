@@ -7,15 +7,20 @@ Keep all derived files private. The standard library suffices for this stage.
 ## Reproduce from the repository root
 
 ```bash
-export GRIFFITHS_REVIEWED="$PWD/data/griffiths/reviewed/griffiths-reviewed.jsonl.gz"
+export GRIFFITHS_RAW="$PWD/data/griffiths/extracted/griffiths-raw.jsonl.gz"
+base=data/griffiths
+export GRIFFITHS_NORMALIZED="$base/normalized/normalized-197.jsonl.gz"
+export GRIFFITHS_REVIEWED="$base/reviewed/reviewed-197.jsonl.gz"
+python3 src/griffiths/normalize_orthography.py "$GRIFFITHS_RAW" -o "$GRIFFITHS_NORMALIZED" --report "$base/reports/restoration-197.json"
+python3 src/griffiths/apply_editorial_corrections.py "$GRIFFITHS_NORMALIZED" -o "$GRIFFITHS_REVIEWED"
 python3 -m unittest discover -s tests/griffiths -p test_segment_entries.py -v
-out=data/griffiths/segmented/phase3
+out=data/griffiths/segmented/phase3-197
 python3 src/griffiths/segment_entries.py "$GRIFFITHS_REVIEWED" -o "$out"
 python3 src/griffiths/preview_segments.py "$out/entries.jsonl" -o "$out/preview.html"
 ```
 
 Use a fresh output directory. Open preview.html locally and select
-“Somente sinalizados” to inspect flagged entries. The filter searches
+“Revisados” for confirmed flags or “Pendentes” for unresolved warnings. The filter searches
 the complete entry text. Unflagged entries still need sampling.
 
 ## Conventions and observed layout
@@ -70,13 +75,22 @@ have no recognized label, three have exceptional head typography, two
 span columns and one has irregular numbering. Absence of a label can be
 faithful to the source. Do not infer a missing category automatically.
 
-Sophia GID 203 extracts as š (U+0161) and renders as Ǥ (U+01E4).
-The section has six such occurrences on pp. 59, 67, 68 and 85, including
-four heads. The script retains source_text on affected runs and records
-the mapping in the summary. The four bold italic cases on pp. 192, 195,
-206 and 230 belong to Phase 7. The upstream trace remains unchanged.
-Move the rule upstream in a separate revision if the project adopts it
-across both directions.
+## Adjudications and stale input
+
+The normalizer handles all ten uppercase Ǥ readings, including the six
+in this section. Regenerate both intermediate traces starting from the
+raw JSONL. The segmenter rejects older traces that still contain Sophia š.
+
+The review resource is data/griffiths/resources/segmentation_adjudications.json.
+All 16 decisions are confirmed. Original flags remain available. The report
+separates adjudicated and pending IDs. A decision applies only to the same
+edition, entry ID, page, headword, flag and content. entry_sha256 covers
+the entire segmented entry before adding review metadata, serialized
+as sorted compact UTF-8 JSON. On a content change, compare the new entry
+with the PDF before accepting a new fingerprint. Missing IDs stop processing
+so a changed boundary cannot silently discard a decision. An entry without
+a flag has not necessarily been examined. See griffiths-phase3-adjudication.md
+for editorial decisions and separate research hypotheses.
 
 ## Baseline and limitations
 

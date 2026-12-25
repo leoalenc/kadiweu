@@ -8,9 +8,9 @@ import json
 from pathlib import Path
 
 if __package__:
-    from .normalize_orthography import SOURCE, encode
+    from .normalize_orthography import SOURCE, encode, project
 else:
-    from normalize_orthography import SOURCE, encode
+    from normalize_orthography import SOURCE, encode, project
 
 RESOURCE = Path(__file__).resolve().parents[2] / "data/griffiths/resources/editorial_corrections.json"
 
@@ -55,8 +55,9 @@ def review(lines, out, pending):
                 value = value[:start] + d["corrected"] + value[start+len(old):]
                 totals["corrections"] += 1
             span["text_reviewed"] = value
-            span["text_project"] = value.replace("ǥ", "G")
+            span["text_project"] = project(value)
             totals["restored_ǥ"] += span["text_restored"].count("ǥ")
+            totals["reviewed_Ǥ"] += value.count("Ǥ")
             totals["reviewed_ǥ"] += value.count("ǥ")
             totals["ordinals"] += value.count("2º")
             totals["unresolved"] += value.count("º") - value.count("2º")

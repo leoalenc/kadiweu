@@ -34,13 +34,16 @@ It adds two fields to every span and recomputes them from text on each run.
 Only U+00BA with glyph 130 in the four BRBSILSophia styles becomes
 U+01E5. U+006F stays intact. Times New Roman º after a digit is an
 ordinal in this edition. All other unmatched º characters stay intact
-and enter the review queue. Project spelling maps ǥ to G after NFC.
+and enter the review queue. For š with GID 203 in Sophia Bold or Bold Italic the
+restored spelling is Ǥ. The reviewed spelling retains case. Both barred
+letters map to ASCII G in text_project, so use the other fields to recover
+case. The ten additional sophia_glyph_203 events bring the total to 11,029.
 Portuguese metalanguage, hyphens, spaces and font attributes remain
 available unchanged. No reordering, translation or segmentation occurs.
 
 ## Audit and review
 
-The report contains source_sha256, counts and events. Each U+00BA event
+The report contains source_sha256, counts and events. Each U+00BA or restored U+0161 event
 records page (one-based), order and offset (zero-based span index and
 Python character index in text), xref, font, gid, original, result,
 project, reason and context. NFC changes, if any, are recorded for a

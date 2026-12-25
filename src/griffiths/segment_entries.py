@@ -3,6 +3,7 @@
 import argparse
 from collections import Counter
 import gzip
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -37,19 +38,12 @@ def fragments(page):
             yield make(start, end)
 
 
-def layout(page, furniture, mappings):
+def layout(page, furniture):
     n = page["page"]
     body, cuts = [], []
     for f in fragments(page):
-        if "š" in f["text"]:
-            s = page["spans"][f["span"]]
-            for i, ch in enumerate(f["text"], f["offsets"][0]):
-                if ch == "š" and (s["font"] != "BRBSILSophiaBold" or s["glyphs"][i][0] != 203):
-                    raise ValueError("Unrecognized š mapping")
-            f["source_text"] = f["text"]
-            f["text"] = f["text"].replace("š","Ǥ")
-            report_item = dict(page=n, span=f["span"], original=f["source_text"], reading=f["text"])
-            mappings.append(report_item)
+        if "š" in f["text"] and f["font"].startswith("BRBSILSophia"):
+            raise ValueError("Legacy reviewed trace. Regenerate normalization and editorial review (#197).")
         if f["y"] > 730 and f["text"] == str(n-5):
             furniture.append(dict(f, page=n, kind="folio"))
         elif round(f["size"]) == 16:
@@ -128,7 +122,7 @@ def annotate(line):
 def segment(pages, report):
     current = None
     for p in pages:
-        for line in layout(p,report["furniture"], report["mappings"]):
+        for line in layout(p,report["furniture"]):
             annotate(line)
             if line["kind"] == "entry":
                 if current:
@@ -162,12 +156,57 @@ def section(path):
                 yield p
 
 
+RESOURCE = Path(__file__).resolve().parents[2] / "data/griffiths/resources/segmentation_adjudications.json"
+DECISIONS = {"check_label": "source_label_absent",
+             "exception": "source_typographical_exception",
+             "cross_column": "cross_column_confirmed",
+             "check_numbering": "source_numbering_irregularity"}
+
+
+def fingerprint(entry):
+    # Include text, typography and boundaries, excluding derived review fields.
+    content = {k: v for k, v in entry.items() if k != "review"}
+    payload = json.dumps(content, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(payload.encode("utf8")).hexdigest()
+
+
+def adjudicate(entries, resource, report):
+    if resource["source_sha256"] != SOURCE:
+        raise ValueError("Adjudications belong to a different PDF")
+    decisions = {}
+    for d in resource["decisions"]:
+        if (d["id"] in decisions or d["flag"] not in DECISIONS
+                or d["decision"] != DECISIONS[d["flag"]]):
+            raise ValueError("Invalid or duplicate decision for " + d["id"])
+        decisions[d["id"]] = d
+    report["adjudicated"] = {}
+    report["pending"] = {}
+    for e in entries:
+        key = e["id"]
+        d = decisions.pop(key, None)
+        if not d and not e["flags"]:
+            continue
+        if (d and d["segmentation_confirmed"] is True and d["headword"] == e["headword"]
+                and d["pdf_page"] == e["lines"][0]["page"] and e["flags"] == [d["flag"]]
+                and d["entry_sha256"] == fingerprint(e)):
+            e["review"] = dict(status="adjudicated", decision=d["decision"],
+                               note=d["note"], reviewer=resource["reviewer"],
+                               date=resource["review_date"])
+            report["adjudicated"][key] = d["decision"]
+        else:
+            reason = "changed_entry" if d else "new_flag"
+            e["review"] = dict(status="pending", reason=reason)
+            report["pending"][key] = reason
+    if decisions:
+        raise ValueError("Missing adjudicated IDs: " + ", ".join(sorted(decisions)))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source",type=Path)
     parser.add_argument("-o","--outdir",type=Path,required=True)
     args = parser.parse_args()
-    report = dict(furniture=[], mappings=[], source_sha256=SOURCE)
+    report = dict(furniture=[], source_sha256=SOURCE)
     entries = list(segment(section(args.source), report))
     stats = Counter()
     for e in entries:
@@ -193,6 +232,9 @@ def main():
         for l in e["lines"]:
             stats[l["kind"]] += 1
             stats.update(l["tags"])
+    adjudicate(entries, json.loads(RESOURCE.read_bytes()), report)
+    for status in ("adjudicated", "pending"):
+        stats[status] = len(report[status])
     report["counts"] = dict(stats)
     report["review"] = {e["id"]:e["flags"] for e in entries if e["flags"]}
     args.outdir.mkdir(parents=True,exist_ok=False)
@@ -204,10 +246,13 @@ def main():
         print("# Griffiths (2002) · Segmentation review\n", file=out)
         print("Provisional readings. PDF pages are one-based. Compare each block with the source before editing.\n",file=out)
         for e in entries:
-            if not e["flags"]:
+            if "review" not in e:
                 continue
             print("## " + e["headword"] + " · " + e["id"] + "\n",file=out)
-            print(", ".join(e["flags"]) + "\n",file=out)
+            r = e["review"]
+            print(r["status"] + " · " + r.get("decision", r.get("reason")) + "\n", file=out)
+            if "note" in r:
+                print(r["note"] + "\n", file=out)
             for l in e["lines"]:
                 print("- p. %d, col. %d · %s" % (l["page"],l["column"],l["text"]),file=out)
             print(file=out)

@@ -62,3 +62,12 @@ The inspection script passed all regression tests under both configurations.
 PyMuPDF 1.24.11 is the project's compatibility baseline.
 
 A comparison of the complete inventories generated with both PyMuPDF versions under Python 3.12.16 yielded identical results, apart from software version metadata.
+
+## Uppercase barred G (issue #197)
+
+In this edition glyph 203 in BRBSILSophiaBold and BRBSILSophiaBoldItalic
+renders as Ǥ (U+01E4) but extracts as š (U+0161). The rendered samples
+on PDF pages 67 and 230 confirm both styles. Six bold occurrences fall
+on pp. 59, 67 (two), 68 (two) and 85. Four bold italic occurrences fall
+on pp. 192, 195, 206 and 230. The inspector retains the raw code points.
+The normalizer checks the font, glyph ID and character together.

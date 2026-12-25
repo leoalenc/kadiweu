@@ -1,4 +1,4 @@
-import gzip
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -10,6 +10,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]/"src/griffiths"
 sys.path.insert(0,str(ROOT))
 import segment_entries as seg
+from preview_segments import preview
 
 
 def span(text, x, y, size, order):
@@ -22,7 +23,7 @@ class Segmentation(unittest.TestCase):
         pages = [dict(page=10,spans=[span("b",320,80,14,0),span("a",72,140,14,1),
                      span("B - b",290,190,16,2),span("c",72,240,14,3)]),
                  dict(page=11,spans=[span("d",80,90,11,0)])]
-        rows = list(seg.segment(pages,dict(furniture=[],mappings=[])))
+        rows = list(seg.segment(pages,dict(furniture=[])))
         self.assertEqual([e["headword"] for e in rows],["a","b","c"])
         self.assertEqual(rows[-1]["flags"],["cross_page"])
 
@@ -43,7 +44,25 @@ class Segmentation(unittest.TestCase):
         self.assertEqual(len(rows),3720)
         ids = [e["id"] for e in rows]
         self.assertEqual(ids,sorted(set(ids)))
-        self.assertEqual(len(report["mappings"]),6)
+        resource = json.loads(seg.RESOURCE.read_bytes())
+        expected = {d["id"]:d["decision"] for d in resource["decisions"]}
+        self.assertEqual(len(expected),16)
+        self.assertEqual(report["adjudicated"],expected)
+        self.assertEqual(report["pending"],{})
+        self.assertEqual({e["id"]:e["review"]["decision"] for e in rows if "review" in e},expected)
+        for e in rows:
+            if e["id"] in expected:
+                self.assertIn('data-status="adjudicated"', preview(e))
+            e.pop("review",None)
+        # Entire Phase 3 baseline, excluding only the retired local mapping metadata.
+        payload = json.dumps(rows,sort_keys=True,ensure_ascii=False).encode()
+        self.assertEqual(hashlib.sha256(payload).hexdigest(),"c5d9ec0579a044fcc3ed047982f67b12639e03c57efbbf8ef068eb1fbb10228b")
+        sample = next(e for e in rows if e["id"] in expected)
+        sample["lines"][0]["text"] += "!"
+        seg.adjudicate(rows,resource,report)
+        self.assertEqual(report["pending"],{sample["id"]:"changed_entry"})
+        self.assertIn('data-status="pending"',preview(sample))
+        sample["lines"][0]["text"] = sample["lines"][0]["text"][:-1]
         self.assertEqual([e["headword"] for e in rows if "check_numbering" in e["flags"]],["-idele"])
         self.assertEqual([m["number"] for e in rows if e["headword"]=="wetiǥa"
                           for m in e["sense_markers"]],[1,2])
