@@ -1,0 +1,167 @@
+{
+  "source_sha256": "95c5b4b6c9a4f8fd09a5df6b2caefd88cd4a09856c200c4aa802325eea6aaaf0",
+  "reviewer": "Leonel Figueiredo de Alencar",
+  "review_date": "2026-12-25",
+  "decisions": [
+    {
+      "id": "kbc-024-0144",
+      "headword": "anicina",
+      "pdf_page": 24,
+      "printed_page": 19,
+      "flag": "check_label",
+      "decision": "source_label_absent",
+      "segmentation_confirmed": true,
+      "note": "Preserve the absence of a grammatical label."
+    },
+    {
+      "id": "kbc-026-0155",
+      "headword": "anokateciǥida",
+      "pdf_page": 26,
+      "printed_page": 21,
+      "flag": "check_label",
+      "decision": "source_label_absent",
+      "segmentation_confirmed": true,
+      "note": "Preserve the absence of a grammatical label."
+    },
+    {
+      "id": "kbc-026-0175",
+      "headword": "anokijotece",
+      "pdf_page": 26,
+      "printed_page": 21,
+      "flag": "check_label",
+      "decision": "source_label_absent",
+      "segmentation_confirmed": true,
+      "note": "Preserve the absence of a grammatical label."
+    },
+    {
+      "id": "kbc-029-0072",
+      "headword": "atele",
+      "pdf_page": 29,
+      "printed_page": 24,
+      "flag": "check_label",
+      "decision": "source_label_absent",
+      "segmentation_confirmed": true,
+      "note": "Preserve the absence of a grammatical label."
+    },
+    {
+      "id": "kbc-035-0084",
+      "headword": "-bodigi",
+      "pdf_page": 35,
+      "printed_page": 30,
+      "flag": "exception",
+      "decision": "source_typographical_exception",
+      "segmentation_confirmed": true,
+      "note": "Retain the headword despite exceptional typography."
+    },
+    {
+      "id": "kbc-037-0025",
+      "headword": "daǥadia",
+      "pdf_page": 37,
+      "printed_page": 32,
+      "flag": "check_label",
+      "decision": "source_label_absent",
+      "segmentation_confirmed": true,
+      "note": "Preserve the absence of a grammatical label."
+    },
+    {
+      "id": "kbc-047-0051",
+      "headword": "eǥidiaaǥi",
+      "pdf_page": 47,
+      "printed_page": 42,
+      "flag": "check_label",
+      "decision": "source_label_absent",
+      "segmentation_confirmed": true,
+      "note": "Preserve the absence of a grammatical label."
+    },
+    {
+      "id": "kbc-047-0054",
+      "headword": "eǥidokee",
+      "pdf_page": 47,
+      "printed_page": 42,
+      "flag": "exception",
+      "decision": "source_typographical_exception",
+      "segmentation_confirmed": true,
+      "note": "Retain the headword despite exceptional typography."
+    },
+    {
+      "id": "kbc-057-0115",
+      "headword": "gaanteǥepidiǥijo",
+      "pdf_page": 57,
+      "printed_page": 52,
+      "flag": "check_label",
+      "decision": "source_label_absent",
+      "segmentation_confirmed": true,
+      "note": "Preserve the absence of a grammatical label."
+    },
+    {
+      "id": "kbc-057-0121",
+      "headword": "gaanteǥepitiǥijo",
+      "pdf_page": 57,
+      "printed_page": 52,
+      "flag": "check_label",
+      "decision": "source_label_absent",
+      "segmentation_confirmed": true,
+      "note": "Preserve the absence of a grammatical label."
+    },
+    {
+      "id": "kbc-073-0251",
+      "headword": "-idele",
+      "pdf_page": 73,
+      "printed_page": 68,
+      "flag": "check_numbering",
+      "decision": "source_numbering_irregularity",
+      "segmentation_confirmed": true,
+      "note": "Preserve brigar without a printed numeral. Treat sense 1 as implicit and senses 2 and 3 as explicit."
+    },
+    {
+      "id": "kbc-093-0132",
+      "headword": "jayogo",
+      "pdf_page": 93,
+      "printed_page": 88,
+      "flag": "exception",
+      "decision": "source_typographical_exception",
+      "segmentation_confirmed": true,
+      "note": "Preserve vestida in regular type after the bold definition saia comprida."
+    },
+    {
+      "id": "kbc-097-0013",
+      "headword": "lacipaǥawepodi",
+      "pdf_page": 97,
+      "printed_page": 92,
+      "flag": "check_label",
+      "decision": "source_label_absent",
+      "segmentation_confirmed": true,
+      "note": "Preserve the absence of a grammatical label."
+    },
+    {
+      "id": "kbc-121-0011",
+      "headword": "loxooxegi",
+      "pdf_page": 121,
+      "printed_page": 116,
+      "flag": "cross_column",
+      "decision": "cross_column_confirmed",
+      "segmentation_confirmed": true,
+      "note": "Attach caçula in regular type to the preceding definition o mais moço."
+    },
+    {
+      "id": "kbc-137-0154",
+      "headword": "nicooǥowepodi",
+      "pdf_page": 137,
+      "printed_page": 132,
+      "flag": "check_label",
+      "decision": "source_label_absent",
+      "segmentation_confirmed": true,
+      "note": "Preserve the absence of a grammatical label."
+    },
+    {
+      "id": "kbc-172-0025",
+      "headword": "xaanto",
+      "pdf_page": 172,
+      "printed_page": 167,
+      "flag": "cross_column",
+      "decision": "cross_column_confirmed",
+      "segmentation_confirmed": true,
+      "note": "Attach bold imagem ou ídolo and the Portuguese borrowing marker port to xaanto."
+    }
+  ]
+}
