@@ -7,3 +7,30 @@
 # Python bytecode and cache directories
 __pycache__/
 *.py[cod]
+
+# Griffiths (2002) — source PDF and generated lexical resources
+/data/griffiths/raw/
+/data/griffiths/extracted/
+/data/griffiths/normalized/
+/data/griffiths/reviewed/
+/data/griffiths/segmented/
+/data/griffiths/exports/
+/data/griffiths/reports/
+
+# Generated parser runs
+/data/generated/constituency/*-run/
+
+# Generated reports
+#/data/reports/det-token-sentences/
+#/data/reports/lexicon-stats/
+
+# Temporary treebank files
+/data/treebank/.empty-reference.*
+/data/treebank/*.local.conllu
+
+# Local compressed archives and backups
+*.tgz
+*.tar.gz
+
+# CorpusSearch temporary output
+/not-for-release/corpussearch/queries/*.out
