@@ -9,9 +9,11 @@ import re
 if __package__:
     from .normalize_orthography import SOURCE
     from .nominal import enrich
+    from .lexical_adjudications import apply, DECISIONS
 else:
     from normalize_orthography import SOURCE
     from nominal import enrich
+    from lexical_adjudications import apply, DECISIONS
 
 
 def digest(obj):
@@ -118,10 +120,15 @@ def parse(entry):
             uncertain("pending_segmentation",[0])
     if not lex["senses"]:
         uncertain("no_sense_identified",[0])
-    enrich(lex, runs, "griffiths-2002-"+entry["id"])
-    return dict(schema_version="1.1.0", id="griffiths-2002-"+entry["id"], source=source,
+    identifier = "griffiths-2002-"+entry["id"]
+    reviewed = {x["run"] for x in DECISIONS.get(identifier, {}).get("forms", [])}
+    enrich(lex, runs, identifier, reviewed)
+    row = dict(schema_version="1.2.0", id=identifier, source=source,
                 lexical=lex, segmentation_review=review, analysis=[], unresolved=problems,
                 parse_status="partial" if problems else "candidate")
+
+    apply(row)
+    return row
 
 
 def main():

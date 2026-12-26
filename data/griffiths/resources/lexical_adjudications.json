@@ -1,0 +1,266 @@
+{
+  "reviewer": "Leonel Figueiredo de Alencar",
+  "recorded_on": "2026-12-26",
+  "source_sha256": "95c5b4b6c9a4f8fd09a5df6b2caefd88cd4a09856c200c4aa802325eea6aaaf0",
+  "decisions": [
+    {
+      "id": "griffiths-2002-kbc-012-0037",
+      "headword": "-acilo",
+      "pdf_page": 12,
+      "printed_page": 7,
+      "expected_runs": [
+        "-acilo",
+        "vi",
+        "estar ferido",
+        "somente quando a pele está cortada"
+      ],
+      "justification": "The reciprocal gloss estar ferido identifies the verbal homonym. See also PDF pp. 200, 203 and 249."
+    },
+    {
+      "id": "griffiths-2002-kbc-012-0045",
+      "headword": "-acilo",
+      "pdf_page": 12,
+      "printed_page": 7,
+      "expected_runs": [
+        "-acilo",
+        "-acilodi",
+        "subst",
+        "masc",
+        "1",
+        "cabeça",
+        "2",
+        "chefe",
+        "cabeça de pessoa, capitão, chefe de festa ou",
+        "qualquer líder",
+        "-acilotidi",
+        "ferir"
+      ],
+      "justification": "The explanation covers both nominal senses. The line ferir is printed here but the reverse reference identifies the verb.",
+      "explanation": [
+        8,
+        9
+      ],
+      "interpretation": [
+        {
+          "sense": 1,
+          "text": "cabeça de pessoa"
+        },
+        {
+          "sense": 2,
+          "text": "capitão, chefe de festa ou qualquer líder"
+        }
+      ],
+      "reassign": {
+        "runs": [
+          10,
+          11
+        ],
+        "owner_id": "griffiths-2002-kbc-012-0037",
+        "target_id": "griffiths-2002-kbc-012-0065"
+      }
+    },
+    {
+      "id": "griffiths-2002-kbc-012-0065",
+      "headword": "-acilotidi",
+      "pdf_page": 12,
+      "printed_page": 7,
+      "expected_runs": [
+        "-acilotidi",
+        "vt",
+        "ferir",
+        "-acilo",
+        "estar ferido"
+      ],
+      "justification": "The gloss estar ferido distinguishes the verb from the noun.",
+      "forms": [
+        {
+          "run": 3,
+          "kind": "related_lexeme",
+          "target_id": "griffiths-2002-kbc-012-0037"
+        }
+      ]
+    },
+    {
+      "id": "griffiths-2002-kbc-073-0251",
+      "headword": "-idele",
+      "pdf_page": 73,
+      "printed_page": 68,
+      "expected_runs": [
+        "-idele",
+        "vi",
+        "brigar",
+        "2",
+        "combater",
+        "3",
+        "lutar",
+        "-ideleǥe",
+        "brigar com, lutar com"
+      ],
+      "justification": "Appendix A lists I and T paradigms. The reviewer identifies the applicative suffix independently of Griffiths’s transitivity labels.",
+      "forms": [
+        {
+          "run": 7,
+          "kind": "transitive_form",
+          "evidence": {
+            "section": "Appendix A",
+            "pdf_page": 286,
+            "printed_page": 281,
+            "labels": [
+              "I",
+              "T"
+            ]
+          }
+        }
+      ],
+      "analysis": {
+        "statement": "Applicativization of an intransitive base",
+        "evidence": "Reviewer analysis of -idele and -ideleǥe. Appendix A, p. 281, documents the valency contrast.",
+        "process": "applicativization",
+        "form_run": 7,
+        "suffix": "-ǥe",
+        "base_transitivity": "intransitive",
+        "derived_transitivity": "transitive",
+        "ud": {
+          "Voice": "Appl",
+          "applied_argument": "obj:appl"
+        }
+      }
+    },
+    {
+      "id": "griffiths-2002-kbc-126-0036",
+      "headword": "naǥana",
+      "pdf_page": 126,
+      "printed_page": 121,
+      "expected_runs": [
+        "naǥana",
+        "niǥinoa",
+        "dem  fem",
+        "essa",
+        "niǥina",
+        "(forma masc)",
+        "algo ou pessoa vindo",
+        "naǥanoda",
+        "(forma dim)"
+      ],
+      "justification": "Reciprocal gender annotations and matching second forms support a shared plural. The usage explanation covers the headword.",
+      "gender": "feminine",
+      "forms": [
+        {
+          "run": 1,
+          "kind": "plural"
+        },
+        {
+          "run": 4,
+          "kind": "inflectional_form",
+          "gender": "masculine",
+          "target_id": "griffiths-2002-kbc-141-0162",
+          "annotation": 5
+        },
+        {
+          "run": 7,
+          "kind": "diminutive",
+          "annotation": 8
+        }
+      ],
+      "explanation": [
+        6
+      ]
+    },
+    {
+      "id": "griffiths-2002-kbc-140-0164",
+      "headword": "nigotaǥa",
+      "pdf_page": 140,
+      "printed_page": 135,
+      "expected_runs": [
+        "nigotaǥa",
+        "nigotadi",
+        "subst  fem",
+        "cidade",
+        "ǥanigotaǥa",
+        "sua cidade",
+        "nigotakawaana",
+        "aldeia"
+      ],
+      "justification": "The reviewer identifies sua cidade as a possessed form. The separate entry for aldeia points back to cidade.",
+      "forms": [
+        {
+          "run": 4,
+          "kind": "possessed"
+        },
+        {
+          "run": 6,
+          "kind": "related_lexeme",
+          "target_id": "griffiths-2002-kbc-140-0192"
+        }
+      ]
+    },
+    {
+      "id": "griffiths-2002-kbc-140-0192",
+      "headword": "nigotakawaana",
+      "pdf_page": 140,
+      "printed_page": 135,
+      "expected_runs": [
+        "nigotakawaana",
+        "nigotakawaanatedi",
+        "subst  fem",
+        "aldeia",
+        "nigotaǥa",
+        "cidade"
+      ],
+      "justification": "The separate noun entry and reciprocal gloss cidade identify the related lexeme.",
+      "forms": [
+        {
+          "run": 4,
+          "kind": "related_lexeme",
+          "target_id": "griffiths-2002-kbc-140-0164"
+        }
+      ]
+    },
+    {
+      "id": "griffiths-2002-kbc-141-0162",
+      "headword": "niǥina",
+      "pdf_page": 141,
+      "printed_page": 136,
+      "expected_runs": [
+        "niǥina",
+        "niǥinoa",
+        "dem  masc",
+        "esse",
+        "naǥana",
+        "(forma fem)",
+        "coisa ou pessoa vindo ou crescendo,  tempo",
+        "vindo",
+        "niǥica",
+        "esse",
+        "niǥinoda",
+        "(forma dim)",
+        "carinhoso"
+      ],
+      "justification": "The feminine counterpart has the same plural. Preserve the distinct entry explanation. Carinhoso describes affectionate use of the diminutive.",
+      "gender": "masculine",
+      "forms": [
+        {
+          "run": 1,
+          "kind": "plural"
+        },
+        {
+          "run": 4,
+          "kind": "inflectional_form",
+          "gender": "feminine",
+          "target_id": "griffiths-2002-kbc-126-0036",
+          "annotation": 5
+        },
+        {
+          "run": 10,
+          "kind": "diminutive",
+          "annotation": 11,
+          "usage": 12
+        }
+      ],
+      "explanation": [
+        6,
+        7
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # Phase 4 · Griffiths (2002) Kadiwéu–Portuguese records
 
 The JSON Schema in data/griffiths/schema/entry.schema.json uses Draft
-2020-12. Version 1.1.0 describes one entry per UTF-8 JSONL line. Use
+2020-12. Version 1.2.0 describes one entry per UTF-8 JSONL line. Use
 the Phase 3 output regenerated after #197. Keep source and generated
 records local. Run the commands below from the repository root.
 
@@ -12,7 +12,9 @@ python3 -m venv "$HOME/.venvs/griffiths-schema"
 source "$HOME/.venvs/griffiths-schema/bin/activate"
 python -m pip install -r src/griffiths/requirements-schema.txt
 export GRIFFITHS_SEGMENTS="$PWD/data/griffiths/segmented/phase3/entries.jsonl"
-out=data/griffiths/segmented/phase4-1.1
+# Optional for the full-section regression test. Use the same Phase 3 input.
+export GRIFFITHS_BASELINE="$PWD/data/griffiths/segmented/phase4-1.1/lexicon.jsonl"
+out=data/griffiths/segmented/phase4-1.2
 python src/griffiths/parse_entries.py "$GRIFFITHS_SEGMENTS" -o "$out/lexicon.jsonl"
 python src/griffiths/validate_entries.py "$out/lexicon.jsonl" \
   --segments "$GRIFFITHS_SEGMENTS" --report "$out/validation.json"
@@ -61,18 +63,18 @@ of arrays in lexical.
   need adjudication. An unresolved target_id is null. No links are invented.
 - segmentation_review concerns the previous boundary decisions only.
   analysis is an independent array of attributed hypotheses with evidence
-  and status. It starts empty. An analysis may be added without changing
+  and status. It includes the reviewed applicative analysis for -idele. An analysis may be added without changing
   the source or the proposed lexical transcription.
 - partial indicates an explicit issue. For example, a gloss in regular
   type can remain in explanations_pt with gloss_pt null. Isolated punctuation
   stays visible through unresolved run references. candidate only means no
   such issue fired. Neither status constitutes manual approval.
 
-## Noun headers and Portuguese translations (1.1.0)
+## Noun headers and Portuguese translations
 
 Regenerate from the same reviewed Phase 3 segmentation. Check the path above
 against your own post-#197 output. The schema now requires lexical.morphology
-and the parser creates a fresh output. The schema checks 1.1.0 records only.
+and the parser creates a fresh output. The schema checks 1.2.0 records only.
 
 Griffiths (2002), printed pp. 3–4, describes the noun header and the marker
 (ger). A standalone subst token in a source label includes mixed labels such
@@ -97,10 +99,11 @@ adjectives with is_noun false. Other entries have null morphology.
   plural_scope directs attention to explanations such as the restriction
   of the second plural of libiwe to chifres. No sense is assigned by guess.
 - Each translated subordinate form carries gloss_pt and gloss_runs. The
-  examples array remains a parallel view of the same source occurrences.
+  examples array retains unresolved candidate pairs. Confirmed forms and
+  reassigned references no longer appear as candidate examples.
   Count once by entry ID and form run. Primary translations remain under
   senses. Do not manufacture translations for unglossed forms.
-- DECISIONS in nominal.py stores the reviewed distinction between
+- The lexical adjudication resource stores the reviewed distinction between
   ǥanigotaǥa (sua cidade) and nigotakawaana (aldeia) under nigotaǥa,
   plus the reciprocal entry link. Elsewhere, a Portuguese possessive cue
   only triggers possible_possessed. Such cues may be incidental and can
@@ -114,7 +117,7 @@ The validation report contains morphology_review keyed by ID and a separate
 link_candidates list. Inspect the referenced records alongside their
 source.runs. These flags are separate from unresolved structural issues.
 On the reviewed snapshot 496 entries have morphology flags, including 469
-with possession cues. There are 1,127 possible links by spelling. An entry
+with possession cues. There are 1,126 possible links by spelling. An entry
 can have more than one flag or link. Keep generated files local.
 
 ### Snapshot checks
@@ -126,11 +129,66 @@ can have more than one flag or link. Keep generated files local.
 | 2 | 116 | 65 |
 
 There are 1,825 nouns, 14 later candidates, 67 marked noun groups, five
-marked adjective groups and 2,890 translated forms. Of the 375 headers
+marked adjective groups and 2,890 original translation candidates. Of the 375 headers
 without an additional plural, 364 have no listing, one explicitly lacks
 a plural, three are plural-only and seven are marked as plural forms.
 One further plural headword has an additional plural. All 1,825 headers
 and their marker assignments match the preliminary inventory.
+
+## Phase 4.2 · Lexical adjudications (#198)
+
+The parser reads data/griffiths/resources/lexical_adjudications.json.
+Each decision is keyed by the full stable identifier. It records the expected
+source strings in order, PDF and printed pages, and a justification. Shared
+reviewer and recorded_on fields identify the reviewer and date entered in
+the resource. A mismatch aborts parsing and removes the incomplete output.
+Update a decision only after comparing the revised trace with the PDF.
+Keep the resource beside the source code in the repository layout.
+
+- **-acilo**, PDF 12. The noun keeps its entire explanation in
+  lexical.explanations_pt with runs 8 and 9. Only editorial.interpretation
+  distributes its wording over senses. The verb retains its own sense-level
+  explanation. The reference to -acilotidi belongs to the verb in the
+  corrected view. Its relation carries source_entry_id pointing to the noun.
+  Resolve runs 10 and 11 against that ID, never against the verb. The noun
+  records the destination under editorial.reassigned_to. The reverse link
+  from -acilotidi targets the verbal homonym. Corpus validation checks both
+  sides even if the records are reordered.
+- **-idele**, PDF 73. The first marker remains implicit. The transitive
+  form -ideleǥe cites Appendix A (PDF 286, printed 281). The analysis array
+  separately records the reviewer’s analysis of -ǥe and the UD mapping
+  Voice=Appl with obj:appl. This dictionary entry supplies no annotated
+  dependency token.
+- **naǥana / niǥina**, PDF 126 and 141. The lexical gender fields reflect
+  the source labels. Each headword links to its inflectional counterpart,
+  shares niǥinoa as plural, retains its own explanation, and attaches
+  (forma dim) to its diminutive. The usage note carinhoso on niǥinoda
+  has no translation field. No interpretation of (ger) is introduced.
+- **nigotaǥa / nigotakawaana**, PDF 140. Previous decisions are now in
+  the resource. The possessed form keeps sua cidade and the reciprocal
+  links retain their original stable identifiers.
+
+### Reproduction checks
+
+With GRIFFITHS_BASELINE set, test_all_entries compares all identifiers,
+source objects, unresolved items and segmentation decisions in order. It
+also compares subordinate Portuguese occurrences by source ID, form run,
+Portuguese run indices and literal text, including moved references and
+usage notes. Unset the variable to run without the old file.
+
+The 1.1.0 baseline is commit c3864fa. SHA-256 values for the matching JSONL
+files are listed below.
+
+```text
+81475363d6e7595865066bf4ebc9d1e2892c6cde1aa5d92f2a07d0527d395ca4  1.1.0
+ed5315e54b4273a500a9115e76e2031fd98a9af38450f1fa709eb053a9b41e3c  1.2.0
+```
+
+The 2,890 subordinate pairs yield 2,883 translation candidates, six
+confirmed translations (five form glosses plus one reassigned link) and
+one usage note. Count each source occurrence once. Primary senses are
+separate. Eight records carry decisions and three contain entry-level
+explanations. These figures describe this review pass only.
 
 ## Validation and limitations
 

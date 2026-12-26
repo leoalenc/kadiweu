@@ -10,9 +10,11 @@ from jsonschema import Draft202012Validator
 if __package__:
     from .parse_entries import parse
     from .nominal import enrich
+    from .lexical_adjudications import DECISIONS
 else:
     from parse_entries import parse
     from nominal import enrich
+    from lexical_adjudications import DECISIONS
 
 SCHEMA = Path(__file__).resolve().parents[2]/"data/griffiths/schema/entry.schema.json"
 
@@ -21,6 +23,25 @@ def validator():
     schema = json.loads(SCHEMA.read_bytes())
     Draft202012Validator.check_schema(schema)
     return Draft202012Validator(schema)
+
+
+def replay_reviewed(row):
+    """Rebuild the eight reviewed projections from their trace if no segments supplied.
+
+    These headers have no tag-dependent variant/synonym/reference relations.
+    Use --segments for exact source, tag and digest verification.
+    """
+    src = row["source"]
+    lines = []
+    for run in src["runs"]:
+        if run["line"] == len(lines):
+            lines.append(dict(page=run["page"],column=run["column"],tags=[],runs=[]))
+        if run["line"] != len(lines)-1:
+            raise ValueError("Unexpected source line order")
+        item = {k:run[k] for k in ("text","span","font","role","bold","italic","size")}
+        lines[-1]["runs"].append(dict(item,offsets=[run["start"],run["end"]]))
+    return parse(dict(id=src["segment_id"], headword=src["runs"][0]["text"],
+                      lines=lines, review=row["segmentation_review"]))
 
 
 def check(row, schema, original=None):
@@ -40,16 +61,39 @@ def check(row, schema, original=None):
         raise ValueError("Page mismatch")
     if any(r["end"]-r["start"] != len(r["text"]) for r in runs):
         raise ValueError("Bad character range")
+    reviewed = row["id"] in DECISIONS
+    expected = parse(original) if original is not None else None
+    if reviewed:
+        reference = expected or replay_reviewed(row)
+        for key in ("lexical","editorial"):
+            if row[key] != reference[key]:
+                raise ValueError("Adjudication mismatch in "+key)
+        if row["analysis"][:len(reference["analysis"])] != reference["analysis"]:
+            raise ValueError("Reviewed analysis mismatch")
+    elif row["editorial"] or lex["explanations_pt"] or "gender" in lex:
+        raise ValueError("Unregistered entry-level adjudication")
     covered = {0}
     for item in lex["forms"] + lex["labels"]:
         j = item["run"]
         if j>=len(runs) or runs[j]["text"]!=item["text"]:
             raise ValueError("Invalid form or label reference")
         covered.add(j)
-    for item in lex["senses"]+lex["notes"]+lex["examples"]+lex["relations"]+row["unresolved"]:
+    for form in lex["forms"]:
+        covered.update(form.get("gloss_runs",[]))
+        covered.update(form.get("annotation_pt",{}).get("runs",[]))
+        for note in form.get("usage_notes_pt",[]):
+            covered.update(note["runs"])
+    for record in row["editorial"]:
+        covered.update(record.get("runs",[]))
+    local = [r for r in lex["relations"] if "source_entry_id" not in r]
+    if len(local) != len(lex["relations"]) and not reviewed:
+        raise ValueError("Unregistered cross-entry reassignment")
+    for item in lex["senses"]+lex["notes"]+lex["examples"]+local+lex["explanations_pt"]+row["unresolved"]:
         covered.update(item["runs"])
     if covered!=set(range(len(runs))):
         raise ValueError("Unaccounted or invalid source run")
+    if len({p["runs"][0] for p in lex["examples"]}) != len(lex["examples"]):
+        raise ValueError("Duplicate translation pair")
     translated = set()
     forms = {f["run"]: f for f in lex["forms"]}
     for pair in lex["examples"]:
@@ -60,26 +104,26 @@ def check(row, schema, original=None):
                 or form.get("gloss_pt") != pair["pt"] or form.get("gloss_runs") != pt):
             raise ValueError("Translation mismatch")
         translated.update(pt)
-    if any(i not in translated for i,r in enumerate(runs) if r["role"]=="translation_candidate"):
-        raise ValueError("Detached translation")
-    if {j for j,f in forms.items() if "gloss_pt" in f} != {p["runs"][0] for p in lex["examples"]}:
-        raise ValueError("Detached gloss")
-    # Reconstruct the morphological projection even without the Phase 3 file.
-    original_kinds = {"form":"additional","related_form":"related","italic_form":"italic"}
-    projection = dict(headword=lex["headword"], examples=lex["examples"], notes=[], relations=[],
-                      forms=[dict(run=i,text=r["text"],kind=original_kinds[r["role"]])
-                             for i,r in enumerate(runs) if r["role"] in original_kinds
-                             and any(c.isalpha() for c in r["text"])])
-    enrich(projection, runs, row["id"])
-    if any(lex[k]!=projection[k] for k in ("morphology","forms")):
-        raise ValueError("Form or morphology mismatch")
+    if not reviewed:
+        if any(i not in translated for i,r in enumerate(runs) if r["role"]=="translation_candidate"):
+            raise ValueError("Detached translation")
+        if {j for j,f in forms.items() if "gloss_pt" in f} != {p["runs"][0] for p in lex["examples"]}:
+            raise ValueError("Detached gloss")
+        # Reconstruct the morphological projection even without the Phase 3 file.
+        original_kinds = {"form":"additional","related_form":"related","italic_form":"italic"}
+        projection = dict(headword=lex["headword"], examples=lex["examples"], notes=[], relations=[],
+                          forms=[dict(run=i,text=r["text"],kind=original_kinds[r["role"]])
+                                 for i,r in enumerate(runs) if r["role"] in original_kinds
+                                 and any(c.isalpha() for c in r["text"])])
+        enrich(projection, runs, row["id"])
+        if any(lex[k]!=projection[k] for k in ("morphology","forms")):
+            raise ValueError("Form or morphology mismatch")
     for sense in lex["senses"]:
         j = sense["marker"]
         if j is not None and (j not in sense["runs"] or runs[j]["role"]!="sense_number"
                               or str(sense["number"])!=runs[j]["text"]):
             raise ValueError("Sense marker mismatch")
-    if original is not None:
-        expected = parse(original)
+    if expected is not None:
         for key in expected:
             if key!="analysis" and row[key]!=expected[key]:
                 raise ValueError("Mismatch with Phase 3 derivation in "+key)
@@ -90,6 +134,7 @@ def audit(lines, originals=None):
     seen, targets = set(), set()
     counts, reasons, partial = Counter(),Counter(),{}
     review_queue = {}
+    moved, received = set(), set()
     headwords = defaultdict(list)
     candidates, confirmed = [], []
     pairs = zip_longest(lines, originals) if originals is not None else ((x,None) for x in lines)
@@ -111,10 +156,22 @@ def audit(lines, originals=None):
                 for form in lex["forms"]:
                     if form["kind"] in ("possible_possessed", "related"):
                         candidates.append((r["id"], form))
-                for rel in lex["relations"]:
-                    if rel["kind"] == "related_lexeme" and rel["status"] == "confirmed":
-                        confirmed.append((rel["source_text"], rel["target_id"]))
-            counts["translated_forms"] += sum("gloss_pt" in f for f in lex["forms"])
+            for action in r["editorial"]:
+                if "reassigned_to" in action:
+                    moved.add((r["id"],action["reassigned_to"],tuple(action["runs"])))
+            for rel in lex["relations"]:
+                if rel["status"] == "confirmed" and rel["target_id"]:
+                    confirmed.append((rel["source_text"],rel["target_id"]))
+                if "source_entry_id" in rel:
+                    received.add((rel["source_entry_id"],r["id"],tuple(rel["runs"])))
+                    counts["confirmed_translations"] += 1
+            for form in lex["forms"]:
+                counts["usage_notes"] += len(form.get("usage_notes_pt",[]))
+                if "gloss_pt" in form:
+                    key = "confirmed_translations" if form.get("status")=="confirmed" else "candidate_translations"
+                    counts[key] += 1
+            counts["entry_explanations"] += len(lex["explanations_pt"])
+            counts["adjudicated_entries"] += bool(r["editorial"])
             if morph:
                 if morph["is_noun"]:
                     counts["nouns"] += 1
@@ -132,6 +189,9 @@ def audit(lines, originals=None):
                 reasons.update(partial[r["id"]])
         except (ValueError,KeyError,TypeError,IndexError) as exc:
             raise ValueError("Line %d: %s"%(n,exc)) from exc
+    if moved != received:
+        raise ValueError("Missing source or destination of reassigned reference")
+    counts["translated_forms"] = counts["candidate_translations"] + counts["confirmed_translations"]
     if not seen or targets-seen:
         raise ValueError("Empty inventory or unresolved target IDs")
     if any(target not in headwords.get(word, []) for word,target in confirmed):

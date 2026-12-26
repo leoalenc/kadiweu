@@ -3,7 +3,7 @@
   "properties": {
     "schema_version": {
       "enum": [
-        "1.1.0"
+        "1.2.0"
       ]
     },
     "id": {
@@ -43,6 +43,12 @@
       "items": {
         "$ref": "#/$defs/analysis"
       }
+    },
+    "editorial": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/editorial"
+      }
     }
   },
   "required": [
@@ -53,7 +59,8 @@
     "segmentation_review",
     "parse_status",
     "unresolved",
-    "analysis"
+    "analysis",
+    "editorial"
   ],
   "additionalProperties": false,
   "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -145,7 +152,10 @@
             "plural",
             "possessed",
             "possible_possessed",
-            "related_lexeme"
+            "related_lexeme",
+            "inflectional_form",
+            "transitive_form",
+            "diminutive"
           ]
         },
         "gloss_pt": {
@@ -166,6 +176,56 @@
             "confirmed",
             "candidate"
           ]
+        },
+        "gender": {
+          "enum": [
+            "masculine",
+            "feminine"
+          ]
+        },
+        "target_id": {
+          "type": "string",
+          "pattern": "^griffiths-2002-kbc-[0-9]{3}-[0-9]{4,}$"
+        },
+        "annotation_pt": {
+          "$ref": "#/$defs/annotation"
+        },
+        "usage_notes_pt": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/annotation"
+          }
+        },
+        "evidence": {
+          "type": "object",
+          "properties": {
+            "section": {
+              "type": "string",
+              "minLength": 1
+            },
+            "pdf_page": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "printed_page": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "labels": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "section",
+            "pdf_page",
+            "printed_page",
+            "labels"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [
@@ -372,7 +432,8 @@
             "synonym",
             "variant",
             "related_form",
-            "related_lexeme"
+            "related_lexeme",
+            "inflectional_form"
           ]
         },
         "source_text": {
@@ -404,6 +465,14 @@
             "candidate",
             "confirmed"
           ]
+        },
+        "source_entry_id": {
+          "type": "string",
+          "pattern": "^griffiths-2002-kbc-[0-9]{3}-[0-9]{4,}$"
+        },
+        "gloss_pt": {
+          "type": "string",
+          "minLength": 1
         }
       },
       "required": [
@@ -413,7 +482,15 @@
         "target_id",
         "status"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "dependentRequired": {
+        "source_entry_id": [
+          "gloss_pt"
+        ],
+        "gloss_pt": [
+          "source_entry_id"
+        ]
+      }
     },
     "note": {
       "type": "object",
@@ -468,6 +545,44 @@
         "evidence": {
           "type": "string",
           "minLength": 1
+        },
+        "process": {
+          "type": "string",
+          "minLength": 1
+        },
+        "form_run": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "suffix": {
+          "type": "string",
+          "minLength": 1
+        },
+        "base_transitivity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "derived_transitivity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ud": {
+          "type": "object",
+          "properties": {
+            "Voice": {
+              "type": "string",
+              "minLength": 1
+            },
+            "applied_argument": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "Voice",
+            "applied_argument"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [
@@ -674,6 +789,18 @@
               "type": "null"
             }
           ]
+        },
+        "explanations_pt": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/annotation"
+          }
+        },
+        "gender": {
+          "enum": [
+            "masculine",
+            "feminine"
+          ]
         }
       },
       "required": [
@@ -684,7 +811,8 @@
         "examples",
         "relations",
         "notes",
-        "morphology"
+        "morphology",
+        "explanations_pt"
       ],
       "additionalProperties": false
     },
@@ -821,6 +949,91 @@
         "status_runs",
         "later_candidates",
         "review"
+      ],
+      "additionalProperties": false
+    },
+    "annotation": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "runs": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "text",
+        "runs"
+      ],
+      "additionalProperties": false
+    },
+    "editorial": {
+      "type": "object",
+      "properties": {
+        "decision_id": {
+          "type": "string",
+          "pattern": "^griffiths-2002-kbc-[0-9]{3}-[0-9]{4,}$"
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recorded_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "justification": {
+          "type": "string",
+          "minLength": 1
+        },
+        "interpretation": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "sense": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "sense",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "reassigned_to": {
+          "type": "string",
+          "pattern": "^griffiths-2002-kbc-[0-9]{3}-[0-9]{4,}$"
+        },
+        "runs": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "decision_id",
+        "reviewer",
+        "recorded_on",
+        "justification"
       ],
       "additionalProperties": false
     }

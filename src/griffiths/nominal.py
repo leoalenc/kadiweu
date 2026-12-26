@@ -5,16 +5,6 @@ LATER = re.compile(r'^\((?:forma antiga do plural|variação do plural|plural al
 STATUS = {'(não tem forma plural)': 'explicitly_absent', '(só forma plural)': 'plural_only',
           '(forma plural)': 'plural_form', '(formas plurais)': 'plural_form'}
 
-# Reviewed expression pairs, guarded by the exact headword, form and translation.
-CITY = 'griffiths-2002-kbc-140-0164'
-VILLAGE = 'griffiths-2002-kbc-140-0192'
-DECISIONS = {
-    (CITY, 'nigotaǥa', 'ǥanigotaǥa', 'sua cidade'): ('possessed', None),
-    (CITY, 'nigotaǥa', 'nigotakawaana', 'aldeia'): ('related_lexeme', VILLAGE),
-    (VILLAGE, 'nigotakawaana', 'nigotaǥa', 'cidade'): ('related_lexeme', CITY),
-}
-
-
 def morphology(runs):
     words = [r['text'].strip() for r in runs]
     labels = [i for i, r in enumerate(runs) if r['role'] == 'label']
@@ -83,7 +73,7 @@ def morphology(runs):
                 review=sorted(set(flags)))
 
 
-def enrich(lex, runs, identifier):
+def enrich(lex, runs, identifier, reviewed=()):
     morph = lex['morphology'] = morphology(runs)
     forms = {f['run']: f for f in lex['forms']}
     if morph:
@@ -103,17 +93,7 @@ def enrich(lex, runs, identifier):
             raise ValueError('Translation without a form in '+identifier)
         form = forms[j]
         form.update(gloss_pt=pair['pt'], gloss_runs=pair['runs'][1:])
-        key = (identifier, lex['headword'], pair['kbc'], pair['pt'])
-        if key in DECISIONS:
-            kind, target = DECISIONS[key]
-            form.update(kind=kind, status='confirmed')
-            for rel in list(lex['relations']):
-                if rel['runs'] == [j] and rel['kind']=='related_form':
-                    if target:
-                        rel.update(kind=kind, target_id=target, status='confirmed')
-                    else:
-                        lex['relations'].remove(rel)
-        elif morph and morph['is_noun'] and re.search(
+        if j not in reviewed and morph and morph['is_noun'] and re.search(
                 r'\b(?:meu|minha|meus|minhas|sua|seu|suas|seus|dele|dela|deles|delas|nosso|nossa|nossos|nossas)\b',
                 pair['pt'], re.I):
             form.update(kind='possible_possessed', status='candidate')
