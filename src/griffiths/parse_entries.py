@@ -8,8 +8,10 @@ import re
 
 if __package__:
     from .normalize_orthography import SOURCE
+    from .nominal import enrich
 else:
     from normalize_orthography import SOURCE
+    from nominal import enrich
 
 
 def digest(obj):
@@ -116,7 +118,8 @@ def parse(entry):
             uncertain("pending_segmentation",[0])
     if not lex["senses"]:
         uncertain("no_sense_identified",[0])
-    return dict(schema_version="1.0.0", id="griffiths-2002-"+entry["id"], source=source,
+    enrich(lex, runs, "griffiths-2002-"+entry["id"])
+    return dict(schema_version="1.1.0", id="griffiths-2002-"+entry["id"], source=source,
                 lexical=lex, segmentation_review=review, analysis=[], unresolved=problems,
                 parse_status="partial" if problems else "candidate")
 

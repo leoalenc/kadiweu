@@ -3,7 +3,7 @@
   "properties": {
     "schema_version": {
       "enum": [
-        "1.0.0"
+        "1.1.0"
       ]
     },
     "id": {
@@ -141,7 +141,30 @@
           "enum": [
             "additional",
             "related",
-            "italic"
+            "italic",
+            "plural",
+            "possessed",
+            "possible_possessed",
+            "related_lexeme"
+          ]
+        },
+        "gloss_pt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gloss_runs": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "candidate"
           ]
         }
       },
@@ -150,7 +173,15 @@
         "run",
         "kind"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "dependentRequired": {
+        "gloss_pt": [
+          "gloss_runs"
+        ],
+        "gloss_runs": [
+          "gloss_pt"
+        ]
+      }
     },
     "sense": {
       "type": "object",
@@ -340,7 +371,8 @@
             "reference",
             "synonym",
             "variant",
-            "related_form"
+            "related_form",
+            "related_lexeme"
           ]
         },
         "source_text": {
@@ -632,6 +664,16 @@
           "items": {
             "$ref": "#/$defs/note"
           }
+        },
+        "morphology": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/morphology"
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "required": [
@@ -641,7 +683,144 @@
         "senses",
         "examples",
         "relations",
-        "notes"
+        "notes",
+        "morphology"
+      ],
+      "additionalProperties": false
+    },
+    "plural": {
+      "type": "object",
+      "properties": {
+        "forms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "run": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "marker": {
+          "enum": [
+            null,
+            "(ger)",
+            "(plural alternativo)"
+          ]
+        },
+        "marker_runs": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "forms",
+        "run",
+        "marker",
+        "marker_runs"
+      ],
+      "additionalProperties": false
+    },
+    "later": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "run": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "marker": {
+          "type": "string",
+          "minLength": 1
+        },
+        "marker_runs": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "text",
+        "run",
+        "marker",
+        "marker_runs"
+      ],
+      "additionalProperties": false
+    },
+    "morphology": {
+      "type": "object",
+      "properties": {
+        "is_noun": {
+          "type": "boolean"
+        },
+        "label_run": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "headword": {
+          "type": "string",
+          "minLength": 1
+        },
+        "plurals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/plural"
+          }
+        },
+        "plural_status": {
+          "enum": [
+            "documented",
+            "not_listed",
+            "explicitly_absent",
+            "plural_only",
+            "plural_form"
+          ]
+        },
+        "status_runs": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "uniqueItems": true
+        },
+        "later_candidates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/later"
+          }
+        },
+        "review": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "is_noun",
+        "label_run",
+        "headword",
+        "plurals",
+        "plural_status",
+        "status_runs",
+        "later_candidates",
+        "review"
       ],
       "additionalProperties": false
     }
