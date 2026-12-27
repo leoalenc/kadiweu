@@ -21,7 +21,7 @@ def digest(obj):
     return hashlib.sha256(data.encode("utf8")).hexdigest()
 
 
-def parse(entry):
+def parse(entry, refinement=None):
     runs, groups, roles = [], [], []
     for n, line in enumerate(entry["lines"]):
         group = []
@@ -128,6 +128,12 @@ def parse(entry):
                 parse_status="partial" if problems else "candidate")
 
     apply(row)
+    if refinement:
+        if __package__:
+            from .refine_fields import refine
+        else:
+            from refine_fields import refine
+        return refine(row, readings=refinement=="readings")
     return row
 
 
@@ -135,6 +141,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("segments",type=Path)
     parser.add_argument("-o","--output",required=True,type=Path)
+    parser.add_argument("--refine", choices=("rules","readings"))
     args = parser.parse_args()
     args.output.parent.mkdir(parents=True,exist_ok=True)
     with args.segments.open(encoding="utf8") as src:
@@ -142,7 +149,7 @@ def main():
         try:
             with stream:
                 for line in src:
-                    print(json.dumps(parse(json.loads(line)),ensure_ascii=False,
+                    print(json.dumps(parse(json.loads(line), args.refine),ensure_ascii=False,
                                      separators=(",",":"),allow_nan=False),file=stream)
         except BaseException:
             args.output.unlink(missing_ok=True)

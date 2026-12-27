@@ -1,9 +1,13 @@
 {
   "type": "object",
+  "if": {"properties": {"schema_version": {"const": "1.3.0"}}},
+  "then": {"required": ["refinement"]},
+  "else": {"not": {"required": ["refinement"]}},
   "properties": {
+    "refinement": {"enum": ["rules", "readings"]},
     "schema_version": {
       "enum": [
-        "1.2.0"
+        "1.2.0", "1.3.0"
       ]
     },
     "id": {

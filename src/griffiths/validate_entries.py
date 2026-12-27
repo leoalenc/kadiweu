@@ -62,8 +62,15 @@ def check(row, schema, original=None):
     if any(r["end"]-r["start"] != len(r["text"]) for r in runs):
         raise ValueError("Bad character range")
     reviewed = row["id"] in DECISIONS
-    expected = parse(original) if original is not None else None
-    if reviewed:
+    refined = row["schema_version"] == "1.3.0"
+    if refined != ("refinement" in row) or (refined and original is None):
+        raise ValueError("Refined records require refinement mode and --segments")
+    expected = parse(original, row.get("refinement")) if original is not None else None
+    if refined:
+        for key in expected:
+            if row[key] != expected[key]:
+                raise ValueError("Refinement mismatch in "+key)
+    elif reviewed:
         reference = expected or replay_reviewed(row)
         for key in ("lexical","editorial"):
             if row[key] != reference[key]:
@@ -75,7 +82,9 @@ def check(row, schema, original=None):
     covered = {0}
     for item in lex["forms"] + lex["labels"]:
         j = item["run"]
-        if j>=len(runs) or runs[j]["text"]!=item["text"]:
+        if j>=len(runs) or (runs[j]["text"]!=item["text"] and not (
+                refined and j+1<len(runs) and runs[j+1]["text"]==")"
+                and item["text"]==runs[j]["text"]+")")):
             raise ValueError("Invalid form or label reference")
         covered.add(j)
     for form in lex["forms"]:
@@ -100,11 +109,13 @@ def check(row, schema, original=None):
         first, *pt = pair["runs"]
         form = forms.get(first)
         if (not form or not pt or pair["kbc"] != form["text"]
-                or pair["pt"] != " ".join(runs[j]["text"] for j in pt)
+                or (pair["pt"] != " ".join(runs[j]["text"] for j in pt)
+                    and not (refined and form.get("usage_notes_pt")
+                             and runs[pt[0]]["text"].startswith(pair["pt"]+"  (")))
                 or form.get("gloss_pt") != pair["pt"] or form.get("gloss_runs") != pt):
             raise ValueError("Translation mismatch")
         translated.update(pt)
-    if not reviewed:
+    if not reviewed and not refined:
         if any(i not in translated for i,r in enumerate(runs) if r["role"]=="translation_candidate"):
             raise ValueError("Detached translation")
         if {j for j,f in forms.items() if "gloss_pt" in f} != {p["runs"][0] for p in lex["examples"]}:
