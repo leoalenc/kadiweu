@@ -4,7 +4,7 @@ Run `bash src/griffiths/evaluate_refinements.sh` at the repository root.
 Use the same Phase 3 segments, reviewed pages and frozen proposals used to
 build the pilot. Set `GRIFFITHS_SEGMENTS`, `GRIFFITHS_REVIEWED` and
 `GRIFFITHS_PILOT_PROPOSALS` if their locations differ from the script defaults.
-Place griffiths-pilot-assisted-v3.json under data/griffiths/reports/phase5/assisted/.
+Place griffiths-pilot-assisted-v4.json under data/griffiths/reports/phase5/assisted/.
 Keep all outputs local. Each run creates a fresh directory.
 
 Without --refine the converter still emits the frozen 1.2.0 baseline.
@@ -15,16 +15,17 @@ neither the pilot reference nor the cohort. The scorer uses both.
 
 | Mode | Targeted | Stratified | Total exact fields | Partial records out of 3,720 |
 | --- | ---: | ---: | ---: | ---: |
-| Baseline | 32 | 42 | 74 | 19 |
-| rules | 37 | 47 | 84 | 8 |
-| readings | 49 | 50 | 99 | 4 |
+| Baseline | 31 | 42 | 73 | 19 |
+| rules | 38 | 47 | 85 | 8 |
+| readings | 50 | 50 | 100 | 4 |
 
 The character and boundary checks each matched 100/100. This is a
 development sample with assisted review. The counts measure agreement,
 including deliberate editorial choices. Estimate generalization separately
 on unseen entries. Keep the final 100-match gate in test_pilot.py unchanged.
-Use pilot.py score for interim results. The remaining mismatch is abaciǥegi,
-whose reference retains a detached feminine marker.
+Use pilot.py score for interim results. The v4 reference attaches the feminine marker to abaciǥe under
+abaciǥegi. Set GRIFFITHS_PILOT_REFERENCE to the archived v3 file to
+reproduce the earlier 74, 84 and 99 matches.
 
 ## Evidence and scope
 

@@ -6,7 +6,7 @@ pilot="$base/reports/phase5"
 segments=${GRIFFITHS_SEGMENTS:-"$base/segmented/phase3-197/entries.jsonl"}
 reviewed=${GRIFFITHS_REVIEWED:-"$base/reviewed/reviewed-197.jsonl.gz"}
 proposals=${GRIFFITHS_PILOT_PROPOSALS:-"$pilot/proposals.json"}
-reference="$pilot/assisted/griffiths-pilot-assisted-v3.json"
+reference=${GRIFFITHS_PILOT_REFERENCE:-"$pilot/assisted/griffiths-pilot-assisted-v4.json"}
 for file in "$segments" "$reviewed" "$proposals" "$reference"; do
     if [[ ! -f "$file" ]]; then
         echo "Missing input $file. See docs/griffiths/refinements.md" >&2
