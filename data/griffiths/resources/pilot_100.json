@@ -1,0 +1,617 @@
+[
+  {
+    "id": "griffiths-2002-kbc-010-0003",
+    "group": "targeted",
+    "reason": "Limites e exceções",
+    "label": "vt"
+  },
+  {
+    "id": "griffiths-2002-kbc-010-0177",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-012-0037",
+    "group": "targeted",
+    "reason": "Adjudicação lexical",
+    "label": "vi"
+  },
+  {
+    "id": "griffiths-2002-kbc-012-0045",
+    "group": "targeted",
+    "reason": "Adjudicação lexical",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-012-0065",
+    "group": "targeted",
+    "reason": "Adjudicação lexical",
+    "label": "vt"
+  },
+  {
+    "id": "griffiths-2002-kbc-012-0146",
+    "group": "stratified",
+    "reason": "outros",
+    "label": "conj"
+  },
+  {
+    "id": "griffiths-2002-kbc-015-0163",
+    "group": "targeted",
+    "reason": "Ortografia",
+    "label": "adj"
+  },
+  {
+    "id": "griffiths-2002-kbc-020-0132",
+    "group": "stratified",
+    "reason": "vt",
+    "label": "vt"
+  },
+  {
+    "id": "griffiths-2002-kbc-023-0012",
+    "group": "stratified",
+    "reason": "outros",
+    "label": "frase"
+  },
+  {
+    "id": "griffiths-2002-kbc-023-0122",
+    "group": "stratified",
+    "reason": "loc",
+    "label": "loc"
+  },
+  {
+    "id": "griffiths-2002-kbc-024-0089",
+    "group": "targeted",
+    "reason": "Análise parcial",
+    "label": "subst",
+    "observation": "Verifique se “pessoa desanimada” é a glosa e se o parêntese de “(forma fem)” foi preservado."
+  },
+  {
+    "id": "griffiths-2002-kbc-024-0144",
+    "group": "targeted",
+    "reason": "Limites e exceções",
+    "label": "sem rótulo"
+  },
+  {
+    "id": "griffiths-2002-kbc-026-0175",
+    "group": "targeted",
+    "reason": "Limites e exceções",
+    "label": "sem rótulo"
+  },
+  {
+    "id": "griffiths-2002-kbc-031-0185",
+    "group": "targeted",
+    "reason": "Variação de fala",
+    "label": "adv"
+  },
+  {
+    "id": "griffiths-2002-kbc-032-0067",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-033-0050",
+    "group": "targeted",
+    "reason": "Ortografia",
+    "label": "cont"
+  },
+  {
+    "id": "griffiths-2002-kbc-035-0084",
+    "group": "targeted",
+    "reason": "Limites e exceções",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-036-0042",
+    "group": "stratified",
+    "reason": "adv",
+    "label": "adv"
+  },
+  {
+    "id": "griffiths-2002-kbc-037-0213",
+    "group": "stratified",
+    "reason": "vi",
+    "label": "vi"
+  },
+  {
+    "id": "griffiths-2002-kbc-038-0252",
+    "group": "stratified",
+    "reason": "vi",
+    "label": "vi"
+  },
+  {
+    "id": "griffiths-2002-kbc-039-0101",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-043-0154",
+    "group": "targeted",
+    "reason": "Análise parcial",
+    "label": "subst",
+    "observation": "O texto “o que se deita com outro” aparece em tipo regular. Avalie se constitui a glosa."
+  },
+  {
+    "id": "griffiths-2002-kbc-047-0054",
+    "group": "targeted",
+    "reason": "Limites e exceções",
+    "label": "adv"
+  },
+  {
+    "id": "griffiths-2002-kbc-052-0041",
+    "group": "stratified",
+    "reason": "pro",
+    "label": "pro"
+  },
+  {
+    "id": "griffiths-2002-kbc-053-0184",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-056-0183",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-058-0148",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-058-0259",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-062-0064",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-062-0128",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-063-0050",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-066-0203",
+    "group": "targeted",
+    "reason": "Ortografia",
+    "label": "subst",
+    "observation": "A grafia ǥomaadotaadi segue a correção editorial aprovada para a p. 66."
+  },
+  {
+    "id": "griffiths-2002-kbc-067-0121",
+    "group": "targeted",
+    "reason": "Ortografia",
+    "label": "nome"
+  },
+  {
+    "id": "griffiths-2002-kbc-068-0131",
+    "group": "stratified",
+    "reason": "adj",
+    "label": "adj"
+  },
+  {
+    "id": "griffiths-2002-kbc-070-0003",
+    "group": "stratified",
+    "reason": "vi",
+    "label": "vi"
+  },
+  {
+    "id": "griffiths-2002-kbc-071-0250",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-072-0018",
+    "group": "stratified",
+    "reason": "outros",
+    "label": "excl"
+  },
+  {
+    "id": "griffiths-2002-kbc-073-0219",
+    "group": "stratified",
+    "reason": "dem",
+    "label": "dem"
+  },
+  {
+    "id": "griffiths-2002-kbc-073-0251",
+    "group": "targeted",
+    "reason": "Adjudicação lexical",
+    "label": "vi"
+  },
+  {
+    "id": "griffiths-2002-kbc-078-0285",
+    "group": "stratified",
+    "reason": "vi",
+    "label": "vi"
+  },
+  {
+    "id": "griffiths-2002-kbc-079-0118",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-079-0239",
+    "group": "stratified",
+    "reason": "vt",
+    "label": "vt"
+  },
+  {
+    "id": "griffiths-2002-kbc-082-0269",
+    "group": "targeted",
+    "reason": "Análise parcial",
+    "label": "vt",
+    "observation": "A forma impressa -owoce(tege) perde o parêntese final em forms, examples e relations."
+  },
+  {
+    "id": "griffiths-2002-kbc-083-0227",
+    "group": "stratified",
+    "reason": "vt",
+    "label": "vt"
+  },
+  {
+    "id": "griffiths-2002-kbc-085-0232",
+    "group": "targeted",
+    "reason": "Ortografia",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-088-0056",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-090-0038",
+    "group": "stratified",
+    "reason": "vi",
+    "label": "vi"
+  },
+  {
+    "id": "griffiths-2002-kbc-091-0204",
+    "group": "stratified",
+    "reason": "vt",
+    "label": "vt"
+  },
+  {
+    "id": "griffiths-2002-kbc-091-0210",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-093-0132",
+    "group": "targeted",
+    "reason": "Limites e exceções",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-095-0180",
+    "group": "targeted",
+    "reason": "Análise parcial",
+    "label": "pro",
+    "observation": "“dando ênfase” descreve o uso ou traduz a entrada?"
+  },
+  {
+    "id": "griffiths-2002-kbc-097-0013",
+    "group": "targeted",
+    "reason": "Limites e exceções",
+    "label": "sem rótulo"
+  },
+  {
+    "id": "griffiths-2002-kbc-098-0077",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-100-0228",
+    "group": "targeted",
+    "reason": "Sinônimo",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-101-0013",
+    "group": "targeted",
+    "reason": "Análise parcial",
+    "label": "adj",
+    "observation": "Confira a distinção entre “pegado” e a continuação explicativa."
+  },
+  {
+    "id": "griffiths-2002-kbc-103-0155",
+    "group": "stratified",
+    "reason": "adv",
+    "label": "adv"
+  },
+  {
+    "id": "griffiths-2002-kbc-106-0247",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "subst",
+    "observation": "A nota menciona o segundo plural e a acepção “chifre”. Verifique as duas associações."
+  },
+  {
+    "id": "griffiths-2002-kbc-109-0094",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-111-0186",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "subst",
+    "observation": "Confira o marcador (ger) dividido entre trechos e o escopo de “moço”."
+  },
+  {
+    "id": "griffiths-2002-kbc-114-0115",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-114-0175",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-116-0087",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-117-0088",
+    "group": "stratified",
+    "reason": "adj",
+    "label": "adj"
+  },
+  {
+    "id": "griffiths-2002-kbc-117-0185",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-119-0211",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-120-0138",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-121-0011",
+    "group": "targeted",
+    "reason": "Limites e exceções",
+    "label": "subst",
+    "observation": "A última linha passa à coluna seguinte. Confira a posição de “caçula”."
+  },
+  {
+    "id": "griffiths-2002-kbc-121-0207",
+    "group": "targeted",
+    "reason": "Análise parcial",
+    "label": "loc",
+    "observation": "“aonde” está em tipo regular e ficou sem gloss_pt."
+  },
+  {
+    "id": "griffiths-2002-kbc-122-0108",
+    "group": "targeted",
+    "reason": "Ortografia",
+    "label": "cond"
+  },
+  {
+    "id": "griffiths-2002-kbc-123-0175",
+    "group": "stratified",
+    "reason": "vt",
+    "label": "vt"
+  },
+  {
+    "id": "griffiths-2002-kbc-126-0036",
+    "group": "targeted",
+    "reason": "Adjudicação lexical",
+    "label": "dem"
+  },
+  {
+    "id": "griffiths-2002-kbc-126-0053",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "dem",
+    "observation": "Compare com niǥini (82). Avalie o plural compartilhado e o escopo da explicação."
+  },
+  {
+    "id": "griffiths-2002-kbc-126-0200",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-130-0237",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-131-0203",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-133-0160",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-137-0154",
+    "group": "targeted",
+    "reason": "Limites e exceções",
+    "label": "sem rótulo"
+  },
+  {
+    "id": "griffiths-2002-kbc-140-0019",
+    "group": "targeted",
+    "reason": "Polissemia",
+    "label": "vt"
+  },
+  {
+    "id": "griffiths-2002-kbc-140-0164",
+    "group": "targeted",
+    "reason": "Adjudicação lexical",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-140-0192",
+    "group": "targeted",
+    "reason": "Adjudicação lexical",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-141-0162",
+    "group": "targeted",
+    "reason": "Adjudicação lexical",
+    "label": "dem"
+  },
+  {
+    "id": "griffiths-2002-kbc-141-0182",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "dem",
+    "observation": "Compare com naǥani (72). Verifique se (forma fem) está ligada à forma correta."
+  },
+  {
+    "id": "griffiths-2002-kbc-142-0094",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-148-0076",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-149-0125",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-156-0048",
+    "group": "targeted",
+    "reason": "Plural e morfologia",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-159-0182",
+    "group": "targeted",
+    "reason": "Ortografia",
+    "label": "conj",
+    "observation": "“2º significado usado quando tem alternativos” está em relations como variante. A referência explícita é à acepção 2."
+  },
+  {
+    "id": "griffiths-2002-kbc-159-0208",
+    "group": "stratified",
+    "reason": "vi",
+    "label": "vi"
+  },
+  {
+    "id": "griffiths-2002-kbc-160-0201",
+    "group": "targeted",
+    "reason": "Ortografia",
+    "label": "vt",
+    "observation": "“2º significado pode ser achar alguém fazendo algo” está na acepção 3. O texto menciona a acepção 2."
+  },
+  {
+    "id": "griffiths-2002-kbc-161-0225",
+    "group": "stratified",
+    "reason": "vt",
+    "label": "vt"
+  },
+  {
+    "id": "griffiths-2002-kbc-164-0015",
+    "group": "stratified",
+    "reason": "núm",
+    "label": "núm"
+  },
+  {
+    "id": "griffiths-2002-kbc-164-0191",
+    "group": "targeted",
+    "reason": "Empréstimo",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-165-0136",
+    "group": "stratified",
+    "reason": "outros",
+    "label": "cond"
+  },
+  {
+    "id": "griffiths-2002-kbc-165-0248",
+    "group": "stratified",
+    "reason": "vt",
+    "label": "vt"
+  },
+  {
+    "id": "griffiths-2002-kbc-168-0013",
+    "group": "stratified",
+    "reason": "vt",
+    "label": "vt"
+  },
+  {
+    "id": "griffiths-2002-kbc-168-0152",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-172-0025",
+    "group": "targeted",
+    "reason": "Limites e exceções",
+    "label": "subst",
+    "observation": "A glosa continua na segunda coluna. Confira também a indicação port."
+  },
+  {
+    "id": "griffiths-2002-kbc-172-0123",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-172-0184",
+    "group": "stratified",
+    "reason": "subst",
+    "label": "subst"
+  },
+  {
+    "id": "griffiths-2002-kbc-175-0030",
+    "group": "targeted",
+    "reason": "Limites e exceções",
+    "label": "subst"
+  }
+]
