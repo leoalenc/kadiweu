@@ -290,6 +290,12 @@
             }
           ]
         },
+        "equivalents_pt": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/annotation"}
+        },
         "explanations_pt": {
           "type": "array",
           "items": {
@@ -504,6 +510,7 @@
             "speaker",
             "historical",
             "general_plural",
+            "plural_note",
             "loan",
             "note"
           ]

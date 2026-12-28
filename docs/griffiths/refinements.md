@@ -36,9 +36,9 @@ complement, and follow an explicit ordinal in an explanation. The phrase
 ninioxadi and nawodigijegi. An annotation alone supplies no gloss.
 Source typography and Portuguese wording remain available in source.runs.
 
-Readings adds 12 candidate decisions guarded by ID, headword and full
+Readings adds 30 source-specific readings guarded by ID, headword and full
 segment digest. A changed segment stops conversion for reassessment.
-These include 10 pilot cases and two additional entries. The readings
+These include 10 pilot cases and 20 additional entries. The readings
 are provisional and do not count as new human adjudications.
 
 - Reverse-index evidence (PDF pages) guides the gloss boundaries for
@@ -72,7 +72,7 @@ accuracy for all 3,720 entries.
   supports the link. Preserve “comer” and “maneira de pássaro” separately.
 
 The resulting readings.jsonl SHA-256 is
-`5142cc156d1257363814ee35293de75cfb18ff59fbf2d32d7f7b883ab21d8094`.
+`cdd9d7ce2f186f37ffccf32fd680c69e521c6c136ad93592bda8faac285c8a42`.
 
 
 ## Physical lines and logical fields
@@ -110,3 +110,44 @@ derived roles before individual readings.
 The frozen 1.2.0 projection and source trace are unchanged. General rules
 replace seven individual readings. The five additional pilot matches
 are in the targeted sample. No gain in independent accuracy is inferred.
+
+## Follow-up on the 33 flagged entries
+
+The audit flags describe the source and persist after correction. In dictionary
+order, positions 1, 3, 9, 11, 13, 15, 19, 20, 22, 25, 27, 28 and 30 received
+candidate readings. That first pass changed only those 13 records. Only position 32 belongs to
+the pilot, so the whole-section regression test checks all 13 changes.
+
+- PDF 26 and 117 contain annotations split across runs.
+- PDF 55, 82 and 106 pair Portuguese text with a subordinate form or
+  expression. The following plural comment on 106 is a separate note.
+- Reverse-index pages 215, 197, 196, 222, 236, 235, 193 and 222 support
+  the gloss boundaries on pages 40, 69, 99, 111, 135, 148, 149 and 155
+  respectively. The commas on 69 and 111 follow the index. All physical
+  source runs keep the printed wording.
+- Positions 2, 6, 14, 17, 21 and 23 were resolved below. The remaining 14 flagged readings stand.
+
+The general rules remain unchanged. The readings projection retains
+3,720 structurally complete entries, including 5,337 subordinate forms,
+3,169 relations and 2,932 translated forms.
+
+## Six editorial decisions approved on 28 December 2026
+
+The readings projection has 4,415 senses. Entry IDs and source runs remain
+unchanged. The six decisions are tested separately from the assisted pilot.
+
+- A. -dinati(ta) has an additional unnumbered sense after sense 2.
+  Keep the pomada example with sense 2. No printed numeral is supplied.
+- B. eemoda retains one sense with the complete usage explanation.
+- C, D and F. The single senses of japayo and malekidata and sense 2 of
+  lélaǥa each have two Portuguese equivalents.
+- E. liniogo keeps “fim de tempo ou espaço” in sense 2. A separate
+  plural_note records the comment about the second plural. Both use
+  part of run 10, which remains intact in the trace.
+
+The optional sense field `equivalents_pt` is an ordered array of at least
+two objects with `text` and `runs`. When present, use that list for lookup.
+Its first item repeats `gloss_pt` for compatibility. Do not count it twice.
+Absence means that equivalents have not been separately encoded. Commas
+alone never trigger a split. This additive extension keeps the 1.3.0 version
+label. Use the updated schema for validation.

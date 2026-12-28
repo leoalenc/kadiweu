@@ -143,3 +143,93 @@ class Refinement(unittest.TestCase):
         self.assertEqual(row['source'],parse(e)['source'])
         e['lines'][-1]['runs'][-1]['size'] = 12
         self.assertFalse(parse(e,'rules')['lexical']['examples'])
+
+    @unittest.skipUnless(os.getenv('GRIFFITHS_SEGMENTS'), 'Set GRIFFITHS_SEGMENTS')
+    def test_layout_audit_readings(self):
+        glosses = {
+            '-dinaxilake(tibece)': 'movimentar-se sem poder controlar',
+            'ǥonowienoǥodi': 'encarregado, chefe de posto',
+            'lamenaǥaneǥegi(tema)': 'divertimento dele (contra ele)',
+            'linagi': 'pescoço, nuca',
+            'nibatadi': 'tronco de árvore',
+            'nitiiǥa': 'tinta preta para cerâmica',
+            'niweewe': 'cupim de vaca',
+            'notanigi': 'pessoa ou coisa rejeitada, desprezada',
+        }
+        pairs = {
+            'etogo-wayo': ('wayo', 'ele voa'),
+            'libeyaceǥegi': ('libeyaceǥe', 'mulher feia'),
+            '-ilecati(tece)': ('-ilecatitibigimece liboonaǥadi', 'engrandecer'),
+        }
+        wanted = set(glosses) | set(pairs) | {'anodiotibece', 'loiigi'}
+        found = set()
+        with open(os.environ['GRIFFITHS_SEGMENTS'], encoding='utf8') as stream:
+            for line in stream:
+                e = json.loads(line)
+                h = e['headword']
+                if h not in wanted:
+                    continue
+                found.add(h)
+                row = parse(e, 'readings')
+                self.assertEqual(row['source'], parse(e, 'rules')['source'])
+                lex = row['lexical']
+                if h in glosses:
+                    self.assertEqual(lex['senses'][-1]['gloss_pt'], glosses[h])
+                elif h in pairs:
+                    kbc, pt = pairs[h]
+                    self.assertIn((kbc, pt), [(p['kbc'], p['pt']) for p in lex['examples']])
+                    self.assertNotIn(pt, [f['text'] for f in lex['forms']])
+                    self.assertNotIn(pt, lex['senses'][-1]['explanations_pt'])
+                elif h=='anodiotibece':
+                    self.assertEqual(lex['forms'][0]['annotation_pt']['text'],
+                                     '(forma por pessoa não-Kadiwéu)')
+                    self.assertEqual(len(lex['forms']), 2)
+                else:
+                    self.assertEqual(lex['notes'][0]['runs'], [9,10,11])
+        self.assertEqual(found, wanted)
+
+    @unittest.skipUnless(os.getenv('GRIFFITHS_SEGMENTS'), 'Set GRIFFITHS_SEGMENTS')
+    def test_six_reviewed_decisions(self):
+        pairs = {'japayo': (1, ['papaia', 'mamão']),
+                 'lélaǥa': (2, ['brabo', 'com raiva']),
+                 'malekidata': (1, ['início', 'primeiro tempo'])}
+        wanted = set(pairs) | {'-dinati(ta)', 'eemoda', 'liniogo'}
+        found = set()
+        schema = validator()
+        with open(os.environ['GRIFFITHS_SEGMENTS'], encoding='utf8') as stream:
+            for line in stream:
+                entry = json.loads(line)
+                h = entry['headword']
+                if h not in wanted:
+                    continue
+                found.add(h)
+                row = parse(entry, 'readings')
+                check(row, schema, entry)
+                lex = row['lexical']
+                senses = lex['senses']
+                if h in pairs:
+                    count, words = pairs[h]
+                    self.assertEqual(len(senses), count)
+                    s = senses[-1]
+                    self.assertEqual(s['gloss_pt'], words[0])
+                    self.assertFalse(s['explanations_pt'])
+                    self.assertEqual([v['text'] for v in s['equivalents_pt']], words)
+                    for v in s['equivalents_pt']:
+                        self.assertEqual(v['text'], ' '.join(
+                            row['source']['runs'][i]['text'] for i in v['runs']))
+                    s['equivalents_pt'].pop()
+                    with self.assertRaises(ValueError):
+                        check(row, schema, entry)
+                elif h=='-dinati(ta)':
+                    self.assertEqual([s['number'] for s in senses], [1, 2, None])
+                    self.assertEqual(senses[-1]['numbering'], 'unnumbered')
+                    self.assertEqual(senses[1]['explanations_pt'], ['p.ex. pomada;'])
+                    self.assertEqual(senses[2]['gloss_pt'], 'receber uma pessoa mas de má vontade')
+                elif h=='eemoda':
+                    self.assertEqual(len(senses), 1)
+                    self.assertEqual(senses[0]['explanations_pt'], ['atitude  humilde - eu sou apenas'])
+                else:
+                    self.assertEqual(senses[1]['explanations_pt'], ['fim de tempo ou espaço'])
+                    self.assertEqual(lex['notes'][-1]['kind'], 'plural_note')
+                    self.assertEqual(lex['notes'][-1]['runs'], [10,11])
+        self.assertEqual(found, wanted)

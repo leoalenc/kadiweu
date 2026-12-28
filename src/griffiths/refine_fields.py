@@ -105,6 +105,24 @@ def refine(row, readings=False):
 
 # Candidate readings bound to the exact segmented input, including layout.
 READINGS = {
+    'griffiths-2002-kbc-040-0124': ('-dinati(ta)', '9eff9ac5dff204bc93d343c6a57530269f4b1fd01f3e0bf3d1b79415bccc7417'),
+    'griffiths-2002-kbc-093-0104': ('japayo', 'a850869dffe6c028f6ac3d4258a80f76a3f94960c57c7a5a3477f9d38b72e33e'),
+    'griffiths-2002-kbc-104-0082': ('lélaǥa', 'b4ac21bcdcc17f5e5847d24c0d44a14369f4b903df32143ce1a45e4b941f0a01'),
+    'griffiths-2002-kbc-112-0018': ('liniogo', '17f91c9306f4ac3a5634b7cfa67a9932f3082ab120e3d5cf07f460d3b35ee23f'),
+    'griffiths-2002-kbc-121-0195': ('malekidata', 'b39c3c54238689d3b9fd6c9704c611e0a6b075af8c45d1e741ed92804d722505'),
+    'griffiths-2002-kbc-026-0140': ('anodiotibece', 'a72207ec0fb393aa8456de27536c3ed39aeb08f645a6a2040c42f2fa7ca11e10'),
+    'griffiths-2002-kbc-040-0155': ('-dinaxilake(tibece)', '4a99c5173f448ac59d8d4e31078f30da4e3400beacf24445a38dac3222c3e5cc'),
+    'griffiths-2002-kbc-055-0165': ('etogo-wayo', 'd076b931c150f98856f741cc3bd0481d044b2e2baf9d074f2d946a9374a10c40'),
+    'griffiths-2002-kbc-069-0070': ('ǥonowienoǥodi', '599731af201b91fb11f1c7d1cfa353a36ad857f5550bb5a5b7d8fe1e2ddb4312'),
+    'griffiths-2002-kbc-082-0013': ('-ilecati(tece)', '01358e97ec3f6141ccc441653e07b819ee8ccfa96ca5d851eef0cab87ced99c4'),
+    'griffiths-2002-kbc-099-0056': ('lamenaǥaneǥegi(tema)', '11e61043b447cf9e6606d0cf6410f3cc3018ee67be8e5696328b96e5785e4ea3'),
+    'griffiths-2002-kbc-106-0079': ('libeyaceǥegi', '64eb9ace2a5b11c5208d1e42257e47d5dc864d2f037f0a114ee52f8d44a555c0'),
+    'griffiths-2002-kbc-111-0229': ('linagi', '9ea90d33ab9bbd72997cb5cbe15fbfb8f018ec273ad4605530929cf8ee63763d'),
+    'griffiths-2002-kbc-117-0119': ('loiigi', 'e8663fca1e44add7bcbe887265f6042c1e0245c579f5374fcbede9e9761929bc'),
+    'griffiths-2002-kbc-135-0283': ('nibatadi', '449e9643c495bee551cb31ddb43eaba9d6d86fda6bec27468ed2ab6ff7a31a02'),
+    'griffiths-2002-kbc-148-0023': ('nitiiǥa', '83aae2b184e28c84d2a058fd88e6e870ff9c9afc37c3f40e562c364b3cadcabd'),
+    'griffiths-2002-kbc-149-0025': ('niweewe', '1badc07ded5dbcc7bc5dc9e1a27a81833f8ec343d6662afffb17b8d86a86ea8e'),
+    'griffiths-2002-kbc-155-0235': ('notanigi', 'f4e6ffe005bb9c8219cc7ff077fd3c8248187c50000093d7e516ddf159850a46'),
     'griffiths-2002-kbc-152-0177': ('-noǥoja', 'ce7c864378b6daa12e58cf60733b2901001c04dad8b83ed785f6a1c8ca9263eb'),
     'griffiths-2002-kbc-035-0084': ('-bodigi', '1abe33cfaad9306ea009840986088aa3af32d8c1c7385adf0736a4d2fe41347b'),
     'griffiths-2002-kbc-068-0131': ('ǥonitiǥa', '292ad74cd91b6a8426c81a6c9ea7a82f7180d9631cb6a6bd1aaf0a07438109e2'),
@@ -134,7 +152,59 @@ def interpret(row, words):
         # Fail on drift in the upstream parser, even with unchanged source.
         row['unresolved'].remove(dict(reason=reason, runs=ids))
 
-    if h=='-noǥoja':
+    # Source-specific decisions from the 33-entry layout audit.
+    if h=='-dinati(ta)':
+        last.update(explanations_pt=[words[7]], runs=[5,6,7])
+        senses.append(dict(number=None, numbering='unnumbered', marker=None,
+                           gloss_pt=words[8], explanations_pt=[], runs=[8]))
+    elif h in ('japayo', 'lélaǥa', 'malekidata'):
+        # Only reviewed equivalents are separated. Never split on commas.
+        groups = {'japayo': [[3],[4]], 'lélaǥa': [[5],[6]],
+                  'malekidata': [[2],[3,4]]}[h]
+        last['equivalents_pt'] = [
+            dict(text=' '.join(words[i] for i in ids), runs=ids) for ids in groups]
+        last['explanations_pt'] = []
+    elif h=='liniogo':
+        # Run 10 contains the end of the explanation and start of the note.
+        end, note = words[10].split(', ', 1)
+        last.update(explanations_pt=[words[9]+' '+end], runs=[7,8,9,10])
+        lex['notes'].append(dict(kind='plural_note', text=note+' '+words[11],
+                                 runs=[10,11]))
+    elif h in ('-dinaxilake(tibece)', 'nibatadi', 'nitiiǥa', 'niweewe', 'notanigi'):
+        first.update(gloss_pt=' '.join(words[i] for i in first['runs']),
+                     explanations_pt=[])
+    elif h=='lamenaǥaneǥegi(tema)':
+        first.update(gloss_pt=words[3]+' '+words[4], explanations_pt=[words[5]])
+    elif h=='anodiotibece':
+        # One printed annotation interrupted at a lexical hyphen.
+        forms[:] = [f for f in forms if f['run'] not in (6,7)]
+        lex['relations'] = [r for r in lex['relations'] if r['runs']!=[7]]
+        form, = [f for f in forms if f['run']==5]
+        form['annotation_pt'] = dict(text=words[6]+words[7], runs=[6,7])
+    elif h in ('etogo-wayo', 'libeyaceǥegi', '-ilecati(tece)'):
+        j = {'etogo-wayo':4, 'libeyaceǥegi':8, '-ilecati(tece)':6}[h]
+        k = j+1
+        forms[:] = [f for f in forms if f['run']!=k]
+        form, = [f for f in forms if f['run']==j]
+        form.update(gloss_pt=words[k], gloss_runs=[k])
+        lex['examples'].append(dict(kbc=words[j], pt=words[k],
+                                    runs=[j,k], status='candidate'))
+        lex['examples'].sort(key=lambda pair: pair['runs'][0])
+        if h=='-ilecati(tece)':
+            detach(last,[k])
+        if h=='libeyaceǥegi':
+            # The following text identifies the second plural explicitly.
+            detach(last,[10])
+            lex['notes'].append(dict(kind='note', text=words[10], runs=[10]))
+    elif h=='loiigi':
+        lex['notes'] = [dict(kind='note', text=' '.join(words[9:12]), runs=[9,10,11])]
+    elif h=='linagi':
+        # Comma follows the Portuguese index on PDF 222.
+        first.update(gloss_pt=words[3]+', '+words[4], explanations_pt=[words[5]])
+    elif h=='ǥonowienoǥodi':
+        # The index on PDF 197 groups both equivalents under one heading.
+        last.update(gloss_pt=words[6]+', '+words[7], explanations_pt=[words[10]])
+    elif h=='-noǥoja':
         # The reciprocal entry on PDF 159 confirms both the hyphen and gloss.
         name = words[4]+words[5]
         forms[:] = [dict(text=name, run=4, kind='related', gloss_pt=words[6],
