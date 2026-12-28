@@ -21,6 +21,32 @@ def digest(obj):
     return hashlib.sha256(data.encode("utf8")).hexdigest()
 
 
+def logical_roles(runs, roles, groups):
+    """Adjust the derived roles only. Preserve physical lines and PDF roles."""
+    result = roles.copy()
+    # An unnumbered initial gloss may be regular 12 pt. Stop before an
+    # explanation in smaller type or any intervening grammatical material.
+    if "label" in roles and "sense_number" not in roles and "gloss" not in roles:
+        j = roles.index("label") + 1
+        while j < len(runs) and roles[j] == "label":
+            j += 1
+        while (j < len(runs) and roles[j] == "explanation"
+               and round(runs[j]["size"]) == 12 and not runs[j]["italic"]):
+            result[j] = "gloss"
+            j += 1
+
+    # A smaller bold gloss beside a subordinate form belongs to that form.
+    for ids in groups:
+        if len(ids) < 2:
+            continue
+        i, j = ids[:2]
+        if (roles[i] == "related_form" and roles[j] == "gloss"
+                and runs[j]["bold"] and round(runs[j]["size"]) == 11
+                and "gloss" in roles[:i]):
+            result[j] = "translation_candidate"
+    return result
+
+
 def parse(entry, refinement=None):
     runs, groups, roles = [], [], []
     for n, line in enumerate(entry["lines"]):
@@ -36,6 +62,8 @@ def parse(entry, refinement=None):
                 role = "gloss"
             roles.append(role)
         groups.append(group)
+    if refinement and "griffiths-2002-"+entry["id"] not in DECISIONS:
+        roles = logical_roles(runs, roles, groups)
     pages = sorted({r["page"] for r in runs})
     source = dict(pdf_sha256=SOURCE, segment_sha256=digest(entry), segment_id=entry["id"],
                   pdf_pages=pages, printed_pages=[p-5 for p in pages], runs=runs)

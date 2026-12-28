@@ -82,3 +82,64 @@ class Refinement(unittest.TestCase):
                 if e['headword'] in ('ninioxadi','nawodigijegi'):
                     self.assertIn('forma fem significa',lex['explanations_pt'][0]['text'])
         self.assertEqual(found,set(READINGS))
+
+    @unittest.skipUnless(os.getenv('GRIFFITHS_SEGMENTS'),'Set GRIFFITHS_SEGMENTS')
+    def test_final_four(self):
+        expected = {'apolicaǥanaǥademigi','atematikaneǥegi','joaniǥiniaa','-noǥoja'}
+        seen = set()
+        schema = validator()
+        with open(os.environ['GRIFFITHS_SEGMENTS'],encoding='utf8') as stream:
+            for line in stream:
+                e = json.loads(line)
+                h = e['headword']
+                if h not in expected:
+                    continue
+                seen.add(h)
+                row = parse(e,'readings')
+                check(row,schema,e)
+                self.assertEqual(row['parse_status'],'candidate')
+                self.assertFalse(row['unresolved'])
+                lex = row['lexical']
+                sense, = lex['senses']
+                if h=='joaniǥiniaa':
+                    self.assertIsNone(sense['gloss_pt'])
+                    self.assertEqual(lex['explanations_pt'][0]['text'],'dando ênfase')
+                    self.assertEqual(lex['forms'][0]['gloss_pt'],'foi esse')
+                elif h=='-noǥoja':
+                    f, = lex['forms']
+                    self.assertEqual(f['text'],'-oǥojaka')
+                    self.assertEqual(f['gloss_pt'],'comer na maneira de pássaro')
+                    self.assertEqual(lex['relations'][0]['runs'],[4,5])
+                    self.assertEqual(sense['gloss_pt'],'comer')
+                    self.assertEqual(sense['explanations_pt'],['maneira de pássaro'])
+                else:
+                    self.assertTrue(any(f.get('gender')=='feminine' for f in lex['forms']))
+                    self.assertEqual((sense['gloss_pt'],sense['explanations_pt']),
+                        ('contador',['de histórias']) if h=='atematikaneǥegi' else ('cavaleiro',[]))
+        self.assertEqual(seen,expected)
+
+    def test_regular_gloss_after_label(self):
+        e = sample(('abc','head'),('xyz','form'),('subst masc','label'),
+                   ('um','explanation'),('dois','explanation'),('nota','explanation'))
+        # Put the header on two lines and wrap the gloss across two more.
+        runs = [r for line in e['lines'] for r in line['runs']]
+        for r in runs[3:5]:
+            r['size'] = 12
+        baseline = parse(e)
+        row = parse(e,'rules')
+        self.assertEqual(row['source'],baseline['source'])
+        self.assertIsNone(baseline['lexical']['senses'][0]['gloss_pt'])
+        s, = row['lexical']['senses']
+        self.assertEqual((s['gloss_pt'],s['explanations_pt']),('um dois',['nota']))
+        runs[3]['size'] = 11
+        self.assertIsNone(parse(e,'rules')['lexical']['senses'][0]['gloss_pt'])
+
+    def test_related_gloss_on_same_line(self):
+        e = sample(('abc','head'),('um','gloss'),('xyz','related_form'),('dois','gloss'))
+        e['lines'][-1]['runs'][-1]['bold'] = True
+        row = parse(e,'rules')
+        self.assertEqual(row['lexical']['senses'][0]['gloss_pt'],'um')
+        self.assertEqual(row['lexical']['forms'][0]['gloss_pt'],'dois')
+        self.assertEqual(row['source'],parse(e)['source'])
+        e['lines'][-1]['runs'][-1]['size'] = 12
+        self.assertFalse(parse(e,'rules')['lexical']['examples'])

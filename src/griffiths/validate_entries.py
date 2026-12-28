@@ -82,9 +82,15 @@ def check(row, schema, original=None):
     covered = {0}
     for item in lex["forms"] + lex["labels"]:
         j = item["run"]
-        if j>=len(runs) or (runs[j]["text"]!=item["text"] and not (
-                refined and j+1<len(runs) and runs[j+1]["text"]==")"
-                and item["text"]==runs[j]["text"]+")")):
+        if j>=len(runs):
+            raise ValueError("Invalid run index")
+        valid = {runs[j]["text"]}
+        if refined and j+1<len(runs) and item in lex["forms"]:
+            if runs[j+1]["text"]==")":
+                valid.add(runs[j]["text"]+")")
+            if runs[j]["text"]=="-" and runs[j+1]["role"]=="related_form":
+                valid.add("-"+runs[j+1]["text"])
+        if item["text"] not in valid:
             raise ValueError("Invalid form or label reference")
         covered.add(j)
     for form in lex["forms"]:
@@ -216,6 +222,7 @@ def audit(lines, originals=None):
             links.append(dict(entry=entry_id, run=form["run"], text=form["text"],
                               gloss_pt=form.get("gloss_pt"), kind=form["kind"],
                               possible_targets=matches))
+    counts.setdefault("partial", 0)
     return dict(link_candidates=links, morphology_review=review_queue, entries=len(seen), counts=counts, partial=partial,
                 reasons=reasons, compared_to_segments=originals is not None)
 

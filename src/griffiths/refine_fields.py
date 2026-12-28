@@ -105,16 +105,12 @@ def refine(row, readings=False):
 
 # Candidate readings bound to the exact segmented input, including layout.
 READINGS = {
-    'griffiths-2002-kbc-024-0089': ('anibadaaneǥegi', '099dffcd4f9c385584054d25adb24675b0add0a03fe2c235d79bf6f04e5bda8c'),
+    'griffiths-2002-kbc-152-0177': ('-noǥoja', 'ce7c864378b6daa12e58cf60733b2901001c04dad8b83ed785f6a1c8ca9263eb'),
     'griffiths-2002-kbc-035-0084': ('-bodigi', '1abe33cfaad9306ea009840986088aa3af32d8c1c7385adf0736a4d2fe41347b'),
-    'griffiths-2002-kbc-043-0154': ('dinoomatewamigi', 'bcc29b6b8b0121ad039f6144f99965b330d7e061939d599ca32e8d78dfc606b0'),
     'griffiths-2002-kbc-068-0131': ('ǥonitiǥa', '292ad74cd91b6a8426c81a6c9ea7a82f7180d9631cb6a6bd1aaf0a07438109e2'),
     'griffiths-2002-kbc-085-0232': ('iniotagodi(te)', '82c95490e5a65dbb8ba5adc85f37c907c5b9508c65ce9c53308c4cd6bb95a869'),
     'griffiths-2002-kbc-095-0180': ('joaniǥiniaa', '8ab95e8af1c96378aa10610a7074e8c5f6ed7b81b807a6f8b49bb46741c1d41b'),
-    'griffiths-2002-kbc-101-0013': ('lateka(tece)', 'cc4ed51eda260d8657eb92717cdfe629e1eb5db2b70096dc9c84ff9c4b01d5c5'),
     'griffiths-2002-kbc-111-0186': ('limeedi', '543ad86c4673af91cff6135f64671bf5c74bfa661f1e90ef8d9f023a717c9288'),
-    'griffiths-2002-kbc-119-0211': ('lotiidi', 'a9cdd7fd9c2ed916b20676e482683e7d0498456256b96945094aad36e3b48634'),
-    'griffiths-2002-kbc-121-0207': ('manataǥa', '23a871b77cb80813bbb3261881381a0d565cc54ea69354f2a7a7c2813007e00e'),
     'griffiths-2002-kbc-126-0053': ('naǥani', '9f3e5ccf0e963e575f08982d12e4a97156982f1f938e771d87c6da7c2bbfdc6a'),
     'griffiths-2002-kbc-140-0019': ('-nigiwogo', '267e3e029b264a06641303bf65fa70bc6c2143aca08bca17785cfbacf471b70e'),
     'griffiths-2002-kbc-141-0182': ('niǥini', '21f3480afd808e218fdd60dec0fc7e1b4946abd1b79c9a27739a6658a332ba3f'),
@@ -134,7 +130,20 @@ def interpret(row, words):
         raise ValueError('Stale candidate reading: '+row['id'])
     senses, forms = lex['senses'], lex['forms']
     first, last = senses[0], senses[-1]
-    if h in ('-bodigi', 'limeedi', 'nimeedi', '-nigiwogo'):
+    def resolve(reason, ids):
+        # Fail on drift in the upstream parser, even with unchanged source.
+        row['unresolved'].remove(dict(reason=reason, runs=ids))
+
+    if h=='-noǥoja':
+        # The reciprocal entry on PDF 159 confirms both the hyphen and gloss.
+        name = words[4]+words[5]
+        forms[:] = [dict(text=name, run=4, kind='related', gloss_pt=words[6],
+                         gloss_runs=[6], status='candidate')]
+        lex['relations'].append(dict(kind='related_form', source_text=name,
+            runs=[4,5], target_id='griffiths-2002-kbc-159-0208', status='candidate'))
+        lex['examples'].append(dict(kbc=name, pt=words[6], runs=[4,6], status='candidate'))
+        resolve('unassigned_run', [4])
+    elif h in ('-bodigi', 'limeedi', 'nimeedi', '-nigiwogo'):
         ids = last['runs'][-1:]
         gloss, = last['explanations_pt']
         detach(last, ids)
@@ -154,7 +163,10 @@ def interpret(row, words):
         lex['explanations_pt'].append(dict(text=words[i],runs=[i]))
         # Retain evidence for the unglossed placeholder sense.
         if h=='joaniǥiniaa':
+            # PDF 95 and 204 distinguish joaniǥinaa. No independent gloss
+            # is printed for joaniǥiniaa. Preserve the null and the evidence.
             first['explanations_pt'] = []
+            resolve('no_distinct_gloss', [2])
         else:
             detach(first, [i])
             forms[0]['kind']='plural'
@@ -163,10 +175,6 @@ def interpret(row, words):
             f['target_id']=target
             lex['relations'].insert(0,dict(kind=f['kind'],source_text=f['text'],
                 target_id=target,runs=[f['run']],status='candidate'))
-    elif h=='lotiidi':
-        first.update(gloss_pt=words[2],runs=[2])
-        forms[0].update(gloss_pt=words[4],gloss_runs=[4])
-        lex['examples'].append(dict(kbc=words[3],pt=words[4],runs=[3,4],status='candidate'))
     elif h=='iniotagodi(te)':
         gloss, note = words[10].split('  ',1)
         forms[-1].update(gloss_pt=gloss,gloss_runs=[10],
@@ -174,11 +182,5 @@ def interpret(row, words):
         lex['examples'][-1].update(pt=gloss,runs=[9,10])
     elif h=='-oxilece(ta)':
         first.update(gloss_pt=words[2],explanations_pt=[words[3]+words[4]])
-    else:
-        # Gloss boundaries supported by the reverse index (see documentation).
-        stop = {'anibadaaneǥegi':4, 'lateka(tece)':3, 'dinoomatewamigi':5,
-                'manataǥa':3, 'yagaagena':5}[h]
-        tail = ' '.join(words[i] for i in first['runs'] if i>=stop)
-        first.update(gloss_pt=' '.join(words[i] for i in first['runs'] if i<stop),
-                     explanations_pt=[tail] if tail else [])
-        row['unresolved']=[p for p in row['unresolved'] if p['reason']!='no_distinct_gloss']
+    elif h=='yagaagena':
+        first.update(gloss_pt=' '.join(words[i] for i in first['runs']), explanations_pt=[])
