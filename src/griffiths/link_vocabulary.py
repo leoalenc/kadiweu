@@ -157,13 +157,18 @@ def main():
     args = parser.parse_args()
     out = args.o
     check(not out.exists() and not out.is_symlink(), 'Choose a new output directory')
-    forward = missing.load(args.forward, missing.FORWARD)
+    # The corrected shared span changes the forward file only.
+    forward_sha = digest(args.forward)
+    check(forward_sha in (missing.FORWARD,
+                          'fd11ed1c6323fca32a3c6cfe1022fd272c471fe1930975224574ecb9a35d42c4'),
+          'Unexpected forward snapshot')
+    forward = missing.load(args.forward, forward_sha)
     reverse = missing.load(args.reverse, missing.REVERSE)
     inputs = {p.name:digest(p) for p in (missing.TABLE, forms.DECISIONS)}
     linked, backward, report = build(forward, reverse)
     check(inputs == {p.name:digest(p) for p in (missing.TABLE, forms.DECISIONS)},
           'Review tables changed during build')
-    report['inputs'] = dict(inputs, readings=missing.FORWARD, portuguese=missing.REVERSE)
+    report['inputs'] = dict(inputs, readings=forward_sha, portuguese=missing.REVERSE)
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out.parent) as tmp:
         stage = Path(tmp)/'edition'

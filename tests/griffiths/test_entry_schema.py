@@ -101,8 +101,16 @@ class SchemaTests(unittest.TestCase):
                 for key in ('id','source','segmentation_review','unresolved'):
                     self.assertEqual(old[key],new[key])
                 if not new['editorial']:
-                    self.assertEqual(dict(old['lexical'],explanations_pt=[]),new['lexical'])
+                    expected = dict(old['lexical'], explanations_pt=[])
+                    if new['id'] == 'griffiths-2002-kbc-027-0123':
+                        expected.update(headword='apakanigo',
+                                        forms=[dict(text='apakaxedi', run=0, kind='plural')])
+                    self.assertEqual(expected, new['lexical'])
             self.assertEqual(occurrences(baseline),occurrences(rows))
+        for row in rows:
+            lex = row['lexical']
+            if (lex['morphology'] or {}).get('is_noun'):
+                self.assertEqual(lex['headword'], lex['morphology']['headword'])
         self.assertEqual(report["entries"],3720)
         self.assertEqual(report["counts"]["partial"],19)
         self.assertEqual(sum(r["segmentation_review"] is not None for r in rows),16)
@@ -157,6 +165,36 @@ class NominalTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.schema=validator()
+
+    def test_shared_nominal_span(self):
+        entry = nominal_fixture('apakanigo apakaxedi', [])
+        entry['id'] = 'kbc-027-0123'
+        line = entry['lines'][0]
+        line['page'] = 27
+        line['runs'][0]['span'] = 123
+        line['runs'][2]['text'] = 'ema'
+        line['runs'][2]['offsets'] = [0,3]
+        original = deepcopy(entry)
+        for mode in (None, 'rules', 'readings'):
+            row = parse(entry, mode)
+            check(row, self.schema, entry)
+            self.assertEqual(entry, original)
+            self.assertEqual(row['source']['runs'][0]['text'], 'apakanigo apakaxedi')
+            lex = row['lexical']
+            self.assertEqual(lex['headword'], 'apakanigo')
+            self.assertEqual(lex['forms'], [dict(text='apakaxedi', run=0, kind='plural')])
+            self.assertEqual(lex['senses'][0]['gloss_pt'], 'ema')
+        for key, value in [('headword', 'apakanigo apakaxedi'), ('forms', [])]:
+            row = parse(entry)
+            row['lexical'][key] = value
+            with self.assertRaises(ValueError):
+                check(row, self.schema)
+
+    def test_multiword_control(self):
+        for head in ('duas palavras', 'apakanigo apakaxedi'):
+            lex = parse(nominal_fixture(head, []))['lexical']
+            self.assertEqual(lex['headword'], head)
+            self.assertEqual(lex['forms'], [])
 
     def project(self,*args,**kwargs):
         e=nominal_fixture(*args,**kwargs)

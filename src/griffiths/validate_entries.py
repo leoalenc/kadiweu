@@ -9,11 +9,11 @@ from jsonschema import Draft202012Validator
 
 if __package__:
     from .parse_entries import parse
-    from .nominal import enrich
+    from .nominal import enrich, merged_header
     from .lexical_adjudications import DECISIONS
 else:
     from parse_entries import parse
-    from nominal import enrich
+    from nominal import enrich, merged_header
     from lexical_adjudications import DECISIONS
 
 SCHEMA = Path(__file__).resolve().parents[2]/"data/griffiths/schema/entry.schema.json"
@@ -54,7 +54,11 @@ def check(row, schema, original=None):
     anchor = "kbc-%03d-%04d" % (h["page"],h["span"])
     if row["id"] != "griffiths-2002-"+anchor or src["segment_id"] != anchor:
         raise ValueError("Identifier disagrees with the first source span")
-    if lex["headword"] != h["text"] or h["role"] not in ("head","head_exception"):
+    merged = merged_header(runs)
+    morph = lex.get("morphology")
+    if morph and morph["is_noun"] and morph["headword"] != lex["headword"]:
+        raise ValueError("Nominal headwords disagree")
+    if lex["headword"] != (merged[0] if merged else h["text"]) or h["role"] not in ("head","head_exception"):
         raise ValueError("Headword mismatch")
     pages = sorted({r["page"] for r in runs})
     if pages!=src["pdf_pages"] or [p-5 for p in pages]!=src["printed_pages"]:
@@ -85,6 +89,10 @@ def check(row, schema, original=None):
         if j>=len(runs):
             raise ValueError("Invalid run index")
         valid = {runs[j]["text"]}
+        if j == 0 and merged:
+            if item.get("kind") != "plural":
+                raise ValueError("Invalid shared head run")
+            valid = {merged[1]}
         if refined and j+1<len(runs) and item in lex["forms"]:
             if runs[j+1]["text"]==")":
                 valid.add(runs[j]["text"]+")")

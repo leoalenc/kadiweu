@@ -5,6 +5,17 @@ LATER = re.compile(r'^\((?:forma antiga do plural|variação do plural|plural al
 STATUS = {'(não tem forma plural)': 'explicitly_absent', '(só forma plural)': 'plural_only',
           '(forma plural)': 'plural_form', '(formas plurais)': 'plural_form'}
 
+def merged_header(runs):
+    """PDF 27: both words share one span. Other multiword heads stay intact."""
+    first = runs[0]
+    if (first.get('page') == 27 and first.get('span') == 123
+            and first['role'] == 'head' and first['text'] == 'apakanigo apakaxedi'
+            and len(runs) > 1 and runs[1]['role'] == 'label'
+            and runs[1]['text'].split() == ['subst', 'masc']):
+        return tuple(first['text'].split())
+    return None
+
+
 def morphology(runs):
     words = [r['text'].strip() for r in runs]
     labels = [i for i, r in enumerate(runs) if r['role'] == 'label']
@@ -19,8 +30,9 @@ def morphology(runs):
         return None
     if noun is not None and ',' in words[stop]:
         flags.append('mixed_label')
-    if head == 'apakanigo apakaxedi':
-        head, form = head.split()
+    merged = merged_header(runs)
+    if merged:
+        head, form = merged
         groups.append(dict(forms=[form], run=0, marker=None, marker_runs=[]))
         flags.append('merged_head')
     elif ' ' in head:
@@ -75,6 +87,10 @@ def morphology(runs):
 
 def enrich(lex, runs, identifier, reviewed=()):
     morph = lex['morphology'] = morphology(runs)
+    if morph and 'merged_head' in morph['review']:
+        lex['headword'] = morph['headword']
+        plural, = morph['plurals'][0]['forms']
+        lex['forms'].insert(0, dict(text=plural, run=0, kind='plural'))
     forms = {f['run']: f for f in lex['forms']}
     if morph:
         for group in morph['plurals']:
