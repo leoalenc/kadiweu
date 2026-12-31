@@ -1,0 +1,10 @@
+id	match	file	uid	ud_id
+sena-2025-094-01	normalized_span	hil-data.json	529c167b-b3a7-40cc-af76-c7522719c6d4	hil-data-70
+sena-2025-094-01	normalized_span	van-data.json	235440ba-548e-4df6-8d9e-214cc8714f8f	van-data-16
+sena-2025-102-01	normalized_span	narratives/tycho/json/6ab93821fc2406c2f4b03a0a.c44d14b3d3f4.json	13e470a4-8f07-11e6-b457-90b11c409ded	
+sena-2025-107-01	normalized_span	narratives/tycho/json/6ab937c6fc2406c2f4b03a04.3761d1e5d948.json	27ce51fc-24ed-11e5-b0c8-94de80bbbd4a	
+sena-2025-109-01	normalized_span	narratives/tycho/json/6ab93821fc2406c2f4b03a0a.c44d14b3d3f4.json	13e0ee30-8f07-11e6-b457-90b11c409ded	
+sena-2025-116-01	normalized_span	narratives/tycho/json/6ab937c6fc2406c2f4b03a04.3761d1e5d948.json	27ce2ac0-24ed-11e5-b0c8-94de80bbbd4a	
+sena-2025-119-01	normalized_span	narratives/tycho/json/6ab93841fc2406c2f4b03a0c.72bce74e67df.json	4681db83-24ee-11e5-9df9-0015c53587a5	
+sena-2025-120-01	normalized_span	narratives/tycho/json/6ab93841fc2406c2f4b03a0c.72bce74e67df.json	4681db9d-24ee-11e5-9df9-0015c53587a5	
+sena-2025-121-01	normalized_span	narratives/tycho/json/6ab93821fc2406c2f4b03a0a.c44d14b3d3f4.json	13e0ee3a-8f07-11e6-b457-90b11c409ded	

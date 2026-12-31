@@ -1,0 +1,146 @@
+number	page	status	ids	note
+1	21	index_only		
+2	28	index_only		
+3	30	index_only		
+4	30	index_only		
+5	30	index_only		
+6	30	index_only		
+7	30	extracted	sena-2025-007-01	
+8	31	extracted	sena-2025-008-01	
+9	31	extracted	sena-2025-009-01	
+10	32	extracted	sena-2025-010-01	
+11	32	extracted	sena-2025-011-01	
+12	33	index_only		
+13	33	extracted	sena-2025-013-01|sena-2025-013-02	
+14	34	extracted	sena-2025-014-01	
+15	34	extracted	sena-2025-015-01	
+16	35	extracted	sena-2025-016-01	
+17	35	extracted	sena-2025-017-01|sena-2025-017-02	
+18	36	extracted	sena-2025-018-01	
+19	36	index_only		
+20	36	index_only		
+21	37	extracted	sena-2025-021-01	
+22	37	extracted	sena-2025-022-01	
+23	37	extracted	sena-2025-023-01	
+24	38	extracted	sena-2025-024-01	
+25	38	comparative		
+26	39	extracted	sena-2025-026-01|sena-2025-026-02	
+27	40	extracted	sena-2025-027-01|sena-2025-027-02	
+28	40	extracted	sena-2025-028-01	
+29	41	extracted	sena-2025-029-01|sena-2025-029-02	
+30	41	extracted	sena-2025-030-01|sena-2025-030-02	
+31	43	extracted	sena-2025-031-01	
+32	43	extracted	sena-2025-032-01	
+33	43	extracted	sena-2025-033-01	
+34	43	extracted	sena-2025-034-01	
+35	44	extracted	sena-2025-035-01|sena-2025-035-02	
+36	44	extracted	sena-2025-036-01|sena-2025-036-02	
+37	45	comparative		
+38	47	index_only		
+39	47	index_only		
+40	47	extracted	sena-2025-040-01	
+41	47	extracted	sena-2025-041-01	
+42	48	extracted	sena-2025-042-01	
+43	48	extracted	sena-2025-043-01	
+44	48	index_only		
+45	49	index_only		
+46	49	index_only		
+47	50	index_only		
+48	50	index_only		
+49	51	extracted	sena-2025-049-01	
+50	51	extracted	sena-2025-050-01	
+51	51	index_only		
+52	52	paradigm		iwaalo / iwaalepodi in the number table. Compare van-data-21 (#203).
+53	52	comparative		
+54	53	extracted	sena-2025-054-01|sena-2025-054-02|sena-2025-054-03|sena-2025-054-04	
+55	54	comparative		
+56	54	comparative		
+57	55	comparative		
+58	55	extracted	sena-2025-058-01	
+59	56	extracted	sena-2025-059-01	
+60	57	index_only		
+61	58	extracted	sena-2025-061-01	
+62	58	extracted	sena-2025-062-01	
+63	58	extracted	sena-2025-063-01	
+64	59	extracted	sena-2025-064-01	
+65	59	index_only		
+66	61	index_only		
+67	63	index_only		
+68	64	extracted	sena-2025-068-01	
+69	64	extracted	sena-2025-069-01	
+70	64	index_only		
+71	66	paradigm		Compare the discussion of human referents and -pi on p. 66 (#204).
+72	66	extracted	sena-2025-072-01|sena-2025-072-02	
+73	71	comparative		
+74	72	comparative		
+75	75	extracted	sena-2025-075-01	
+76	75	extracted	sena-2025-076-01	
+77	76	extracted	sena-2025-077-01|sena-2025-077-02	
+78	77	extracted	sena-2025-078-01|sena-2025-078-02	
+79	77	extracted	sena-2025-079-01	
+80	77	extracted	sena-2025-080-01	
+81	78	index_only		
+82	78	comparative		
+83	78	comparative		
+84	78	index_only		
+85	79	extracted	sena-2025-085-01|sena-2025-085-02	
+86	80	extracted	sena-2025-086-01|sena-2025-086-02	Adaptation. Sena supplies the analysis. Check ibie versus ibinie.
+87	80	extracted	sena-2025-087-01	
+88	80	extracted	sena-2025-088-01	Compare t glossed EP and waji glossed PL with Sandalo (1995), pp. 51–52 (#202).
+89	81	extracted	sena-2025-089-01	
+90	81	extracted	sena-2025-090-01	
+91	82	extracted	sena-2025-091-01	
+92	82	extracted	sena-2025-092-01	
+93	82	extracted	sena-2025-093-01	
+94	83	extracted	sena-2025-094-01	
+95	83	extracted	sena-2025-095-01	
+96	83	paradigm		See p. 83 for the proposed vowel spreading in na + gi.
+97	84	paradigm		Compare plural morphology after DIM with 98 and p. 84 n. 37.
+98	84	paradigm		Check whether p. 84 n. 37 on semantically bleached diminutives and pi applies to libinienigipi.
+99	85	comparative		
+100	86	extracted	sena-2025-100-01|sena-2025-100-02	
+101	87	extracted	sena-2025-101-01	
+102	88	extracted	sena-2025-102-01	
+103	88	extracted	sena-2025-103-01	
+104	88	extracted	sena-2025-104-01	
+105	89	extracted	sena-2025-105-01	
+106	91	extracted	sena-2025-106-01	
+107	91	extracted	sena-2025-107-01	
+108	92	extracted	sena-2025-108-01	
+109	92	extracted	sena-2025-109-01	
+110	92	extracted	sena-2025-110-01	
+111	93	extracted	sena-2025-111-01	Adnominal feminine singular. Compare 112 and the predicate in hil-data-1.
+112	93	extracted	sena-2025-112-01	Adnominal masculine singular. Check l-ibinie-na-gi against TBP splits (#203).
+113	93	extracted	sena-2025-113-01	
+114	93	extracted	sena-2025-114-01	
+115	94	extracted	sena-2025-115-01	
+116	94	extracted	sena-2025-116-01	
+117	94	extracted	sena-2025-117-01	
+118	94	extracted	sena-2025-118-01	
+119	95	extracted	sena-2025-119-01	
+120	95	extracted	sena-2025-120-01	
+121	95	extracted	sena-2025-121-01	
+122	96	extracted	sena-2025-122-01	
+123	96	extracted	sena-2025-123-01	
+124	96	extracted	sena-2025-124-01	
+125	96	extracted	sena-2025-125-01	
+126	97	extracted	sena-2025-126-01	
+127	97	extracted	sena-2025-127-01	Singular control for 128. Adnominal use.
+128	97	extracted	sena-2025-128-01	Plural demonstrative with default masculine and no overt gi on the modifier.
+129	100	comparative		
+130	100	comparative		
+131	101	comparative		
+132	101	comparative		
+133	101	comparative		
+134	102	comparative		
+135	103	index_only		
+136	104	extracted	sena-2025-136-01|sena-2025-136-02|sena-2025-136-03|sena-2025-136-04	
+137	105	index_only		
+138	106	index_only		
+139	106	index_only		
+140	106	index_only		
+141	107	index_only		
+142	108	index_only		
+143	109	index_only		
+144	110	extracted	sena-2025-144-01	
+145	111	extracted	sena-2025-145-01	

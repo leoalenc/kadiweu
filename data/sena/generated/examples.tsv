@@ -1,0 +1,112 @@
+id	number	page	form	segmentation	gloss	translation	source	notes	flags	review
+sena-2025-007-01	7	30	godawikajegi	god-awi-kan-je-gi	1.PL-caçar-VAL-NMLZ-SG.MASC	Nossa carne de caça	(GRIFFITHS, 2002; p.59)			pending
+sena-2025-008-01	8	31	nagajo elanigije	ng-a-jo el-anigi-je	DEM-FEM-CLF.NUM 3.POSS-planta-NMLZ	esta planta dele	(Novo testamento kadiwéu, p.195)			pending
+sena-2025-009-01	9	31	niginoa elanigijedi	ng-i-na-wa el-anigi-je-adi	DEM-MASC-CLF.NUM-PL 3.POSS-planta-NMLZ-PL	estas plantas dele	(Novo testamento kadiwéu, p.591)			pending
+sena-2025-010-01	10	32	ica lawikajetegi	i-ca l-awi-kan-je-te-gi	MASC-CLF.NUM 3.POSS-caçar-VAL-NMLZ-?-MASC	esta carne de caça (dele)	(Corpus kadiwéu - História das Enchentes)		check_typography	pending
+sena-2025-011-01	11	32	aninoa me godawikajetedi.	ane-i-na-wa me god-awi-kan-je-te-adi	REL-MASC-CLF.NUM-PL COMP 1.PL.POSS-caçar-VAL-NOM-?-PL	que estas carnes de caça	(Novo testamento kadiwéu, p.609)		check_typography	pending
+sena-2025-013-01	13	33	jogolagadi	j-gola-gad	1.sg.SUBJ-blind-[+cause]	8I betray him9	(SANDALO, 1996. p.18)11		check_typography	pending
+sena-2025-013-02	13	33	nogolagatakanegegi	n-gola-gad-kan-gegi	alnbl-blind-[+cause]-[-become]-[-cause]	adultery	(SANDALO, 1996. p.18)11			pending
+sena-2025-014-01	14	34	nigiwogo	n-i-giwogo	ANTP-EP-zombar	zombar	(GRIFFITHS, 2002. p.135)			pending
+sena-2025-015-01	15	34	agiwocaganegegi	a-giwogo-gan-e-ge-gi	?-zombar-VAL-EP-NMLZ-MASC	homem zombador	(GRIFFITHS, 2002. p.9)		check_typography	pending
+sena-2025-016-01	16	35	alaganegegi alaganege alaganagaga	alagan-e-ge-gi alagan-e-ge alagan-e-ge-ga	caluniar-EP-NMLZ-MASC caluniar-EP-NMLZ caluniar-EP-NMLZ-PL	caluniador caluniadora caluniadores	(GRIFFITHS, 2002; p.13)		parallel_forms	pending
+sena-2025-017-01	17	35	nowoogotakanegecajo	n-owoogo-ta-kan-e-ge-cajo	ANTP-pensar-?-VAL-EP-NMLZ-CLF.N	sábio/sábia	(GRIFFITHS, 2002; p. 152)		check_typography	pending
+sena-2025-017-02	17	35	nowoogotakanegecajoli	n-owoogo-ta-kan-e-ge-cajo-li	ANTP-pensar-?-VAL-EP-NMLZ-CLF.N-PL	sábios/sábias	(GRIFFITHS, 2002; p. 152)		check_typography	pending
+sena-2025-018-01	18	36	diginigina iwaalepodi alaganagaga	daga-ng-i-na iwaa-lo-p-adi alagan-e-ge-ga	NEG-DEM-MASC-CLF.NUM mulher-FEM-EP-PL caluniar-EP-NMLZ-PL	Estas mulheres não (são) caluniadoras	(Novo testamento kadiwéu; p. 531)			pending
+sena-2025-021-01	21	37	atematikanegegi	atemati-kan-e-ge-gi	contar história-VAL-EP-NMLZ-MASC	contador de história	(GRIFFITHS, 2002; p. 24)			pending
+sena-2025-022-01	22	37	netadicaganegecajo	n-etadicagan-e-ge-cajo	ANTP-dar soco-EP-NMLZ-CLF.N	Lutador	(GRIFFITHS, 2002; p. 129)			pending
+sena-2025-023-01	23	37	nemata	Ø-n-ema:n-t-e-wa	3SUBJ- antipassive-want/love-EP-3OBL-dative	8He/she loves him/her in a distance9	(SANDALO, 2009, p.31)		check_typography	pending
+sena-2025-024-01	24	38	Nigina netadicaganegecajo	Ng-i-na n-etadicagan-e-ge-cajo	DEM-MASC-CLF.NUM ANTP-dar soco-EP-NMLZ-CLF.N	Esse lutador	(Novo testamento kadiwéu, p.426)			pending
+sena-2025-026-01	26	39	ilikonegegi ilikonege	ili-kon-e-ge-gi ili-kon-e-ge	fuxicar-VAL-EP-NMLZ-MASC fuxicar-VAL-EP-NMLZ	fofoqueiro fofoqueira	(GRIFFITHS, 2002; p. 78)		parallel_forms	pending
+sena-2025-026-02	26	39	ilikonagaga	ili-kon-e-ge-ga	fuxicar- VAL-EP-NMLZ-PL	fofoqueiros(as)	(GRIFFITHS, 2002; p. 78)		parallel_forms	pending
+sena-2025-027-01	27	40	nowoogotakanegecajo	n-owoogo-ta-kan-e-ge-cajo	ANTP-pensar-?-VAL-EP-NMLZ-CLF.N	sábio/sábia	(GRIFFITHS, 2002; p. 152)		check_typography	pending
+sena-2025-027-02	27	40	nowoogotakanegecajoli	n-owoogo-ta-kan-e-ge-cajo-li	ANTP-pensar-?-VAL-EP-NMLZ-CLF.N-PL	sábios/sábias	(GRIFFITHS, 2002; p. 152)		check_typography	pending
+sena-2025-028-01	28	40	loceegegi loceegeco	l-ocee-ge-gi l-ocee-ge-co	3.POSS-cobiçar-NMLZ-MASC 3.POSS-cobiçar-NMLZ-PL	cobiça (dele) cobiças (dele)	(GRIFFITHS, 2002; p. 111)		parallel_forms	pending
+sena-2025-029-01	29	41	nediaxegi nediaxe	n-edia-xe-gi n-edia-xe	ALNV-pag-NMLZ-MASC ALNV-pagar-NMLZ	coisa guardada para coisa guardada para momento especial (masc) momento especial (fem)	(GRIFFITHS, 2002; p. 128)		parallel_forms	pending
+sena-2025-029-02	29	41	nediaxedi	n-edia-xe-adi	ALNV-pagar-NMLZ-PL	coisa guardada para momento especial (masc. pl)	(GRIFFITHS, 2002; p. 128)		parallel_forms	pending
+sena-2025-030-01	30	41	liigexegi liigexe	l-iige-xe-gi l-iige-xe	3.POSS-mandar-NMLZ-MASC 3.POSS-mandar-NMLZ	homem mandado mulher mandada (recebe ordens de alguém) (recebe ordens de alguém)	(GRIFFITHS, 2002; p.105)		parallel_forms	pending
+sena-2025-030-02	30	41	liigexedi liigexedipi	l-iige-xe-adi l-iige-xe-adi-pi	3.POSS-mandar-NMLZ-PL 3.POSS-mandar-NMLZ-PL-PL	pessoas mandadas pessoas mandadas (recebe ordens de alguém) (recebe ordens de alguém)	(GRIFFITHS, 2002; p.105)		parallel_forms	pending
+sena-2025-031-01	31	43	iigaxinaganaga	iigaxin-a-gan-a-ga	ensinar-EP-VAL-EP-NMLZ	professor/a	(GRIFFITHS, 2002; p.74)			pending
+sena-2025-032-01	32	43	iigaxinaganegegi	iigaxin-a-gan-e- ge-gi	ensinar-EP-VAL-EP-NMLZ-MASC	ensino	(GRIFFITHS, 2002; p.74)			pending
+sena-2025-033-01	33	43	aneiigaxinaganegegi	ane-iigaxin-a-gan-e-ge-gi	REL-ensinar-EP-VAL-EP-NMLZ-MASC	aluno	(GRIFFITHS, 2002; p.20)			pending
+sena-2025-034-01	34	43	niigaxinagadi	n-iigaxin-a-gadi	ANTP-ensinar-EP-NMLZ		(GRIFFITHS, 2002; p.137)		missing_translation	pending
+sena-2025-035-01	35	44	nalakenaganagadi	n-alaken-a-gan-a-gadi	ANTP-apanhar-EP-VAL-EP-NMLZ	chicote	(GRIFFITHS, 2002; p.121)			pending
+sena-2025-035-02	35	44	nalakenaganagatedi	n-alaken-a-gan-a-gadi -adi	ANTP-apanhar-EP-VAL-EP-NMLZ-PL	chicotes	(GRIFFITHS, 2002; p.121)			pending
+sena-2025-036-01	36	44	niwetadenaganaga	n-iwetaden-a-gan-a-ga	ANTP-curar-EP-VAL-EP-NMLZ	curandeiro(a)	(GRIFFITHS, 2002; p.144)			pending
+sena-2025-036-02	36	44	niwetadenaganagadi	n-iwetaden-a-gan-a-ga-adi	ANTP-curar-EP-VAL-EP-NMLZ-PL	curandeiros(as)	(GRIFFITHS, 2002; p.144)			pending
+sena-2025-040-01	40	47		n-gola-gad-can-gegi	alnbl-blind-[+cause]-[-become]-[-cause]	adultery	(SANDALO, 1996; p.118)		missing_form	pending
+sena-2025-041-01	41	47		l-apwa-gen-nigi	3.POSS-hole-[+become]-m.dim	his bodyguard	(SANDALO, 1996; p.118)		missing_form	pending
+sena-2025-042-01	42	48		eijee-ga-gi	cuerpo-SING-MASC	<cuerpo=	(BARROS, 2016; p.10)		missing_form|check_typography	pending
+sena-2025-043-01	43	48		ng-i-di goneleegi-wa bg-owiidi elokexe-gi	DEM-masc-CL man-n bVG-many fish-n	This man has many more fishes.	(SANDALO, 2020)		missing_form	pending
+sena-2025-049-01	49	51	lolagi lolacidi	l-olagi l-olagi-adi	3.POSS-semente 3.POSS-semente-PL	semente dele(a) sementes dele(a)	(GRIFFITHS, 2002. p.111)		parallel_forms	pending
+sena-2025-050-01	50	51	liwitakegi liwitakeco	l-iwitaka-gi l-iwitaka-co	3.POSS-mentir-MASC 3.POSS-mentir-PL	mentira dele(a) mentiras dele(a)	(GRIFFITHS, 2002. p.110)		parallel_forms	pending
+sena-2025-054-01	54	53	emakegi	emake-gi	bêbado-MASC	8homem bêbado9	(GRIFFITHS, 2002. p.46)		check_typography	pending
+sena-2025-054-02	54	53	emakaga	emake-ga	bêbado-MASC	8bêbados9	(GRIFFITHS, 2002. p.46)		check_typography	pending
+sena-2025-054-03	54	53		l-iomagata-gi	3POSS-escolhido-MASC	8homem escolhido (dele)9	(GRIFFITHS, 2002. p.107)		missing_form|check_typography	pending
+sena-2025-054-04	54	53		l-iomagata-gi-pi	3POSS-escolhido-MASC-PL	8pessoas escolhidas (dele)9	(GRIFFITHS, 2002. p.107)		missing_form|check_typography	pending
+sena-2025-058-01	58	55	Aca Raabe, one ewocoma	a-ca Raabe one ewocoma	FEM-CLF.NUM Raabe, EV prostituta	A Raabe, dizem que (é) prostituta	(Novo testamento kadiwéu, p.577)			pending
+sena-2025-059-01	59	56	ina ewocomigipi	i-na ewocoma-gi-pi	MASC-CLF.NUM prostituta-MASC-PL	essas prostitutas	(Novo testamento kadiwéu, p.63)			pending
+sena-2025-061-01	61	58	nicodigi nicodadi	nicod-gi nicod-adi	lambari-MASC lambari-PL		(GRIFFITHS, 2002. p.132)		missing_translation|parallel_forms	pending
+sena-2025-062-01	62	58	inajidi	i-n.aji-adi	1.POSS-anlbl-fat-PL	My fat 8minha gordura9	(SANDALO, 1996. p.6026)		check_typography	pending
+sena-2025-063-01	63	58	noledi noletedi	n-oledi n-oledi-adi	ALNV-fogo ALNV-fogo-PL	8fogo9 8fogos, fósforos9	(adaptado de Griffiths & Griffiths, 1976. p.8927)		parallel_forms|check_typography	pending
+sena-2025-064-01	64	59	lapadijegi lapadijetedi	l-apadi-je-gi l-apadi-je-tedi	3.POSS-remendar-NMLZ-MASC 3.POSS-remendar-NMLZ-PL	retalho (dele/dela) retalhos (dele/dela)			missing_source|parallel_forms	pending
+sena-2025-068-01	68	64	eletidi nigotadi	eledi-adi nigota-adi	outro-PL cidade-PL	8outras cidades9	(Novo testamento kadiwéu, p. 69)		check_typography	pending
+sena-2025-069-01	69	64	niginoa nigotadawaanaga	ng-i-na-wa nigota-adi-waa-na-ga	DEM-MASC-NCFL-PL cidade-PL-EP-DIM-PL	8essas aldeias9	(Novo testamento kadiwéu, p. 41)		check_typography	pending
+sena-2025-072-01	72	66	lakapetegi	l-akapete-gi	3.POSS-inimigo-MASC	8inimigo (dele)9	(GRIFFITHS, 2002. p. 93)		check_typography	pending
+sena-2025-072-02	72	66	lakapetedipi	l-akapete-adi-pi	3.POSS- inimigo-PL-PL	8inimigos (dele)9	(GRIFFITHS, 2002. p. 93)		check_typography	pending
+sena-2025-075-01	75	75	nawikicajo	n-awi-ki-cajo	ANTP-caçar-VAL-CLF.N	caçador	(GRIFFITHS, 2002. p. 126)			pending
+sena-2025-076-01	76	75	nalokodegecajo	n-alokodi-ge-cajo	ALNV33-correr-NMLZ-CLF.N	corredor, atleta	(GRIFFITHS, 2002. p. 123)		check_typography	pending
+sena-2025-077-01	77	76	eliodo eliodi	e-l-i-odo e-l-i-odi	EP-3.POSS-i-CFL.N.FEM EP -3.POSS-i-CFL.N.MASC	mãe pai	(GRIFFITHS, 2002. p. 45)		parallel_forms	pending
+sena-2025-077-02	77	76	eliododipi	e-l-i-odo-(a)di-pi	EP -3.POSS-i-CFL.N.FEM-PL-PL	mães/pais	(GRIFFITHS, 2002. p. 45)		parallel_forms	pending
+sena-2025-078-01	78	77	nigaaxinagodi nigaaxinagodo	n-igaaxin-ga-odi n-igaaxin-ga-odo	ANTP-ensinar-NMLZ-CFLN.N.MASC ANTP-ensinar-NMLZ-CFL.N.FEM	professor professora	(GRIFFITHS, 2002. p. 137)		parallel_forms	pending
+sena-2025-078-02	78	77	nigaaxinagododi	n-igaaxin-ga-odo-(a)di	ANTP-ensinar-NMLZ-CFLN.N.FEM-PL	professores (as)	(GRIFFITHS, 2002. p. 137)		parallel_forms	pending
+sena-2025-079-01	79	77	nowienegegi	n-owien-ge-gi	ANTP-cuidar-NMLZ-MASC	cuidador	(GRIFFITHS, 2002. p. 151)			pending
+sena-2025-080-01	80	77	nowienogodi	n-owien-ge-odi	ANTP-cuidar-NMLZ-CFL.N.MASC	chefe	(GRIFFITHS, 2002. p. 151)			pending
+sena-2025-085-01	85	79	nig:a:nig:i	n-ig:a:-nig:i	alnbl-child-m.dim	8boy9	(SANDALO, 1996. p.60)35		check_typography	pending
+sena-2025-085-02	85	79	nig:a:na	n-ig:a:-na	alnbl-child-f.dim	8girl9	(SANDALO, 1996. p.60)35		check_typography	pending
+sena-2025-086-01	86	80	nodaajo libienigi	n-odaajo l-ibie-na-gi	ALN-faca 3.POSS-beleza-DIM-MASC	lit. <faca sua belezurinha=	(Adaptado36 de GRIFFITHS & GRIFFITHS, 1976. p.83)	Adaptation. Sena supplies the analysis. Check ibie versus ibinie.	check_typography|check_transcription	pending
+sena-2025-086-02	86	80	yotedi libiena	yotedi l-ibie-na	estrela 3.POSS-beleza-DIM	lit. <estrela sua belezurinha=	(Adaptado36 de GRIFFITHS & GRIFFITHS, 1976. p.83)	Adaptation. Sena supplies the analysis. Check ibie versus ibinie.	check_typography|check_transcription	pending
+sena-2025-087-01	87	80	Iniotagodi aGele niGida Gadowogo	Iniota-odi aG-ele nG-i-da Gad-owogo	Senhor-CFL.N NEG-bom DEM-MASC-CFL.NUM 3POSS-ideia	Senhor, não é boa essa sua ideia	(Corpus kadiwéu - Gaminigo)			pending
+sena-2025-088-01	88	80	EjitaGawatiwaji niGina anewi	Ejita-Ga-wa-t-waji nG-i-na ane-ewi	dizer-2.PL.CL-DAT-EP-PL DEM-MASC-CFL.NUM REL-ADJ	Digo-lhes a verdade (lit. Digamos a vocês (muitos) isto que (é) certo/correto)	(Novo testamento kadiwéu – p.15)	Compare t glossed EP and waji glossed PL with Sandalo (1995), pp. 51–52 (#202).		pending
+sena-2025-089-01	89	81	ica liwiGadi lapakeGegi libonaGadi nigiwiu	i-ca l-iwiGadi l-apake-Ge-gi l-ibonaGadi nigiwiu	MASC-CFL.NUM 3.POSS-animal(com dono) 3.POSS-açúcar-NMLZ-MASC 3.POSS-nome veloz	Este seu animal branco chamado 8veloz9 (lit. este seu animal, sua <brancura=, seu nome <veloz=)	(Corpus kadiwéu - História do Capitão)		check_typography	pending
+sena-2025-090-01	90	81	ijo baxiawaanigi oolo	i-jo baxia-awaana-gi oolo	MASC-CLF.NUM bacia-DIM-MASC ouro	essa bacia de ouro	(Novo testamento kadiwéu, p.643)			pending
+sena-2025-091-01	91	82	ida Joawaanigi.	i-da Joa-awaana-gi	MASC-CLF.NUM João-DIM-MASC	Este Joãozinho	(Corpus kadiwéu - Jamalili)			pending
+sena-2025-092-01	92	82	natigidaawanigi jigicagica jogonotogowa	natigide-awaana-gi jag-i-ca-g-i-ca jag-o-n-otogo-wa	ADV-DIM-MASC ASP-MASC-CFL.NUM-?-MASC-CFL.NUM ASP-3.SUJ.PL-HITH-chegar-DIR	daqui a pouco eles vão chegar	(Corpus kadiwéu - Exabigo – versão 2)		check_typography	pending
+sena-2025-093-01	93	82	icawaanigi Aneotedogoji	i-ca-awaana-gi Aneotedogoji	MASC-CFL.NUM-DIM-MASC Deus	esse deus	(Novo testamento kadiwéu, p.399)			pending
+sena-2025-094-01	94	83	nigijo nigaanigawaanigi	ng-i-jo nigaa-na-gi-awaana-gi	DEM-MASC-CFL.NUM criança-DIM-MASC-DIM-MASC	essa criancinha	(Novo testamento kadiwéu. p. 114)			pending
+sena-2025-095-01	95	83	nigaanigi , lionega , awikije aGoikateke	nigaa-na-gi , lionega , awikije aG-oika-teke	criança-DIM-MASC jovem moça NEG-deixar-DIR	criança, jovem, moça não eram permitidos...	(Corpus kadiwéu - ejiwajegi dinibolodi)			pending
+sena-2025-100-01	100	86	enodi	eno-di	furniture-items as a collection-n	Furniture	(SANDALO, 2020)			pending
+sena-2025-100-02	100	86	onin:iteki enodagagi	on-i-n:i-teki eno-di-agagi	one-masc-CL-one furniture-items as a collection-n-singular	One (item of) furniture	(SANDALO, 2020)			pending
+sena-2025-101-01	101	87	japayo japayoli japayoijadi	japayo japayo-li japayo-ij-adi	mamão mamão-PL mamão-COL-PL	mamão mamões 8mamãozal941	(GRIFFITHS, 2002; p.88)		parallel_forms|check_typography	pending
+sena-2025-102-01	102	88	ica exatijadi	i-ca exate-ij-adi	MASC-CLF.NUM bacuri-COL-PL	Este bacurizal	(Corpus kadiwéu – Nigedioli)			pending
+sena-2025-103-01	103	88	witelijadi	witelo-ij-adi	marimbondo-COL-PL	exame de marimbondos	(GRIFFITHS, 2002; p.166)			pending
+sena-2025-104-01	104	88	yogeegijadi	yogeegi-ij-adi	arara-COL-PL	bando de araras	(GRIFFITHS, 2002; p.169)			pending
+sena-2025-105-01	105	89	gaapeijadi	gaape-ij-adi	café-COL-PL	cafezal	(GRIFFITHS, 2002; p.57)			pending
+sena-2025-106-01	106	91	ica l-akati-gi	i-ca l-akati-gi	MASC- CLF.NUM 3.POSS-costume-MASC	seu costume	(Corpus kadiwéu - nocodigi)		check_transcription	pending
+sena-2025-107-01	107	91	ina ecalaye	i-na ecalaye	MASC- CLF.NUM homem branco	este homem branco	(Corpus kadiwéu - iliidaGatajegi)			pending
+sena-2025-108-01	108	92	aca beexo	a-ca beexo	FEM- CLF.NUM prata	esta prata	(Corpus kadiwéu - Neegi)			pending
+sena-2025-109-01	109	92	acoa iwaalo	a-ca-wa iwaa-lo	FEM-CLF.NUM-HON mulher-FEM	uma mulher	(Corpus kadiwéu - oticaGanigo nawikajete)			pending
+sena-2025-110-01	110	92	ica Maria loligi	i-ca Maria l-oli-gi	MASC-CLF.NUM Maria 3.POSS-comida-MASC	a comida da Maria	(Corpus kadiwéu – Gramática Pedagógica)			pending
+sena-2025-111-01	111	93	aca bajenda libiniena	a-ca bajenda l-ibinie-na	FEM-CLF.NUM fazenda 3.POSS-beleza-DIM(FEM)	a fazenda bonita	(Corpus kadiwéu - nocodigi)	Adnominal feminine singular. Compare 112 and the predicate in hil-data-1.		pending
+sena-2025-112-01	112	93	ica lionega libinienigi	i-ca lionega l-ibinie-na-gi	MASC-CLF.NUM jovem 3.POSS-beleza-DIM-MASC	O jovem bonito	(Corpus kadiwéu - Ecowidia coda liwedée)	Adnominal masculine singular. Check l-ibinie-na-gi against TBP splits (#203).		pending
+sena-2025-113-01	113	93	nigida gadowogo	ng-i-da gad-owogo	DEM-MASC-CLF.NUM 2.POSS-ideia	Esta ideia sua	(Corpus kadiwéu - Gaminigo)			pending
+sena-2025-114-01	114	93	nagaca oticaganigo	ng-a-ca oticaga-nigo	DEM-FEM-CLF.NUM cervo-CLF.NOM	Este cervo	(Corpus kadiwéu - oticaganigo nawikajete)			pending
+sena-2025-115-01	115	94	Amaajo aca eiodo?	Ame-a-jo a-ca ei-odo	QU.SUJ-FEM-CLF.NUM FEM-CLF.NUM mãe-CLF.NOM	Quem (é) minha mãe?	(Novo testamento kadiwéu, p.35)		check_typography	pending
+sena-2025-116-01	116	94	damiida ica inoeneGegi ?	dame-i-da i-ca i-noen-Ge-gi ?	QU.SUJ-MASC-CLF.NUM MASC-CLF.NUM 1.SG.POSS-chorar-NMLZ-MASC	Qual (é) meu canto?	(Corpus kadiwéu - IliidaGatajegi)		check_typography	pending
+sena-2025-117-01	117	94	anigani nigotaga	anig-a-ni nigota-ga	QUANT-FEM-CLF.NUM cidade-SGV	qualquer cidade	(Novo testamento kadiwéu, p.26)			pending
+sena-2025-118-01	118	94	anigida noko	anig-i-da noko	QUANT-MASC-CLF.NUM dia	qualquer dia	(Novo testamento kadiwéu, p.53)			pending
+sena-2025-119-01	119	95	onaniwa acowa lodawa	on-a-ni-wa a-ca-wa l-odawa	um-FEM-CLF.NUM-HON FEM-CLF.NUM-HON44 3.POSS-cônjuge	a (uma) esposa	(Corpus kadiwéu - liwoneGa ane libonaGadi Exabigo)		check_typography	pending
+sena-2025-120-01	120	95	oniniwa icowa eledi lokagedi	on-i-ni-wa i-ca-wa eledi l-okagedi	um-MASC-CLF.NUM-HON MASC-CLF.NUM-HON outro 3.POSS-cônjuge	um (outro) amante	(Corpus kadiwéu - liwonega ane libonagadi Exabigo)			pending
+sena-2025-121-01	121	95	manitaga aca apilalo	me-a-ni-taga a-ca apila-lo	COMP-FEM-CLF.NUM-LOC FEM-CLF.NUM cupinzeiro-FEM	até o cupinzeiro	(Corpus Kadiwéu - nigedioli)			pending
+sena-2025-122-01	122	96	midataga niGijo baxiawaanigi	me-i-da-taga nG-i-jo baxia-awaana-gi	COMP-MASC-CLF.NUM-LOC DEM-MASC-CLF.NUM bacia-DIM-MASC	está neste incensário (lit. nesta baciazinha)	(Novo testamento em kadiwéu; p.643)			pending
+sena-2025-123-01	123	96	eniodo ewike	eni-odo ewike	mãe-CLF.NOM eterno	mãe eterna	(Corpus kadiwéu – Frases Avulsas)			pending
+sena-2025-124-01	124	96	aneotedogoji ewikegi	aneotedogoji ewike-gi	Deus eterno-MASC	Deus eterno	(Novo testamento kadiwéu; p 249)			pending
+sena-2025-125-01	125	96	Aca iwaalo ane iewiga	A-ca iwaa-lo ane iewiga	FEM-CFL.NUM mulher-FEM REL vivo/viva	A mulher viva	(Corpus kadiwéu – Frases Avulsas)			pending
+sena-2025-126-01	126	97	Ica Goneleegiwa ane iewiGa	I-ca Goneleegiwa ane iewiGa	MASC-CFL.NUM homem REL vivo/viva	O homem vivo	(Corpus kadiwéu – Frases Avulsas)			pending
+sena-2025-127-01	127	97	Ngada exacogo libiniena coda opake	Ng-a-da exaco-go l-ibinie-na coda opake	DEM-FEM-CFL.NUM saia-CLF.N 3.POSS-beleza-DIM CONJ velha	Esta saia bonita e velha	(Corpus kadiwéu – Frases Avulsas)	Singular control for 128. Adnominal use.		pending
+sena-2025-128-01	128	97	Nigidoa exacogoli libinienaga coda laxokodi	Ng-i-da-wa exaco-go-li l-ibinie-na-ga coda l-axoko-adi	DEM-MASC-CFL.NUM-PL saia-CLF.N-PL 3.POSS-beleza-DIM-PL CONJ 3.POSS-velhice-PL	Estas saias bonitas e velhas	(Corpus kadiwéu – Frases Avulsas – Gramática Pedagógica)	Plural demonstrative with default masculine and no overt gi on the modifier.		pending
+sena-2025-136-01	136	104	alaganegegi	alagan-ge-gi	fococar-NMLZ-MASC	fofoqueiro			missing_source|check_transcription	pending
+sena-2025-136-02	136	104	alaganege	alagan-ge	fococar-NMLZ(FEM)	fofoqueira			missing_source|check_transcription	pending
+sena-2025-136-03	136	104	lapadexe	l-apade-xe	3.POSS-remendar-NMLZ(FEM)	remendo			missing_source|check_transcription	pending
+sena-2025-136-04	136	104	lapadijegi	l-apade-je-gi	3.POSS-remendar- NMLZ-MASC	retalho			missing_source|check_transcription	pending
+sena-2025-144-01	144	110	acoa nemaanogodo	a-ca-wa nemaanog-odo	FEM-CFL.NUM-HON pretendente-CFL.NOM(FEM)	essa pretendente	(Corpus kadiwéu - Neegi)			pending
+sena-2025-145-01	145	111	niGijo liwigadi necenigo	nG-i-jo l-iwigadi nece-nigo	DEM-MASC-CFL.NUM 3.POSS-animal de estimação cachorro-CFL.NOM	esse seu (pet) cachorro	(Corpus kadiwéu - Ligedemaga)			pending

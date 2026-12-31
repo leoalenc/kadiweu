@@ -30,6 +30,9 @@ and acceptability judgments.
 - `src/` — conversion, inspection, evaluation, and reporting scripts.
 - `data/` — Tycho Brahe exports, linguistic resources, generated reports,
   draft converter outputs, and the manually revised UD treebank.
+- [Sena (2025) research dataset](data/sena/README.md) — interlinear
+  examples, selected paradigms and candidate links to TBP and UD.
+  See the [dataset license and source attribution](data/sena/LICENSE).
 - `tests/` — tests for the converter and linguistic mappings.
 - `corpussearch/` — CorpusSearch queries and constituency-tree experiments.
 - `releases/` — archived or prepared pipeline releases.
