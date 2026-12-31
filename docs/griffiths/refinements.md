@@ -151,3 +151,20 @@ Its first item repeats `gloss_pt` for compatibility. Do not count it twice.
 Absence means that equivalents have not been separately encoded. Commas
 alone never trigger a split. This additive extension keeps the 1.3.0 version
 label. Use the updated schema for validation.
+
+## Selecting the Python interpreter
+
+Run from the repository root. The script resolves python3 on PATH by
+default. Interactive shell aliases do not select the interpreter for
+the script. Set PYTHON to one executable name or path, without arguments.
+
+```bash
+PYTHON=python3.9 bash src/griffiths/evaluate_refinements.sh
+PYTHON="$PWD/.venv/bin/python" bash src/griffiths/evaluate_refinements.sh
+```
+
+The same interpreter runs the preflight, parser, validator and scorer for
+both modes. The preflight reports the version and executable and checks
+Draft202012Validator before creating the results directory. If the import
+fails, install the schema requirements with that same Python, for example
+`python3.9 -m pip install -r src/griffiths/requirements-schema.txt`.
